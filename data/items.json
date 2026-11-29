@@ -1,8 +1,8 @@
 {
  "meta": {
   "name": "AI Cyber News public dataset",
-  "updated": "2026-11-28",
-  "item_count": 601,
+  "updated": "2026-11-29",
+  "item_count": 605,
   "fields": {
    "source fields": [
     "id",
@@ -37,9 +37,29 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-11-28T04:05"
+  "updated_at": "2026-11-29T04:05"
  },
  "items": [
+  {
+   "id": "wf-1a3b785129",
+   "published": "2026-11-27",
+   "reporting_period": "Sep-Nov 2026",
+   "collected": "2026-11-29",
+   "item_type": "Policy",
+   "title": "UK government says AI will be at the heart of its 2027 G20 Presidency, with priorities set out after the Miami Summit",
+   "publisher": "UK Parliament",
+   "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45125",
+   "source_relation": "Original source",
+   "source_category": "UK government",
+   "source_says": "Asked which AI security issues the UK will prioritise in its 2027 G20 Presidency, including AI-enabled cyber attacks and the resilience of critical infrastructure, a Foreign Office minister said AI will be at the heart of the Presidency, covering opportunities and risks. Full policy priorities will be shared after the Miami Summit.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
+   "related_ids": ""
+  },
   {
    "id": "wf-a9fef98668",
    "published": "2026-11-27",
@@ -501,6 +521,26 @@
    "related_ids": ""
   },
   {
+   "id": "wf-641dcab986",
+   "published": "2026-11-24",
+   "reporting_period": "Sep-Nov 2026",
+   "collected": "2026-11-29",
+   "item_type": "Research",
+   "title": "VulnCheck says its AI pipeline now delivers up to 266 exploits a week, often within 1 to 3 days of a CVE",
+   "publisher": "VulnCheck",
+   "url": "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
+   "source_relation": "Original source",
+   "source_category": "Other",
+   "source_says": "VulnCheck built an AI pipeline that turns published CVEs into exploits and detection artefacts. Weekly deliveries rose from 58 to 266, often landing within one to three days of a CVE being published. New entries in its known exploited vulnerabilities catalogue rose from about 84 a month to 343 in November.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "vulnerability-research",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
+   "related_ids": ""
+  },
+  {
    "id": "wf-cce4c6f867",
    "published": "2026-11-24",
    "reporting_period": "Sep-Nov 2026",
@@ -578,6 +618,26 @@
    "tag_themes": "incident",
    "tag_rating": "Amber",
    "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-6f50c570a7",
+   "published": "2026-11-24",
+   "reporting_period": "Sep-Nov 2026",
+   "collected": "2026-11-29",
+   "item_type": "Policy",
+   "title": "NIST publishes draft best practices for measuring AI uplift, including a cyber defence example",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+   "source_relation": "Original source",
+   "source_category": "Other",
+   "source_says": "NIST's CAISSI released draft SP 2400-801 on evaluating how much advanced AI improves what people can do. One example outcome is a cyber security expert's ability to patch software vulnerabilities. Comments are due by 22 February 2027.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "model-release;vulnerability-research;evaluation",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
    "related_ids": ""
   },
   {
@@ -896,6 +956,26 @@
    "evidence_links": "",
    "health_named": "No",
    "tag_themes": "agents;incident",
+   "tag_rating": "Amber",
+   "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-724045d852",
+   "published": "2026-11-23",
+   "reporting_period": "Sep-Nov 2026",
+   "collected": "2026-11-29",
+   "item_type": "Threat finding",
+   "title": "VulnCheck logs 1,756 attempts to steal AI provider keys through 27 exploited flaws since May",
+   "publisher": "VulnCheck",
+   "url": "https://www.vulncheck.com/blog/credential-harvesting",
+   "source_relation": "Original source",
+   "source_category": "Other",
+   "source_says": "VulnCheck's honeypots saw 1,756 attempts from 406 IP addresses to collect AI provider credentials through 27 exploited CVEs since May 2026. OpenAI keys were targeted most (1,085 attempts), then Anthropic (778), Hugging Face (317) and Gemini (271). Attackers also looked for Cursor, Copilot, Ollama and MCP configuration files.",
+   "key_findings": "Actor: multiple, unattributed; Technique: exploiting file-read and remote code execution flaws to collect AI API keys from config files and environment variables; Targets: AI provider accounts and AI developer tools",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "model-release;vulnerability-research",
    "tag_rating": "Amber",
    "tag_rating_reason": "Significant change to watch",
    "related_ids": ""

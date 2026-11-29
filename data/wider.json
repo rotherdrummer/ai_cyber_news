@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -19,6 +19,18 @@
    "why_not_cyber": "A commercial and trade secret dispute, not an AI security incident.",
    "source_relation": "Third-party report",
    "added": "2026-11-28"
+  },
+  {
+   "id": "wf-7c3e91a0b4",
+   "date": "2026-11-27",
+   "category": "Legal and policy",
+   "title": "Commons committee asks Anthropic for METR's unredacted report on AI R&D speed-up by 4 December",
+   "publisher": "UK Parliament",
+   "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+   "summary": "The Business, Innovation, Science and Trade Committee chair wrote to Anthropic asking for an unredacted copy of METR's 5 November report on AI R&D speed-up at Anthropic, and the reasons for the redactions, by 4 December.",
+   "why_not_cyber": "About AI R&D speed and transparency, not security.",
+   "source_relation": "Original source",
+   "added": "2026-11-29"
   },
   {
    "id": "wf-8c9e1ed6bf",

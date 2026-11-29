@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -400,6 +400,11 @@
      "name": "European Commission",
      "url": "https://digital-strategy.ec.europa.eu/en/news",
      "added": "2026-11-27"
+    },
+    {
+     "name": "NIST CAISSI",
+     "url": "https://www.nist.gov/news-events/news",
+     "added": "2026-11-29"
     }
    ]
   },
@@ -476,6 +481,11 @@
      "name": "Aikido",
      "url": "https://www.aikido.dev/blog",
      "added": "2026-11-27"
+    },
+    {
+     "name": "VulnCheck",
+     "url": "https://www.vulncheck.com/blog",
+     "added": "2026-11-29"
     }
    ]
   },
@@ -1111,6 +1121,16 @@
    "date": "2026-11-28",
    "change": "Added https://devblogs.microsoft.com/agent-framework/ to Microsoft",
    "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-11-29",
+   "change": "Added VulnCheck to hints",
+   "why": "Rule 2: VulnCheck published 2 items in data/items.json in the last 90 days (9 and 23 November 2026)."
+  },
+  {
+   "date": "2026-11-29",
+   "change": "Added NIST CAISSI to hints",
+   "why": "Rule 2: NIST CAISSI published 2 items in data/items.json in the last 90 days (16 October, jointly with NSA and CISA, and 24 November 2026)."
   }
  ]
 }
