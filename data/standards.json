@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "note": "Frameworks and standards for AI governance, threat modelling and security controls. Versions checked against each owner's page or a reliable report of it. Reference only, not an assessment.",
  "groups": [
   {
@@ -207,7 +207,7 @@
    "ai": false,
    "what": "Outcome-based framework for assessing the cyber resilience of essential services, used by UK regulators and the NHS",
    "version": "CAF 4.0",
-   "versionDate": "2025-08-06",
+   "versionDate": "2025-08-04",
    "url": "https://www.ncsc.gov.uk/collection/cyber-assessment-framework",
    "status": "Version 4.0 added outcomes on AI-related risks. Further versions expected to follow the Cyber Security and Resilience Bill",
    "statusDate": "2025-08-06",

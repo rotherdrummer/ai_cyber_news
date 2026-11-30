@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "explainer": [
   {
    "title": "The model is the brain, the agent is the hands",
@@ -112,10 +112,10 @@
    "open_source": "No",
    "can_act_on": "Email, documents, Teams, SharePoint and other Microsoft 365 data; other systems via connectors",
    "access": "Microsoft 365 Copilot licences; agent features depend on licence and admin settings",
-   "security_evidence": "",
-   "security_url": "",
+   "security_evidence": "CVE-2026-50691 (19 Nov 2026): critical (CVSS 9.9) privilege escalation flaw in Microsoft 365 Copilot; not exploited, fully mitigated by Microsoft.",
+   "security_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50691",
    "url": "https://petri.com/microsoft-365-copilot-researcher-gpt-claude/",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-11-30"
   },
   {
    "id": "github-copilot-agent",

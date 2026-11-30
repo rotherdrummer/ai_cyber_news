@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,18 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-c4e19a7b30",
+   "date": "2026-11-30",
+   "category": "Model launch",
+   "title": "China Mobile's Xingchen unit releases Xing4.1 Preview, a 285bn-parameter open-weight model trained on Huawei Ascend chips",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+   "summary": "China Mobile's Xingchen AGI unit released Xing4.1 Preview, with 285bn parameters (17bn active) and a one million token context, trained on 8,192 Huawei Ascend 910C chips. It is aimed at agentic office work, coding and research.",
+   "why_not_cyber": "No benchmark or cyber evaluation has been published.",
+   "source_relation": "Third-party report",
+   "added": "2026-11-30"
+  },
   {
    "id": "wf-f5bab02da3",
    "date": "2026-11-27",

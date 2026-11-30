@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -359,6 +359,11 @@
      "name": "CyberScoop",
      "url": "https://cyberscoop.com/",
      "added": "2026-11-25"
+    },
+    {
+     "name": "arXiv (cs.CR preprints)",
+     "url": "https://arxiv.org/list/cs.CR/recent",
+     "added": "2026-11-30"
     }
    ]
   },
@@ -486,6 +491,11 @@
      "name": "VulnCheck",
      "url": "https://www.vulncheck.com/blog",
      "added": "2026-11-29"
+    },
+    {
+     "name": "Pluto Security",
+     "url": "https://pluto.security/blog",
+     "added": "2026-11-30"
     }
    ]
   },
@@ -1131,6 +1141,21 @@
    "date": "2026-11-29",
    "change": "Added NIST CAISSI to hints",
    "why": "Rule 2: NIST CAISSI published 2 items in data/items.json in the last 90 days (16 October, jointly with NSA and CISA, and 24 November 2026)."
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Added https://developers.openai.com/api/docs/changelog to OpenAI",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Added Pluto Security to hints",
+   "why": "Rule 2: Pluto Security published 2 items in data/items.json in the last 90 days (29 October and 23 November 2026)."
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Added arXiv to hints",
+   "why": "Rule 2: arXiv carried 2 items in data/items.json in the last 90 days (17 and 24 November 2026 preprints on exploit agents and Claude Code permissions)."
   }
  ]
 }
