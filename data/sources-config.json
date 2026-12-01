@@ -1,6 +1,6 @@
 {
  "about": "The organisations the daily routine works from. Core organisations are checked thoroughly on every run: their known pages, plus a search of their whole website for anything on AI and cyber. Hints are places to look each run, without a guaranteed check. Core is strict: only UK government departments and public bodies with an AI or cyber security remit, frontier AI developers, and leading independent AI safety or security research bodies or university groups whose work AISI, NCSC or a frontier developer has cited. Any other organisation with 2 or more News items in 90 days becomes a hint. Core organisations with nothing relevant in 180 days move to hints; hints with nothing in 365 days are removed. AISI, NCSC and the CSR Bill are fixed. Every change is logged in data/sources.json changes.",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "core": [
   {
    "name": "AISI",
@@ -105,7 +105,8 @@
     "https://projectzero.google/",
     "https://blog.google/security/",
     "https://blog.google/security/rss/",
-    "https://projectzero.google/feed.xml"
+    "https://projectzero.google/feed.xml",
+    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
    ],
    "feed": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
    "added": "2026-10-14",
@@ -120,7 +121,8 @@
     "https://metr.org/",
     "https://metr.org/blog/",
     "https://metr.org/notes/",
-    "https://metr.org/risk-assessment/"
+    "https://metr.org/risk-assessment/",
+    "https://metr.org/research/"
    ],
    "feed": "",
    "added": "2026-10-14"
@@ -176,7 +178,8 @@
    "pages": [
     "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
     "https://medregs.blog.gov.uk/",
-    "https://www.gov.uk/government/collections/ai-airlock-a-regulatory-sandbox-for-ai-enabled-medical-devices"
+    "https://www.gov.uk/government/collections/ai-airlock-a-regulatory-sandbox-for-ai-enabled-medical-devices",
+    "https://medregs.blog.gov.uk/category/national-commission-into-the-regulation-of-ai-in-healthcare/"
    ],
    "feed": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
    "added": "2026-10-14",
@@ -288,7 +291,8 @@
     "moonshot.cn"
    ],
    "pages": [
-    "https://www.kimi.com/en/blog"
+    "https://www.kimi.com/en/blog",
+    "https://www.kimi.com/code/docs/en/kimi-code-cli/changelog.html"
    ],
    "feed": "",
    "added": "2026-10-26",
@@ -316,12 +320,25 @@
    ],
    "pages": [
     "https://epoch.ai/publications",
-    "https://epoch.ai/data-insights/"
+    "https://epoch.ai/data-insights/",
+    "https://epoch.ai/gradient-updates"
    ],
    "feed": "",
    "added": "2026-11-15",
    "reason": "Rule 1(iii)",
    "note": "AI and cyber material only, including incident reports and cyber capability studies."
+  },
+  {
+   "name": "Irregular",
+   "domains": [
+    "irregular.com"
+   ],
+   "pages": [
+    "https://www.irregular.com/research"
+   ],
+   "feed": "",
+   "added": "2026-12-01",
+   "reason": "Rule 1(iii)"
   }
  ],
  "hints": [
@@ -608,6 +625,12 @@
    "name": "arXiv",
    "url": "https://arxiv.org/list/cs.CR/recent",
    "added": "2026-11-30",
+   "reason": "Rule 2"
+  },
+  {
+   "name": "CloudSEK",
+   "url": "https://www.cloudsek.com/blog",
+   "added": "2026-12-01",
    "reason": "Rule 2"
   }
  ]

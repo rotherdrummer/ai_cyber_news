@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -19,6 +19,18 @@
    "why_not_cyber": "No benchmark or cyber evaluation has been published.",
    "source_relation": "Third-party report",
    "added": "2026-11-30"
+  },
+  {
+   "id": "wf-3c81e0a95d",
+   "date": "2026-11-30",
+   "category": "Legal and policy",
+   "title": "OpenAI proposes shared safety standards and changing limits for superintelligence",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "summary": "Sam Altman and Greg Brockman propose shared safety standards with limits on superintelligence that change over time, with safeguards shown before each capability threshold is passed.",
+   "why_not_cyber": "A general AI governance proposal with no specific cyber angle.",
+   "source_relation": "Original source",
+   "added": "2026-12-01"
   },
   {
    "id": "wf-f5bab02da3",
