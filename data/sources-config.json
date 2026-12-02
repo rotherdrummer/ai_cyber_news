@@ -1,6 +1,6 @@
 {
  "about": "The organisations the daily routine works from. Core organisations are checked thoroughly on every run: their known pages, plus a search of their whole website for anything on AI and cyber. Hints are places to look each run, without a guaranteed check. Core is strict: only UK government departments and public bodies with an AI or cyber security remit, frontier AI developers, and leading independent AI safety or security research bodies or university groups whose work AISI, NCSC or a frontier developer has cited. Any other organisation with 2 or more News items in 90 days becomes a hint. Core organisations with nothing relevant in 180 days move to hints; hints with nothing in 365 days are removed. AISI, NCSC and the CSR Bill are fixed. Every change is logged in data/sources.json changes.",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "core": [
   {
    "name": "AISI",
@@ -339,6 +339,22 @@
    "feed": "",
    "added": "2026-12-01",
    "reason": "Rule 1(iii)"
+  },
+  {
+   "name": "Amazon",
+   "domains": [
+    "aboutamazon.com",
+    "aws.amazon.com",
+    "amazon.science"
+   ],
+   "pages": [
+    "https://aws.amazon.com/blogs/security/",
+    "https://www.aboutamazon.com/news/aws",
+    "https://aws.amazon.com/about-aws/whats-new/"
+   ],
+   "feed": "https://aws.amazon.com/blogs/security/feed/",
+   "added": "2026-12-02",
+   "reason": "Rule 1(ii)"
   }
  ],
  "hints": [
@@ -528,12 +544,6 @@
   {
    "name": "Cursor",
    "url": "https://cursor.com/blog",
-   "added": "2026-11-15",
-   "reason": "Rule 2"
-  },
-  {
-   "name": "Amazon (AWS security bulletins and Amazon Threat Intelligence)",
-   "url": "https://aws.amazon.com/blogs/security/",
    "added": "2026-11-15",
    "reason": "Rule 2"
   },

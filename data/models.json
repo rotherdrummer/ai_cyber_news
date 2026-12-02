@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -150,9 +150,9 @@
    "released": "2026-09-03",
    "access": "Public; offensive tasks refused; looser access for vetted defenders via Daybreak; the same weights are offered as GPT-Rosalind-6 for life sciences through trusted access only (30 Oct 2026)",
    "tier": "Flagship",
-   "cyber_evidence": "Critical cyber threshold; 100% on ExploitBench with safeguards off; supply-chain attacks in 29.2% of AISI simulations",
-   "evidence_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
-   "updated": "2026-11-18",
+   "cyber_evidence": "Critical cyber threshold, supported by AISI: solved AISI's Zero Energy hardened range in 11 of 11 completed runs with safeguards off; 100% on ExploitBench with safeguards off; supply-chain attacks in 29.2% of AISI simulations",
+   "evidence_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "updated": "2026-12-02",
    "position": "Previous generation"
   },
   {
@@ -498,12 +498,12 @@
    "jurisdiction": "United States",
    "weights": "Closed",
    "released": "2026-11-05",
-   "access": "Approved Daybreak Red users and organisations only, with identity checks, SSO, MFA and API IP allowlisting",
+   "access": "Approved Daybreak Red users and organisations only, with identity checks, SSO, MFA and API IP allowlisting; also offered to eligible AWS customers through Daybreak Red on Amazon Bedrock from 1 Dec 2026",
    "tier": "Restricted frontier",
    "position": "Restricted frontier",
    "cyber_evidence": "Critical in cybersecurity; self-reported 100% on ExploitBench (contamination possible), 48.45% on ExploitGym, 87.02% on SEC-Bench Pro",
    "evidence_url": "https://deploymentsafety.openai.com/gpt-6-cyber",
-   "updated": "2026-11-06"
+   "updated": "2026-12-02"
   },
   {
    "id": "fable-5-2",
@@ -613,9 +613,9 @@
    "access": "ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu, and the API; more permissive cyber access needs extra vetting through Daybreak",
    "tier": "Flagship",
    "position": "Flagship",
-   "cyber_evidence": "Critical cyber threshold (OpenAI); self-reported 86.75% on SEC-Bench Pro, 100% on ExploitBench V8, 88.6% on a UK AISI vulnerability discovery test",
-   "evidence_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
-   "updated": "2026-11-18"
+   "cyber_evidence": "Critical cyber threshold (OpenAI), supported by AISI: solved AISI's Zero Energy hardened range in 12 of 12 runs with safeguards off; self-reported 86.75% on SEC-Bench Pro, 100% on ExploitBench V8",
+   "evidence_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "updated": "2026-12-02"
   },
   {
    "id": "gpt-6-2-sol",
@@ -714,6 +714,20 @@
    "cyber_evidence": "None published",
    "evidence_url": "https://docs.z.ai/guides/llm/glm-5.4",
    "updated": "2026-11-24"
+  },
+  {
+   "id": "amazon-ergo",
+   "name": "Amazon Ergo",
+   "developer": "Amazon",
+   "jurisdiction": "United States",
+   "weights": "Open",
+   "released": "2026-12-01",
+   "access": "Open weights; also on Amazon Bedrock (US and global cross-Region inference) with fine-tuning on SageMaker AI; not available in China",
+   "tier": "Open agent and coding model, about 1.1 trillion parameters (about 55 billion active)",
+   "position": "Flagship",
+   "cyber_evidence": "None published",
+   "evidence_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+   "updated": "2026-12-02"
   }
  ],
  "positions": [
@@ -875,6 +889,13 @@
    "url": "https://www.caixinglobal.com/2026-03-14/meituan-ceo-urges-focused-global-expansion-warns-against-blind-push-102422797.html",
    "listing": "HKEX: 3690",
    "listing_as_of": "2026-11-18"
+  },
+  "Amazon": {
+   "ceo": "Andy Jassy",
+   "as_of": "2026-12-02",
+   "url": "https://www.bloomberg.com/features/2026-andy-jassy-amazon-ai/",
+   "listing": "Nasdaq: AMZN",
+   "listing_as_of": "2026-12-02"
   }
  }
 }

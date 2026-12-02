@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -271,6 +271,11 @@
      "name": "Kimi Code CLI changelog",
      "url": "https://www.kimi.com/code/docs/en/kimi-code-cli/changelog.html",
      "added": "2026-12-01"
+    },
+    {
+     "name": "Amazon (AWS security blog, Amazon Threat Intelligence and model announcements)",
+     "url": "https://aws.amazon.com/blogs/security/",
+     "added": "2026-12-02"
     }
    ]
   },
@@ -496,11 +501,6 @@
      "name": "Kaspersky (Securelist)",
      "url": "https://securelist.com/",
      "added": "2026-11-14"
-    },
-    {
-     "name": "Amazon Threat Intelligence and AWS security bulletins",
-     "url": "https://aws.amazon.com/blogs/security/",
-     "added": "2026-11-15"
     },
     {
      "name": "Elastic Security Labs",
@@ -1226,6 +1226,11 @@
    "date": "2026-12-01",
    "change": "Added CloudSEK to hints",
    "why": "Rule 2: CloudSEK published 2 items in data/items.json in the last 90 days (11 and 26 November 2026)."
+  },
+  {
+   "date": "2026-12-02",
+   "change": "Moved Amazon from hints to core",
+   "why": "Rule 1(ii): Amazon became a frontier AI developer in data/models.json with the open-weight Ergo release on 1 December 2026, and it has already published News items (Amazon Threat Intelligence, 13 and 20 November 2026)."
   }
  ]
 }

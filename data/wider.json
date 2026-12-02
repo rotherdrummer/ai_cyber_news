@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,30 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-c18eaf135f",
+   "date": "2026-12-01",
+   "category": "Model launch",
+   "title": "Amazon releases Ergo, its first open-weight model, for coding and agent work",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "summary": "Amazon Frontier Model Research released Ergo as a fully open-weights model that users can run on their own hardware or fine-tune. It is also offered on Amazon Bedrock, but not in China.",
+   "why_not_cyber": "No cyber evaluation has been published for the model.",
+   "source_relation": "Original source",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "wf-ba2e22d977",
+   "date": "2026-12-01",
+   "category": "Legal and policy",
+   "title": "Newsom plans an executive order to prepare California agencies for new AI safety bills",
+   "publisher": "CalMatters",
+   "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/",
+   "summary": "CalMatters reports Governor Newsom plans an executive order so state agencies prepare for AI safety bills covering incident reporting, safety evaluations and shutdown powers before they pass.",
+   "why_not_cyber": "The measures cover general AI safety with no specific cyber angle stated.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-02"
+  },
   {
    "id": "wf-c4e19a7b30",
    "date": "2026-11-30",

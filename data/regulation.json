@@ -1,10 +1,15 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "frameworks": [
     {
       "ai": "AI systems are in scope as part of essential services",
       "applies": "Essential services (incl. NHS bodies), digital providers, and under the CSRB also MSPs and critical suppliers",
       "changes": [
+        {
+          "date": "2026-12-01",
+          "text": "Motion paper for Lords consideration of Commons reasons published (HL Bill 68(b)): Lord Birt will move an amendment in lieu of amendment 107, a review within two years covering obligations on organisations and technology providers including of AI services. Lords consideration is due on 7 December 2026.",
+          "url": "https://bills.parliament.uk/publications/69134/documents/9144"
+        },
         {
           "date": "2026-11-25",
           "text": "Commons reasons printed (HL Bill 68): the Commons rejected Lords amendment 107, a recurring review of whether frontier AI and agents should come under the NIS regime, saying its content, timing and frequency are inappropriate. Lords consideration is due on 7 December 2026.",
@@ -77,9 +82,9 @@
       "order": 1,
       "owner": "DHSC (delegated to NHS England) + NCSC",
       "risk": "None; scope depends on sector and size thresholds",
-      "status": "Commons agreed most Lords amendments on 24 November 2026 but disagreed with amendments 107 (review covering frontier AI) and 108; the Lords consider the Commons reasons on 7 December 2026",
-      "statusDate": "2026-11-25",
-      "statusUrl": "https://bills-api.parliament.uk/api/v1/Publications/69022/Documents/9119/Download",
+      "status": "Commons agreed most Lords amendments on 24 November 2026 but disagreed with amendments 107 (review covering frontier AI) and 108; Lord Birt has tabled an amendment in lieu of 107, and the Lords consider the Commons reasons on 7 December 2026",
+      "statusDate": "2026-12-01",
+      "statusUrl": "https://bills.parliament.uk/publications/69134/documents/9144",
       "sub": "Network & Information Systems",
       "teeth": "Fines of up to £17m today, raised under the CSRB",
       "what": "UK cyber resilience law (NIS Regs 2018, being updated by the Cyber Security and Resilience Bill)",
