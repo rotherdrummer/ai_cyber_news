@@ -278,6 +278,10 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
 #defGroups h3{font-size:17px;margin:22px 0 4px}
 #defGroups .about{font-size:13px;color:var(--ink-3);margin:0 0 8px}
 @media (max-width:760px){.g-themes,.g-defs,.g-two,.g-tl{grid-template-columns:1fr}}
+.uv{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.uv span{font-family:var(--f-mono);font-size:10px;letter-spacing:.03em;text-transform:uppercase;padding:1px 5px;border-radius:3px;background:var(--a1-bg);color:var(--a1);white-space:nowrap}
+.uv span.vetted{background:var(--amber-bg);color:var(--amber)}.uv span.download{background:var(--a3-bg);color:var(--a3)}.uv span.mobile{background:var(--a2-bg);color:var(--a2)}
+.uv span.none{background:transparent;color:var(--ink-3);padding-left:0}
 </style>
 </head>
 <body>
@@ -377,8 +381,9 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
     <p class="says">Who builds which models, under whose law, and whether the weights can be held in-house. Grouped by the jurisdiction that governs the developer. The bars show where each model sits in its developer’s own range (hover for what each level means); they don’t compare developers. <span id="modelsUpdated"></span></p>
     <div class="notes" id="modelNotes"></div>
     <div class="poskey" id="poskey" aria-label="Place in the developer's range"></div>
-    <div class="seg" id="wfilter" role="group" aria-label="Weights" style="margin:6px 0 10px"></div>
-    <div class="tscroll"><table><thead><tr><th>Model</th><th>Developer</th><th>Weights</th><th>Released</th><th>Access</th><th>Published cyber evidence</th></tr></thead><tbody id="modelRows"></tbody></table></div>
+    <div class="seg" id="wfilter" role="group" aria-label="Weights" style="margin:6px 0 6px"></div>
+    <div class="seg" id="ufilter" role="group" aria-label="How it is used" style="margin:0 0 10px"></div>
+    <div class="tscroll"><table><thead><tr><th>Model</th><th>Developer</th><th>Weights</th><th>Released</th><th>Access and how it’s used</th><th>Published cyber evidence</th></tr></thead><tbody id="modelRows"></tbody></table></div>
   </div>
 
   <div id="view-agents" hidden>
@@ -401,8 +406,9 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
     </figure>
     <div class="notes" id="agentNotes"></div>
     <div class="seg" id="afilter" role="group" aria-label="Type" style="margin:6px 0 6px"></div>
-    <div class="seg" id="ofilter" role="group" aria-label="Open source" style="margin:0 0 10px"></div>
-    <div class="tscroll"><table class="agt"><thead><tr><th>Agent</th><th>Made by</th><th>Runs on</th><th>Can act on</th><th>Access</th><th>Published security evidence</th></tr></thead><tbody id="agentRows"></tbody></table></div>
+    <div class="seg" id="ofilter" role="group" aria-label="Open source" style="margin:0 0 6px"></div>
+    <div class="seg" id="aufilter" role="group" aria-label="How it is used" style="margin:0 0 10px"></div>
+    <div class="tscroll"><table class="agt"><thead><tr><th>Agent</th><th>Made by</th><th>Runs on</th><th>Can act on</th><th>Access and how it’s used</th><th>Published security evidence</th></tr></thead><tbody id="agentRows"></tbody></table></div>
   </div>
 
   <div id="view-benchmarks" hidden>
@@ -648,6 +654,8 @@ function renderSources(d){
     $("srcCats").appendChild(el("div",{cls:"scat"},[el("h4",{text:c.name}),el("p",{text:"Why: "+c.why}),ul]))});
   (d.changes||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).forEach(function(c){$("srcChanges").appendChild(el("tr",null,[el("td",{text:ukd(c.date)}),el("td",{text:c.change}),el("td",{text:c.why||""})]))});
 }
+function uvChips(list,key){var w=el("div",{cls:"uv"});if(!list||!list.length){w.appendChild(el("span",{cls:"none",text:"How it’s used: not confirmed"}));return w}list.forEach(function(t){w.appendChild(el("span",{cls:t,text:(key&&key[t])||t}))});return w}
+var uf="",auf="";
 var VIEWS=["glance","news","models","agents","benchmarks","regulation","standards","defence","reading","wider","sources"],modelsData=null,wf="",pf="";
 function syncPos(){[].forEach.call($("poskey").querySelectorAll("button[data-v]"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-v")===pf?"true":"false")});$("poskey").querySelector(".clear").hidden=!pf}
 function showView(){var v=(location.hash||"#glance").slice(1);if(VIEWS.indexOf(v)<0)v="glance";
@@ -659,12 +667,12 @@ function renderModels(){
   var tb=$("modelRows");tb.textContent="";if(!modelsData)return;
   var devs=modelsData.developers||{};
   var order=["United States","Europe","China","Sovereign programmes","Other"],cur=null;
-  modelsData.models.filter(function(m){return (!wf||m.weights===wf)&&(!pf||(m.position||"Not yet assessed")===pf)}).sort(function(a,b){var ja=order.indexOf(a.jurisdiction),jb=order.indexOf(b.jurisdiction);if(ja!==jb)return ja-jb;if(a.developer!==b.developer)return a.developer<b.developer?-1:1;var ra=posInfo(a.position).rank,rb=posInfo(b.position).rank;if(ra!==rb)return rb-ra;return (a.released||"")<(b.released||"")?1:-1}).forEach(function(m){
+  modelsData.models.filter(function(m){return (!wf||m.weights===wf)&&(!pf||(m.position||"Not yet assessed")===pf)&&(!uf||(m.used_via||[]).indexOf(uf)>=0)}).sort(function(a,b){var ja=order.indexOf(a.jurisdiction),jb=order.indexOf(b.jurisdiction);if(ja!==jb)return ja-jb;if(a.developer!==b.developer)return a.developer<b.developer?-1:1;var ra=posInfo(a.position).rank,rb=posInfo(b.position).rank;if(ra!==rb)return rb-ra;return (a.released||"")<(b.released||"")?1:-1}).forEach(function(m){
     if(m.jurisdiction!==cur){cur=m.jurisdiction;tb.appendChild(el("tr",{cls:"grp"},[el("td",{colspan:"6",text:cur})]))}
     var u=safe(m.evidence_url),pi=posInfo(m.position),dv=devs[m.developer]||{},du=safe(dv.url);
     tb.appendChild(el("tr",{"data-key":m.id},[el("td",null,[el("b",{text:m.name}),el("span",{cls:"pos",title:pi.means},[ladder(pi.rank,!pi.rank),pi.name])]),
       el("td",null,[m.developer,dv.ceo?el("div",{cls:"pub",title:dv.note||""},[(dv.label||"CEO")+": ",du?el("a",{href:du,target:"_blank",rel:"noopener noreferrer",text:dv.ceo}):dv.ceo]):null,dv.listing?el("div",{cls:"pub",title:(dv.listing_note?dv.listing_note+". ":"")+(dv.listing_as_of?"As of "+ukd(dv.listing_as_of):"")},[dv.listing]):null]),
-      el("td",null,[el("span",{cls:"w"+(m.weights==="Closed"?" closed":"")}),m.weights]),el("td",{text:m.released?ukd(m.released):"\u2013"}),el("td",{text:m.access}),
+      el("td",null,[el("span",{cls:"w"+(m.weights==="Closed"?" closed":"")}),m.weights]),el("td",{text:m.released?ukd(m.released):"\u2013"}),el("td",null,[m.access,uvChips(m.used_via,modelsData.used_via_key)]),
       el("td",null,m.cyber_evidence?[m.cyber_evidence+" ",u?el("a",{href:u,target:"_blank",rel:"noopener noreferrer",text:"source"}):null]:["\u2013"])]));
   });
   if(!tb.children.length)tb.appendChild(el("tr",null,[el("td",{colspan:"6",text:"No models match these filters."})]));
@@ -676,7 +684,9 @@ function loadModels(d){modelsData=d;$("modelsUpdated").textContent=d.updated?"La
   var cl=el("button",{type:"button",cls:"clear",text:"Show all",hidden:""});cl.addEventListener("click",function(){pf="";syncPos();renderModels()});pk.appendChild(cl);
   (d.notes||[]).forEach(function(n){$("modelNotes").appendChild(el("div",{cls:"note"},[el("b",{text:n.title}),n.text]))});
   ["","Closed","Open"].forEach(function(v){var b=el("button",{type:"button","data-v":v},[v?el("span",{cls:"w"+(v==="Closed"?" closed":"")}):null,(v?v+" weights":"All")]);b.addEventListener("click",function(){wf=v;[].forEach.call($("wfilter").children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});renderModels()});$("wfilter").appendChild(b)});
-  $("wfilter").firstChild.setAttribute("aria-pressed","true");renderModels();}
+  $("wfilter").firstChild.setAttribute("aria-pressed","true");
+  var uk=d.used_via_key||{};[""].concat(Object.keys(uk)).forEach(function(v,i){var b=el("button",{type:"button","aria-pressed":i?"false":"true",text:v?uk[v]:"Any way of using it"});b.addEventListener("click",function(){uf=v;[].forEach.call($("ufilter").children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});renderModels()});$("ufilter").appendChild(b)});
+  renderModels();}
 function loadRegulation(d){regStore=d;
   var fw=d.frameworks||[];var rows=[["What","what"],["Legal force","legal"],["Risk classes","risk"],["Applies to","applies"],["Focus","focus"],["Regulator / owner","owner"],["Teeth","teeth"],["AI angle","ai"],["Current status","status"]];
   $("regHead").appendChild(el("tr",null,[el("th",{text:""})].concat(fw.map(function(f){return el("th",{"data-key":f.name},[f.name,el("small",{text:f.sub||""})])}))));
@@ -722,13 +732,13 @@ function loadBench(d){benchStore=d;
 }
 var agentsData=null,af="",of="";
 function renderAgents(){var tb=$("agentRows");tb.textContent="";if(!agentsData)return;
-  agentsData.agents.filter(function(a){return (!af||a.type===af)&&(!of||(of==="Yes"?/^(Yes|Partly)/.test(a.open_source):a.open_source==="No"))}).forEach(function(a){
+  agentsData.agents.filter(function(a){return (!af||a.type===af)&&(!of||(of==="Yes"?/^(Yes|Partly)/.test(a.open_source):a.open_source==="No"))&&(!auf||(a.used_via||[]).indexOf(auf)>=0)}).forEach(function(a){
     var u=safe(a.url),su=safe(a.security_url);
     tb.appendChild(el("tr",{"data-key":a.name},[
       el("td",null,[u?el("a",{href:u,target:"_blank",rel:"noopener noreferrer"},[el("b",{text:a.name})]):el("b",{text:a.name}),el("div",{cls:"pub",text:a.type+" \u00b7 "+a.delivery.toLowerCase()+" \u00b7 open source: "+a.open_source})]),
       el("td",null,[a.maker,a.maker_note?el("div",{cls:"pub",text:a.maker_note}):null]),
       el("td",null,[a.runs_on,el("div",{cls:"pub",text:a.same_developer==="Yes"?"Same company as the model":a.same_developer==="No"?"Uses other companies\u2019 models":a.same_developer==="Mixed"?"Own and other companies\u2019 models":"Model maker not confirmed"})]),
-      el("td",{text:a.can_act_on}),el("td",{text:a.access}),
+      el("td",{text:a.can_act_on}),el("td",null,[a.access,uvChips(a.used_via,agentsData.used_via_key)]),
       el("td",null,a.security_evidence?[a.security_evidence+" ",su?el("a",{href:su,target:"_blank",rel:"noopener noreferrer",text:"source"}):null]:["None published found"])]))});
   if(!tb.children.length)tb.appendChild(el("tr",null,[el("td",{colspan:"6",text:"No agents match these filters."})]));}
 function seg(id,vals,labels,set){var c=$(id);vals.forEach(function(v,i){var b=el("button",{type:"button","data-v":v,"aria-pressed":i?"false":"true",text:labels[i]});b.addEventListener("click",function(){set(v);[].forEach.call(c.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});renderAgents()});c.appendChild(b)})}
@@ -737,6 +747,7 @@ function loadAgents(d){agentsData=d;$("agentsUpdated").textContent=d.updated?"Ch
   var types=[];d.agents.forEach(function(a){if(types.indexOf(a.type)<0)types.push(a.type)});types.sort();
   seg("afilter",[""].concat(types),["All types"].concat(types),function(v){af=v});
   seg("ofilter",["","Yes","No"],["Open or closed","Open source","Closed"],function(v){of=v});
+  var auk=d.used_via_key||{};seg("aufilter",[""].concat(Object.keys(auk)),["Any way of using it"].concat(Object.keys(auk).map(function(k){return auk[k]})),function(v){auf=v});
   renderAgents();}
 fetch("data/agents.json",{cache:"no-store"}).then(function(r){return r.json()}).then(loadAgents).catch(function(){});
 var widerData=null,wcat="";

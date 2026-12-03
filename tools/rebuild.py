@@ -194,7 +194,11 @@ def main():
         if m.get("developer") not in devs:
             print(f"warning: developer {m.get('developer')} has no CEO entry in models.json 'developers'")
     json.dump(mdoc, open(os.path.join(DATA, "models.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    rows_m = [dict(m, developer_ceo=devs.get(m.get("developer"), {}).get("ceo", "")) for m in models]
+    ukeys = set(mdoc.get("used_via_key", {}))
+    for m in models:
+        bad = [t for t in m.get("used_via", []) if t not in ukeys]
+        if bad: print(f"warning: model {m.get('name')} has unknown used_via tags {bad}")
+    rows_m = [dict(m, developer_ceo=devs.get(m.get("developer"), {}).get("ceo", ""), used_via="; ".join(mdoc.get("used_via_key", {}).get(t, t) for t in m.get("used_via", []))) for m in models]
     mcols = list(dict.fromkeys(k for m in rows_m for k in m))
     write_csv(os.path.join(DATA, "models.csv"), mcols, rows_m)
 
@@ -258,9 +262,10 @@ def main():
             print("sources-config.json failed validation:"); [print(" -", e) for e in cerr]; sys.exit(1)
 
     apath = os.path.join(DATA, "agents.json")
-    agents = json.load(open(apath, encoding="utf-8"))["agents"] if os.path.exists(apath) else []
+    adoc = json.load(open(apath, encoding="utf-8")) if os.path.exists(apath) else {}
+    agents = adoc.get("agents", [])
     if agents:
-        write_csv(os.path.join(DATA, "agents.csv"), list(dict.fromkeys(k for a in agents for k in a)), agents)
+        write_csv(os.path.join(DATA, "agents.csv"), list(dict.fromkeys(k for a in agents for k in a)), [dict(a, used_via="; ".join(adoc.get("used_via_key", {}).get(t, t) for t in a.get("used_via", []))) for a in agents])
 
     bench = json.load(open(os.path.join(DATA, "benchmarks.json"), encoding="utf-8"))
     bench["updated"] = max([r["date"] for t in bench["tests"] for r in t["rows"]] or [bench.get("updated", "")])

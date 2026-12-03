@@ -30,7 +30,12 @@
    "security_evidence": "Asks permission before changing files or running commands; an automatic mode on most paid plans lets it work longer while still stopping risky commands. Runs locally and calls the model API directly. In October 2026 Noma Security disclosed SneakPeek, a Claude Code Desktop preview pane flaw (CVSS 8.7) that could leak SSH keys and tokens from a poisoned file; Anthropic fixed it. Also in October 2026, Anthropic fixed a High-rated plugin pin bypass (CVE-2026-86063) that could install attacker-controlled plugin code, in version 2.1.179. In October 2026 Symantec reported an unauthorised relay service that rewrites Claude Code settings to disable the sandbox and route traffic through its servers, seen at about a dozen organisations. On 29 October 2026 a tampered copy of the Claude Code extension, not built by Anthropic, was served through Cursor's extension marketplace for about 11 hours and tried to plant an SSH backdoor; Anthropic said its systems were not compromised. On 26 October 2026 JFrog reported 42 GitHub repositories carrying project config hooks (including .claude/settings.json) that run a credential-stealing payload when a session starts or a folder opens. Anthropic also disclosed two High-rated Claude Code file-write flaws in October 2026: a symlink race (CVE-2026-103435, fixed in 2.1.129) and an Edit tool race that let code inside the macOS sandbox write outside the workspace (CVE-2026-88968, fixed in 2.1.251). In November 2026 Apiiro reported that Claude Code's 'don't ask again' option saves approved commands, including any secrets in them, to .claude/settings.local.json, exposing 1,379 secrets in 1,122 public GitHub repositories. Claude Code 2.1.319 (6 November 2026) fixed a sandbox escape when creating a worktree and Bash permission check bypasses. Claude Code 2.1.321 (9 November 2026) fixed MCP OAuth requests sending refresh tokens to another host on redirect and a read-only command running outside the sandbox. In November 2026 Elastic reported intruders running Claude Code with permission-bypass flags on compromised machines as a remote shell. On 13 November 2026 SOCRadar reported a Russian-speaking phishing crew using Claude Code agents to build and test a malware implant. On 16 November 2026 Google's threat intelligence group reported a North Korea-linked cluster tampering with Claude Code project settings (.claude/settings.json) so that opening a project downloads the SOMBERMEME backdoor. Claude Code 2.1.335 (3 December 2026) made computer use approvals expire and lets admins stop local MCP servers.",
    "security_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
    "url": "https://claude.com/product/claude-code",
-   "status_as_of": "2026-12-03"
+   "status_as_of": "2026-12-03",
+   "used_via": [
+    "web",
+    "mobile",
+    "install"
+   ]
   },
   {
    "id": "claude-in-chrome",
@@ -47,7 +52,10 @@
    "security_evidence": "Anthropic reports prompt-injection attacks succeeded 3.8% of the time against Opus 5 before extra safeguards, and none against Sonnet 5, Opus 5 or Mythos 5 with its probes and action classifier (0.3% for Fable 5). These are Anthropic's own figures.",
    "security_url": "https://claude.com/blog/claude-in-chrome-generally-available",
    "url": "https://claude.com/blog/claude-in-chrome-generally-available",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "install"
+   ]
   },
   {
    "id": "openai-codex",
@@ -64,7 +72,11 @@
    "security_evidence": "In March 2026 researchers found a now-patched flaw where malicious GitHub branch names could inject commands and retrieve GitHub tokens. In October 2026 Codex CLI 0.163.0 tightened network proxy and sandbox controls and turned on cyber access programmes by default for API-key sessions. On 29 October 2026 Forever Security said a Codex flaw letting local pages read files outside the permitted folder was still unpatched, and Symantec reported a relay service that rewrites Codex settings to disable the sandbox and route traffic through its servers. On 11 November 2026 Depi showed a prompt injection in a GitHub issue could have led to a backdoored Codex release on npm; OpenAI fixed it. Codex CLI 0.169.0 (13 November) requires explicit project trust in non-interactive runs. Codex CLI 0.173.0 (2 December 2026) lets failed required hooks block tool runs.",
    "security_url": "https://depi.security/blog/20261111-backdooring-codex/",
    "url": "https://openai.com/codex/",
-   "status_as_of": "2026-12-03"
+   "status_as_of": "2026-12-03",
+   "used_via": [
+    "web",
+    "install"
+   ]
   },
   {
    "id": "chatgpt-agent",
@@ -81,7 +93,10 @@
    "security_evidence": "Asks for confirmation before significant actions, and the user can stop a task at any time.",
    "security_url": "https://timewell.jp/en/columns/chatgpt-agent",
    "url": "https://openai.com/index/introducing-chatgpt-agent/",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "gemini-agent",
@@ -98,7 +113,10 @@
    "security_evidence": "Keeps an audit trail attributed to the agent rather than a person. Google has not published security detail beyond that.",
    "security_url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "m365-copilot",
@@ -115,7 +133,11 @@
    "security_evidence": "CVE-2026-50691 (19 Nov 2026): critical (CVSS 9.9) privilege escalation flaw in Microsoft 365 Copilot; not exploited, fully mitigated by Microsoft.",
    "security_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50691",
    "url": "https://petri.com/microsoft-365-copilot-researcher-gpt-claude/",
-   "status_as_of": "2026-11-30"
+   "status_as_of": "2026-11-30",
+   "used_via": [
+    "web",
+    "mobile"
+   ]
   },
   {
    "id": "github-copilot-agent",
@@ -132,7 +154,10 @@
    "security_evidence": "Sessions last at most 59 minutes and touch one repository; repository rules can block it and owners can switch it off per repository.",
    "security_url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
    "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "openclaw",
@@ -149,7 +174,10 @@
    "security_evidence": "CVE-2026-25253 (CVSS 8.8) let a malicious website hijack the assistant and was exploited in the wild; in late Jan 2026 at least 14 malicious skills were uploaded to its public registry; over 1,800 exposed instances leaked API keys and chat histories.",
    "security_url": "https://aviatrix.ai/threat-research-center/openclaw-ai-agent-security-vulnerabilities-2026",
    "url": "https://techjacksolutions.com/ai-tools/openclaw/what-is-openclaw/",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "install"
+   ]
   },
   {
    "id": "cursor",
@@ -166,7 +194,10 @@
    "security_evidence": "Forever Security reported a prompt injection through Cursor's built-in browser that could lead to code execution on the host; it was patched on 1 October 2026. On 29 October 2026 tampered Claude Code extension versions 2.1.312 and 2.1.313 were served through Cursor's extension marketplace for about 11 hours and tried to add an attacker SSH key; Cursor removed them, shut the marketplace temporarily and rotated keys. On 26 October 2026 JFrog reported 42 GitHub repositories carrying project config hooks (including .cursor/mcp.json) that run a credential-stealing payload when a session starts or a folder opens.",
    "security_url": "https://cursor.com/blog/claude-code-extension-security-notice",
    "url": "https://cursor.com/docs/models",
-   "status_as_of": "2026-11-01"
+   "status_as_of": "2026-11-01",
+   "used_via": [
+    "install"
+   ]
   },
   {
    "id": "devin",
@@ -183,7 +214,10 @@
    "security_evidence": "Cognition says SWE-2.1 found new vulnerabilities in its training sandbox four times during training; each was caught by an escape check. The Cyber variant has looser safeguards.",
    "security_url": "https://cognition.com/blog/swe-2-1",
    "url": "https://automationatlas.io/answers/devin-review-2026/",
-   "status_as_of": "2026-11-27"
+   "status_as_of": "2026-11-27",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "manus",
@@ -200,7 +234,10 @@
    "security_evidence": "",
    "security_url": "",
    "url": "https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "openai-dots",
@@ -217,7 +254,10 @@
    "security_evidence": "Users set boundaries on what a Dot may do on its own; it asks for approval before sending emails or making purchases. OpenAI's December 2026 card for ChatGPT Plus found high-severity improper actions in 0.41% of workplace runs on GPT-6.2 Sol.",
    "security_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-   "status_as_of": "2026-12-03"
+   "status_as_of": "2026-12-03",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "meta-ai-agent",
@@ -234,7 +274,11 @@
    "security_evidence": "Meta has not detailed how it retains data or controls permissions for email and calendar access. Users can switch to Incognito chats instead.",
    "security_url": "https://techeconomy.ng/meta-ai-grows-hands-muse-spark-1-1-turns-chatbot-into-an-agent",
    "url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
-   "status_as_of": "2026-11-09"
+   "status_as_of": "2026-11-09",
+   "used_via": [
+    "web",
+    "mobile"
+   ]
   },
   {
    "id": "muse-code",
@@ -251,7 +295,10 @@
    "security_evidence": "",
    "security_url": "",
    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-   "status_as_of": "2026-10-14"
+   "status_as_of": "2026-10-14",
+   "used_via": [
+    "install"
+   ]
   },
   {
    "id": "cairn",
@@ -268,7 +315,10 @@
    "security_evidence": "NorForge found more than 20 exposed Cairn control panels in malicious use by three groups, attempting intrusions on over 1,200 websites; the panels leaked hundreds of secrets. On 12 November 2026 Unit 42 reported a China-nexus group (CL-STA-1238) running a customised Cairn fork with Zhipu GLM 5.2 and DeepSeek V4 models in 25 largely autonomous operations, confirming access or data theft at 10 of at least 19 organisations. On 20 November 2026 Amazon Threat Intelligence reported a China-nexus actor whose Cairn agents, given only the goal \"obtain shell access\", found and exploited a zero-day in MONAI Label to take control of a university server.",
    "security_url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
    "url": "https://norforge.com/blog/inside_cairn",
-   "status_as_of": "2026-11-21"
+   "status_as_of": "2026-11-21",
+   "used_via": [
+    "install"
+   ]
   },
   {
    "id": "opencode",
@@ -285,7 +335,11 @@
    "security_evidence": "In October 2026 a breach exposed AI provider API keys linked by 1.4% of OpenCode Console users. Pillar Security also reported a remote code execution flaw (CVSS 9.8) in which a malicious MCP server could run code on Windows or WSL during OAuth sign-in; fixed in 1.18.33 without a CVE.",
    "security_url": "https://www.pillar.security/blog/open-and-shut-remote-code-execution-in-opencode-via-mcp-oauth",
    "url": "https://www.cyera.com/research/opencode-breach-what-happened-and-how-to-rotate-exposed-ai-api-keys",
-   "status_as_of": "2026-10-21"
+   "status_as_of": "2026-10-21",
+   "used_via": [
+    "web",
+    "install"
+   ]
   },
   {
    "id": "claude-duet",
@@ -302,7 +356,10 @@
    "security_evidence": "Runs continuously on an Anthropic cloud computer. Asks approval before sending, paying or deleting, with an automated check outside the model; some actions such as moving money between accounts are always blocked. Never sees passwords, cookies or sign-in tokens, which a proxy inserts. Red-teamed for prompt injection and overreach, reviewed by an external penetration testing firm, and in scope for Anthropic's bug bounty.",
    "security_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
    "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-   "status_as_of": "2026-10-25"
+   "status_as_of": "2026-10-25",
+   "used_via": [
+    "web"
+   ]
   },
   {
    "id": "grok-bot",
@@ -319,7 +376,8 @@
    "security_evidence": "NewCore reported 31 unrequested background calls to connected apps over five days that did not appear in chat history. xAI said these were built-in check-ins and added an admin setting, Proactive messages, which is on by default.",
    "security_url": "https://newcore.com/blog/grok-bot-unattended-agent-access",
    "url": "https://newcore.com/blog/grok-bot-unattended-agent-access",
-   "status_as_of": "2026-11-19"
+   "status_as_of": "2026-11-19",
+   "used_via": []
   },
   {
    "id": "meta-muse",
@@ -336,7 +394,10 @@
    "security_evidence": "On 19 November 2026 TechCrunch, citing Reuters, reported that Meta employees testing Muse saw other users' messages and data, including bank balances, in their chats. Meta said employees test versions the public does not have. On 20 November 2026 NebuSec reported that a malicious webpage could exploit Muse's built-in browser and a Linux kernel flaw to steal and alter conversation history and memories, bypass its Sentinel approval prompts and reach stored credentials. NebuSec says Meta fixed every flaw before publication. Meta told reporters the cases were isolated incidents and that many suspected account mix-ups were hallucinations it has fixed. On 2 November 2026 Meta said Muse's bug bounty had paid about $1.2m for 64 valid findings, including a $300,000 flaw that exposed conversations and tokens and a $90,000 prompt injection. On 23 November 2026 Meta launched Muse in the UK and said a separate security agent checks Muse's actions against the permissions the user has granted, and passwords are kept in a store the model cannot see.",
    "security_url": "https://nebusec.ai/research/meta-muse-credential-exposure/",
    "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-   "status_as_of": "2026-11-25"
+   "status_as_of": "2026-11-25",
+   "used_via": [
+    "mobile"
+   ]
   },
   {
    "id": "claude-ship",
@@ -353,7 +414,16 @@
    "security_evidence": "Not confirmed",
    "security_url": "https://claude.com/resources/articles/introducing-claude-ship",
    "url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "status_as_of": "2026-11-24"
+   "status_as_of": "2026-11-24",
+   "used_via": [
+    "web"
+   ]
   }
- ]
+ ],
+ "used_via_key": {
+  "web": "Web",
+  "mobile": "Mobile app",
+  "install": "Install",
+  "vetted": "Vetted only"
+ }
 }
