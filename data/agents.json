@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "explainer": [
   {
    "title": "The model is the brain, the agent is the hands",
@@ -27,10 +27,10 @@
    "open_source": "No",
    "can_act_on": "Files, terminal and shell, code execution, GitHub and GitLab, other tools via MCP connectors",
    "access": "Paid Claude plans (Pro, Max, Team, Enterprise) and API accounts",
-   "security_evidence": "Asks permission before changing files or running commands; an automatic mode on most paid plans lets it work longer while still stopping risky commands. Runs locally and calls the model API directly. In October 2026 Noma Security disclosed SneakPeek, a Claude Code Desktop preview pane flaw (CVSS 8.7) that could leak SSH keys and tokens from a poisoned file; Anthropic fixed it. Also in October 2026, Anthropic fixed a High-rated plugin pin bypass (CVE-2026-86063) that could install attacker-controlled plugin code, in version 2.1.179. In October 2026 Symantec reported an unauthorised relay service that rewrites Claude Code settings to disable the sandbox and route traffic through its servers, seen at about a dozen organisations. On 29 October 2026 a tampered copy of the Claude Code extension, not built by Anthropic, was served through Cursor's extension marketplace for about 11 hours and tried to plant an SSH backdoor; Anthropic said its systems were not compromised. On 26 October 2026 JFrog reported 42 GitHub repositories carrying project config hooks (including .claude/settings.json) that run a credential-stealing payload when a session starts or a folder opens. Anthropic also disclosed two High-rated Claude Code file-write flaws in October 2026: a symlink race (CVE-2026-103435, fixed in 2.1.129) and an Edit tool race that let code inside the macOS sandbox write outside the workspace (CVE-2026-88968, fixed in 2.1.251). In November 2026 Apiiro reported that Claude Code's 'don't ask again' option saves approved commands, including any secrets in them, to .claude/settings.local.json, exposing 1,379 secrets in 1,122 public GitHub repositories. Claude Code 2.1.319 (6 November 2026) fixed a sandbox escape when creating a worktree and Bash permission check bypasses. Claude Code 2.1.321 (9 November 2026) fixed MCP OAuth requests sending refresh tokens to another host on redirect and a read-only command running outside the sandbox. In November 2026 Elastic reported intruders running Claude Code with permission-bypass flags on compromised machines as a remote shell. On 13 November 2026 SOCRadar reported a Russian-speaking phishing crew using Claude Code agents to build and test a malware implant. On 16 November 2026 Google's threat intelligence group reported a North Korea-linked cluster tampering with Claude Code project settings (.claude/settings.json) so that opening a project downloads the SOMBERMEME backdoor.",
+   "security_evidence": "Asks permission before changing files or running commands; an automatic mode on most paid plans lets it work longer while still stopping risky commands. Runs locally and calls the model API directly. In October 2026 Noma Security disclosed SneakPeek, a Claude Code Desktop preview pane flaw (CVSS 8.7) that could leak SSH keys and tokens from a poisoned file; Anthropic fixed it. Also in October 2026, Anthropic fixed a High-rated plugin pin bypass (CVE-2026-86063) that could install attacker-controlled plugin code, in version 2.1.179. In October 2026 Symantec reported an unauthorised relay service that rewrites Claude Code settings to disable the sandbox and route traffic through its servers, seen at about a dozen organisations. On 29 October 2026 a tampered copy of the Claude Code extension, not built by Anthropic, was served through Cursor's extension marketplace for about 11 hours and tried to plant an SSH backdoor; Anthropic said its systems were not compromised. On 26 October 2026 JFrog reported 42 GitHub repositories carrying project config hooks (including .claude/settings.json) that run a credential-stealing payload when a session starts or a folder opens. Anthropic also disclosed two High-rated Claude Code file-write flaws in October 2026: a symlink race (CVE-2026-103435, fixed in 2.1.129) and an Edit tool race that let code inside the macOS sandbox write outside the workspace (CVE-2026-88968, fixed in 2.1.251). In November 2026 Apiiro reported that Claude Code's 'don't ask again' option saves approved commands, including any secrets in them, to .claude/settings.local.json, exposing 1,379 secrets in 1,122 public GitHub repositories. Claude Code 2.1.319 (6 November 2026) fixed a sandbox escape when creating a worktree and Bash permission check bypasses. Claude Code 2.1.321 (9 November 2026) fixed MCP OAuth requests sending refresh tokens to another host on redirect and a read-only command running outside the sandbox. In November 2026 Elastic reported intruders running Claude Code with permission-bypass flags on compromised machines as a remote shell. On 13 November 2026 SOCRadar reported a Russian-speaking phishing crew using Claude Code agents to build and test a malware implant. On 16 November 2026 Google's threat intelligence group reported a North Korea-linked cluster tampering with Claude Code project settings (.claude/settings.json) so that opening a project downloads the SOMBERMEME backdoor. Claude Code 2.1.335 (3 December 2026) made computer use approvals expire and lets admins stop local MCP servers.",
    "security_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
    "url": "https://claude.com/product/claude-code",
-   "status_as_of": "2026-11-17"
+   "status_as_of": "2026-12-03"
   },
   {
    "id": "claude-in-chrome",
@@ -61,10 +61,10 @@
    "open_source": "Partly (the command-line tool is open source; the app is not)",
    "can_act_on": "Files, terminal and shell, code execution in a sandbox, optional internet access, GitHub",
    "access": "Paid ChatGPT plans",
-   "security_evidence": "In March 2026 researchers found a now-patched flaw where malicious GitHub branch names could inject commands and retrieve GitHub tokens. In October 2026 Codex CLI 0.163.0 tightened network proxy and sandbox controls and turned on cyber access programmes by default for API-key sessions. On 29 October 2026 Forever Security said a Codex flaw letting local pages read files outside the permitted folder was still unpatched, and Symantec reported a relay service that rewrites Codex settings to disable the sandbox and route traffic through its servers. On 11 November 2026 Depi showed a prompt injection in a GitHub issue could have led to a backdoored Codex release on npm; OpenAI fixed it. Codex CLI 0.169.0 (13 November) requires explicit project trust in non-interactive runs.",
+   "security_evidence": "In March 2026 researchers found a now-patched flaw where malicious GitHub branch names could inject commands and retrieve GitHub tokens. In October 2026 Codex CLI 0.163.0 tightened network proxy and sandbox controls and turned on cyber access programmes by default for API-key sessions. On 29 October 2026 Forever Security said a Codex flaw letting local pages read files outside the permitted folder was still unpatched, and Symantec reported a relay service that rewrites Codex settings to disable the sandbox and route traffic through its servers. On 11 November 2026 Depi showed a prompt injection in a GitHub issue could have led to a backdoored Codex release on npm; OpenAI fixed it. Codex CLI 0.169.0 (13 November) requires explicit project trust in non-interactive runs. Codex CLI 0.173.0 (2 December 2026) lets failed required hooks block tool runs.",
    "security_url": "https://depi.security/blog/20261111-backdooring-codex/",
    "url": "https://openai.com/codex/",
-   "status_as_of": "2026-11-14"
+   "status_as_of": "2026-12-03"
   },
   {
    "id": "chatgpt-agent",
@@ -207,17 +207,17 @@
    "name": "Dots",
    "maker": "OpenAI",
    "maker_note": "Launched at DevDay on 29 Sep 2026; one Dot per user at launch.",
-   "runs_on": "OpenAI models (not named)",
+   "runs_on": "OpenAI models, mainly GPT-6.2 Sol for ChatGPT Plus",
    "same_developer": "Yes",
    "type": "General-purpose agent",
    "delivery": "Hosted service",
    "open_source": "No",
    "can_act_on": "Always on: uses a computer and connected apps to research, draft documents and write software; reached through ChatGPT, Slack or Microsoft Teams",
-   "access": "ChatGPT Pro and Business Premium first; beta for Enterprise, Edu and Healthcare, off unless an admin enables it",
-   "security_evidence": "Users set boundaries on what a Dot may do on its own; admins control whether it is enabled. OpenAI has published no further security detail.",
-   "security_url": "https://letsdatascience.com/news/openai-introduces-dots-always-on-ai-agents-at-devday-2026-2ced4872",
-   "url": "https://news.bloombergtax.com/private-equity/openai-unveils-always-on-ai-agent-dots-new-500-paid-tier",
-   "status_as_of": "2026-10-14"
+   "access": "ChatGPT Plus, Pro and Business, including the UK, EEA and Switzerland; on by default for Enterprise (from 2 December 2026)",
+   "security_evidence": "Users set boundaries on what a Dot may do on its own; it asks for approval before sending emails or making purchases. OpenAI's December 2026 card for ChatGPT Plus found high-severity improper actions in 0.41% of workplace runs on GPT-6.2 Sol.",
+   "security_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "status_as_of": "2026-12-03"
   },
   {
    "id": "meta-ai-agent",

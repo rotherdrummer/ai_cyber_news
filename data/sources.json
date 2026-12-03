@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -399,6 +399,11 @@
      "name": "arXiv (cs.CR preprints)",
      "url": "https://arxiv.org/list/cs.CR/recent",
      "added": "2026-11-30"
+    },
+    {
+     "name": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/cybersecurity/",
+     "added": "2026-12-03"
     }
    ]
   },
@@ -1231,6 +1236,21 @@
    "date": "2026-12-02",
    "change": "Moved Amazon from hints to core",
    "why": "Rule 1(ii): Amazon became a frontier AI developer in data/models.json with the open-weight Ergo release on 1 December 2026, and it has already published News items (Amazon Threat Intelligence, 13 and 20 November 2026)."
+  },
+  {
+   "date": "2026-12-03",
+   "change": "Added https://aws.amazon.com/blogs/aws/ to Amazon",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-03",
+   "change": "Added https://www.gov.uk/api/search.json?filter_organisations=cabinet-office&order=-public_timestamp to Cabinet Office",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-03",
+   "change": "Added Nextgov/FCW to hints",
+   "why": "Rule 2: Nextgov/FCW published 2 items in data/items.json in the last 90 days (the ARTEX CIA and ODNI breach report and the NATO agency report on 2 December 2026)."
   }
  ]
 }

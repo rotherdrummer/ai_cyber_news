@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,30 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-7c3e91a2d4",
+   "date": "2026-12-02",
+   "category": "Model launch",
+   "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate audio models",
+   "publisher": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "summary": "Google releases Gemini 4 audio models for live conversation and live translation through its apps and API.",
+   "why_not_cyber": "A model launch with no published cyber evidence.",
+   "source_relation": "Original source",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "wf-b81f05e6a9",
+   "date": "2026-12-02",
+   "category": "Legal and policy",
+   "title": "EU AI Act ban on AI nudification apps and AI-generated child sexual abuse material starts to apply",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "summary": "The ban now applies, with fines of up to 35 million euros or 7% of turnover. Feedback on draft guidelines closes on 8 January 2027.",
+   "why_not_cyber": "A content harms ban with no cyber security angle.",
+   "source_relation": "Original source",
+   "added": "2026-12-03"
+  },
   {
    "id": "wf-c18eaf135f",
    "date": "2026-12-01",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -708,12 +708,12 @@
    "jurisdiction": "China",
    "weights": "Closed",
    "released": "2026-11-23",
-   "access": "GLM Coding Plan subscribers only; API and open weights held back until security assessment and safety hardening are complete",
+   "access": "GLM Coding Plan subscribers, Z.ai API and Mistral Cloud (from 2 December 2026); open weights still held back",
    "tier": "Flagship, about 750 billion parameters",
    "position": "Flagship",
    "cyber_evidence": "None published",
-   "evidence_url": "https://docs.z.ai/guides/llm/glm-5.4",
-   "updated": "2026-11-24"
+   "evidence_url": "https://mistral.ai/news/glm-5-4/",
+   "updated": "2026-12-03"
   },
   {
    "id": "amazon-ergo",
