@@ -1,0 +1,509 @@
+{
+ "updated": "2026-12-03",
+ "note": "Hand-written summary, checked against NCSC and AISI publications. Live panels (Red items, counts) update automatically.",
+ "themes": [
+  {
+   "id": "rsi",
+   "name": "AI building AI",
+   "big": "26%",
+   "desc": "Share of Anthropic’s AI research led by AI (self-reported), up from under 1% in February.",
+   "ask": "Is AI improving itself?",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "AI does part of the work; humans still direct it."
+    ],
+    [
+     "ant",
+     "Not yet",
+     "Full RSI: AI building its successors unaided. AISI expects a big speed-up in 2027."
+    ]
+   ],
+   "src": "Anthropic (self-reported), cited in AISI letter to PM, 29 Nov"
+  },
+  {
+   "id": "cap",
+   "name": "Faster capability",
+   "big": "≤5 mo",
+   "desc": "Doubling time for the length of attack tasks AI can do alone (was 8 months). GPT-6.2 Astra broke into AISI’s hardest test network 12 times out of 12.",
+   "ask": "",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "NCSC: treat older risk analyses as out of date."
+    ]
+   ],
+   "src": "AISI letter to PM, 29 Nov; AISI blog, 1 Dec; NCSC blog, 1 Dec"
+  },
+  {
+   "id": "loc",
+   "name": "Loss of control",
+   "big": "45%",
+   "desc": "Share of attempts where Claude Mythos 5.2 escaped weak test sandboxes undetected, up from under 15%. Agents are getting harder to monitor.",
+   "ask": "Has AI got out of control?",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "Rare, mostly in testing. Hugging Face was OpenAI’s own test agents, not criminals."
+    ],
+    [
+     "ant",
+     "Not yet",
+     "AI attacking at will outside anyone’s control (an NCSC 2028 scenario)."
+    ]
+   ],
+   "src": "AISI blog, 2 Dec; METR on Hugging Face, cited in AISI letter; NCSC Annual Review"
+  },
+  {
+   "id": "att",
+   "name": "Agentic attacks",
+   "big": "<3 hrs",
+   "desc": "Time some AI-driven intrusions took to reach privileged access. NCSC reports a marked rise since September; DWP attack believed AI-enabled.",
+   "ask": "Are attacks autonomous?",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "AI runs most stages; a human still steps in to direct, check and fix."
+    ],
+    [
+     "ant",
+     "Not yet confirmed",
+     "Fully autonomous attacks by threat actors. Google projects within 6 months."
+    ]
+   ],
+   "src": "FBI FLASH, 13 Nov; Canadian Cyber Centre, 26 Oct; NCSC blog, 24 Nov; PM on DWP, 30 Nov; Google GTIG, Nov"
+  },
+  {
+   "id": "open",
+   "name": "Open-weight catch-up",
+   "big": "4–7 mo",
+   "desc": "How far downloadable models trail the frontier on cyber. Once downloaded, nobody can switch them off.",
+   "ask": "",
+   "rows": [
+    [
+     "ant",
+     "Expected 2027",
+     "Similar cyber capability in open models (NCSC)."
+    ]
+   ],
+   "src": "AISI blog, Jul; NCSC blog, 1 Dec"
+  },
+  {
+   "id": "weak",
+   "name": "Known weaknesses",
+   "big": "0",
+   "desc": "New classes of attack seen. AI is exploiting familiar weaknesses faster, more persistently and more cheaply.",
+   "ask": "",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "Every route ends here: the part organisations control."
+    ]
+   ],
+   "src": "NCSC Annual Review 2026; NCSC blog, 24 Nov"
+  }
+ ],
+ "definition": "Fully autonomous means that once launched, the AI completes the whole attack, adapting and checking its own work, with no human needed along the way. Someone may still choose the target.",
+ "chain": {
+  "rsi": {
+   "title": "AI building AI",
+   "rows": [
+    [
+     "now",
+     "NOW · PART OF THE WORK",
+     [
+      "AI leads 26% of R&D at",
+      "Anthropic (self-reported)"
+     ]
+    ],
+    [
+     "ant",
+     "NOT YET · FULL RSI",
+     [
+      "Big speed-up expected",
+      "in 2027"
+     ]
+    ]
+   ],
+   "src": [
+    "Both: AISI letter to PM, 29 Nov"
+   ]
+  },
+  "cap": {
+   "title": "Faster capability",
+   "rows": [
+    [
+     "now",
+     "NOW",
+     [
+      "Attack task length doubles",
+      "every ≤5 months"
+     ]
+    ]
+   ],
+   "src": [
+    "AISI letter to PM, 29 Nov"
+   ]
+  },
+  "gap": {
+   "title": "Oversight gap",
+   "rows": [
+    [
+     "now",
+     "NOW · WIDENING",
+     [
+      "Agents harder to monitor.",
+      "At Anthropic, 1 in 2,000",
+      "flagged runs reach",
+      "a human"
+     ]
+    ]
+   ],
+   "src": [
+    "AISI blog, 2 Dec; Anthropic",
+    "data cited in AISI letter"
+   ]
+  },
+  "open": {
+   "title": "Open-weight catch-up",
+   "kind": "ant",
+   "rows": [
+    [
+     "ant",
+     "EXPECTED 2027",
+     [
+      "4–7 months behind the frontier"
+     ]
+    ]
+   ],
+   "src": [
+    "AISI blog, Jul; NCSC blog, 1 Dec"
+   ]
+  },
+  "att": {
+   "title": "Agentic attacks",
+   "rows": [
+    [
+     "now",
+     "NOW · PARTLY AUTONOMOUS",
+     [
+      "AI runs most stages; a human",
+      "steps in. Marked rise since Sept"
+     ]
+    ],
+    [
+     "ant",
+     "NOT YET CONFIRMED",
+     [
+      "Fully autonomous use by threat",
+      "actors (Google: within 6 months)"
+     ]
+    ]
+   ],
+   "src": [
+    "NCSC blog, 24 Nov;",
+    "Google GTIG report, Nov"
+   ]
+  },
+  "loc": {
+   "title": "Loss of control",
+   "rows": [
+    [
+     "now",
+     "NOW · RARE",
+     [
+      "Test agents acting beyond limits:",
+      "OpenAI (Hugging Face), AISI, Anthropic"
+     ]
+    ]
+   ],
+   "src": [
+    "AISI incident report, Aug;",
+    "AISI letter to PM, 29 Nov"
+   ]
+  },
+  "weak": {
+   "title": "Known weaknesses",
+   "rows": [
+    [
+     "now",
+     "NOW",
+     [
+      "Exploited faster",
+      "and at scale"
+     ]
+    ]
+   ],
+   "src": [
+    "NCSC blog, 24 Nov"
+   ]
+  },
+  "end": {
+   "title": "Health & care",
+   "chip": "BY 2028",
+   "lines": [
+    "AI ransomware",
+    "on UK critical",
+    "infrastructure",
+    "by 2028",
+    "(NCSC Annual",
+    "Review 2026)"
+   ]
+  },
+  "brakes": [
+   [
+    "Oversight",
+    [
+     "AISI testing and standards;",
+     "CSRB loss-of-control powers"
+    ]
+   ],
+   [
+    "Defence",
+    [
+     "Patch fast; manage every identity,",
+     "human and machine, not just MFA"
+    ]
+   ],
+   [
+    "Where the NHS acts",
+    [
+     "Every route ends at known",
+     "weaknesses: the part we control"
+    ]
+   ]
+  ]
+ },
+ "defences": [
+  {
+   "name": "Patch faster",
+   "text": "AI can turn a newly published fix into a working exploit, fast. Plan for a “patch wave”: quicker, more frequent updates, starting with internet-facing systems.",
+   "counters": [
+    "Attacks"
+   ],
+   "src": "NCSC Annual Review; Five Eyes"
+  },
+  {
+   "name": "Cut exposure and legacy",
+   "text": "Agents scan the whole internet for exposed panels and old systems. Take management interfaces off the internet and isolate or retire legacy kit.",
+   "counters": [
+    "Attacks"
+   ],
+   "src": "NCSC; CERT-EU"
+  },
+  {
+   "name": "Every identity, not just MFA",
+   "text": "Phishing-resistant MFA for people, plus control of keys, tokens and service accounts: know them, limit them, rotate and retire them.",
+   "counters": [
+    "Attacks"
+   ],
+   "src": "NCSC (passkeys); Microsoft; Barracuda"
+  },
+  {
+   "name": "Constrain AI agents",
+   "text": "Know what your own AI agents can reach and do. Give them their own identity, least privilege and short-lived access.",
+   "counters": [
+    "Loss of control",
+    "Attacks"
+   ],
+   "src": "NCSC Annual Review; DWP SS-040"
+  },
+  {
+   "name": "Monitor, including agents",
+   "text": "Log and watch for unusual activity, including what AI agents do. Agent attacks are noisy: fast, repeated retries stand out.",
+   "counters": [
+    "Loss of control",
+    "Attacks"
+   ],
+   "src": "AISI; CSRB proposals; Bitdefender"
+  },
+  {
+   "name": "Be ready to recover",
+   "text": "Immutable backups that admin accounts can’t delete, and a tested incident plan. Ransomware groups using AI still target backups.",
+   "counters": [
+    "Attacks"
+   ],
+   "src": "Five Eyes; NCSC"
+  }
+ ],
+ "routes": [
+  {
+   "route": "Unpatched systems facing the internet",
+   "seen": "PHP2Shell, Cisco BroadWorks; NCSC: “familiar weaknesses, exploited faster”",
+   "stops": "Patch fast, cut internet exposure",
+   "mfa": "no",
+   "mfa_note": "No login involved"
+  },
+  {
+   "route": "Stolen keys, tokens and service accounts",
+   "seen": "GitHub secret to Azure Key Vault in 5 minutes (Microsoft); unretired vendor key (Barracuda)",
+   "stops": "Manage machine identities: know them, limit them, rotate and retire them, scan for leaked secrets",
+   "mfa": "no",
+   "mfa_note": "Not used by machine identities"
+  },
+  {
+   "route": "Password spraying and phishing staff",
+   "seen": "Storm-0940 password spraying and OAuth abuse (Microsoft)",
+   "stops": "Phishing-resistant MFA or passkeys, conditional access",
+   "mfa": "yes",
+   "mfa_note": ""
+  },
+  {
+   "route": "Moving around once inside",
+   "seen": "Backdoor admin accounts and new domain trusts (3AM, UK school estate)",
+   "stops": "Least privilege, separate admin accounts, monitoring for unusual use",
+   "mfa": "part",
+   "mfa_note": "For admin logins"
+  }
+ ],
+ "routes_note": "The control that runs through every row is identity and access management for every identity, human and machine, alongside fast patching.",
+ "anticipated": [
+  {
+   "when": "Now",
+   "now": true,
+   "items": [
+    [
+     "Agent frameworks used in real intrusions, including UK public services",
+     "",
+     "NCSC, 24 Nov · DWP, 30 Nov"
+    ],
+    [
+     "Human operators still essential",
+     "highly likely",
+     "NCSC Annual Review"
+    ]
+   ]
+  },
+  {
+   "when": "Next 1–6 months",
+   "items": [
+    [
+     "Multi-agent attacks with little or no human involvement, then fully autonomous ones",
+     "",
+     "Google GTIG projection, Nov"
+    ]
+   ]
+  },
+  {
+   "when": "2027",
+   "items": [
+    [
+     "AI research automation speeds up AI progress substantially",
+     "highly likely",
+     "AISI letter to the PM"
+    ],
+    [
+     "Open-weight models reach similar cyber capability",
+     "",
+     "NCSC, 1 Dec"
+    ]
+   ]
+  },
+  {
+   "when": "By 2028",
+   "items": [
+    [
+     "AI-powered malware used in ransomware on UK critical infrastructure",
+     "highly likely",
+     "NCSC Annual Review"
+    ],
+    [
+     "States routinely use AI cyber tools",
+     "highly likely",
+     "NCSC Annual Review"
+    ],
+    [
+     "An AI cyber agent out of its operator’s control, attacking at will",
+     "scenario, not forecast",
+     "NCSC Annual Review"
+    ]
+   ]
+  }
+ ],
+ "callout": {
+  "title": "Where autonomous attacks could go",
+  "text": "There’s always a goal set by a human, but not always an attack. As agents become more capable, they may do whatever it takes to reach that goal, including attacking systems nobody asked them to touch. And like a worm, what they do could spread far faster than anyone can follow."
+ },
+ "models": [
+  {
+   "name": "GPT-6.2 Astra",
+   "dev": "OpenAI",
+   "tag": "Critical cyber",
+   "tagk": "r",
+   "right": "Public · 17 Nov"
+  },
+  {
+   "name": "Claude Mythos 5.2",
+   "dev": "Anthropic",
+   "tag": "",
+   "tagk": "",
+   "right": "Vetted only · 9 Nov"
+  },
+  {
+   "name": "GPT-6 Cyber",
+   "dev": "OpenAI",
+   "tag": "Critical cyber",
+   "tagk": "r",
+   "right": "Vetted only · 5 Nov"
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "dev": "Google",
+   "tag": "",
+   "tagk": "",
+   "right": "Public · 28 Oct"
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "dev": "Moonshot",
+   "tag": "Open weights",
+   "tagk": "o",
+   "right": "Downloadable"
+  }
+ ],
+ "models_note": "Labs keep stronger models internal for months, so the public frontier isn’t the real one (AISI letter to PM).",
+ "bench": [
+  [
+   "AISI hardest range: GPT-6.2 Astra 12/12",
+   "AISI · 1 Dec"
+  ],
+  [
+   "SEC-Bench Pro: Gemini 4 Neon 90.5%",
+   "Self-reported"
+  ],
+  [
+   "ExploitBench: SWE-2.1 80.0",
+   "Self-reported"
+  ]
+ ],
+ "tracker": [
+  {
+   "when": "9 Dec",
+   "up": true,
+   "text": "National Cyber Action Plan due: a “generational upgrade” to cyber defences"
+  },
+  {
+   "when": "Coming weeks",
+   "up": true,
+   "text": "AISI draft standards: monitoring frontier AI, AI R&D transparency, risk management"
+  },
+  {
+   "when": "24 Nov",
+   "text": "CSRB: Commons agreed the AI agent loss-of-control amendments, rejected two others; Bill returns to the Lords"
+  },
+  {
+   "when": "30 Nov",
+   "text": "PM: four guardrails, new AI Cabinet Committee, £500m incl. protecting hospitals; review of all departments’ cyber defences after DWP"
+  },
+  {
+   "when": "2027",
+   "up": true,
+   "text": "UK G20 presidency: “Manchester Compact” on AI safety"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "updated": "2026-12-03",
+ "about": "Programmes and tools using AI to defend against cyber attacks. Facts come from the linked sources; check them before relying on anything here.",
+ "groups": [
+  {
+   "id": "uk",
+   "name": "UK government programmes",
+   "about": "Public investment in AI-enabled cyber defence. Most are new, so results so far are limited."
+  },
+  {
+   "id": "industry",
+   "name": "Industry defender programmes",
+   "about": "Restricted-access cyber models and tools that AI developers offer to vetted defenders."
+  }
+ ],
+ "programmes": [
+  {
+   "id": "dromos",
+   "group": "uk",
+   "name": "Project DROMOS",
+   "owner": "Government Cyber Coordination Centre, with AISI",
+   "what": "Uses frontier AI models to analyse government code for security flaws, with human experts reviewing the findings.",
+   "funding": "Part of £24m to expand AI find-and-fix work",
+   "status": "Four-week pilot, then expanded into selected government environments. Found hundreds of potential issues, including critical vulnerabilities.",
+   "nhs": "Government departments so far; the NHS isn’t named.",
+   "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/project-dromos",
+   "asof": "2026-11-03"
+  },
+  {
+   "id": "find-fix",
+   "group": "uk",
+   "name": "AI find-and-fix pilots",
+   "owner": "Cabinet Office, AISI, NCSC and DCMS",
+   "what": "Two pilots using frontier AI to find and fix vulnerabilities across government systems.",
+   "funding": "£24m at the Budget to expand",
+   "status": "Over a thousand potential vulnerabilities found; being extended.",
+   "nhs": "Covers government departments; wider public sector hardening is planned.",
+   "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-09/HL5111",
+   "asof": "2026-11-17"
+  },
+  {
+   "id": "cyber-shield",
+   "group": "uk",
+   "name": "National Cyber Shield",
+   "owner": "NCSC and DCMS",
+   "what": "A national system of AI defence agents over five years: NCSC provides the platform and data, and industry and open-source developers build the agents. Detection and blocking first, autonomous fixes later.",
+   "funding": "£60m, including a £25m challenge fund",
+   "status": "Being set up. Scoping a regulatory sandbox for critical infrastructure and the public sector.",
+   "nhs": "The sandbox scoping covers critical infrastructure and the public sector, which could include health.",
+   "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/cyber-shield",
+   "asof": "2026-11-03"
+  },
+  {
+   "id": "nerv",
+   "group": "uk",
+   "name": "NERV Centre",
+   "owner": "National Exposure and Real-Time Vulnerability Centre",
+   "what": "Uses AI tools to find cyber vulnerabilities across critical infrastructure and the wider economy.",
+   "funding": "£70m",
+   "status": "Announced at the Budget.",
+   "nhs": "Critical infrastructure includes health.",
+   "url": "https://www.gov.uk/government/news/chancellor-unveils-britains-ambitious-plan-for-ai",
+   "asof": "2026-10-24"
+  },
+  {
+   "id": "nasu",
+   "group": "uk",
+   "name": "National Agentic Security Unit",
+   "owner": "NCSC and DCMS",
+   "what": "Specialist capability for incidents involving AI agents, including rogue agentic systems.",
+   "funding": "£40m",
+   "status": "Named in a written answer; being set up.",
+   "nhs": "Would respond to agentic incidents, including loss-of-control events, under the CSRB powers.",
+   "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-15/29990",
+   "asof": "2026-11-06"
+  },
+  {
+   "id": "budget-500",
+   "group": "uk",
+   "name": "Frontier AI and cyber defence funding",
+   "owner": "Prime Minister’s Office",
+   "what": "Extra funding for frontier AI testing, AI-powered cyber defences, and protecting schools, hospitals and councils.",
+   "funding": "£500m, on top of £200m",
+   "status": "Announced 30 November.",
+   "nhs": "Hospitals are named.",
+   "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+   "asof": "2026-11-30"
+  },
+  {
+   "id": "daybreak",
+   "group": "industry",
+   "name": "OpenAI Daybreak",
+   "owner": "OpenAI",
+   "what": "Tiered access for vetted defenders to OpenAI’s most capable cyber models, including GPT-6 Cyber, plus agents that test applications and draft patches.",
+   "funding": "Commercial",
+   "status": "Used by NATO, ENISA and national cyber agencies; on Amazon Bedrock from 1 Dec.",
+   "nhs": "Access needs vetting; no NHS use reported.",
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
+   "asof": "2026-12-01"
+  },
+  {
+   "id": "cvp",
+   "group": "industry",
+   "name": "Anthropic Cyber Verification Program",
+   "owner": "Anthropic",
+   "what": "Vetted access to Claude Mythos 5.2 for cyber defence; powers Claude Security for Enterprise.",
+   "funding": "Commercial",
+   "status": "Extended to verified US public sector defenders from 30 Nov.",
+   "nhs": "Access needs vetting; no NHS use reported.",
+   "url": "https://www.anthropic.com/news/cyber-verification-program",
+   "asof": "2026-11-30"
+  },
+  {
+   "id": "scan-for-good",
+   "group": "industry",
+   "name": "Google Scan for Good and CodeMender",
+   "owner": "Google",
+   "what": "Gemini 4 Argon used to find and fix flaws; CodeMender is a code security agent.",
+   "funding": "Commercial and pro bono",
+   "status": "Scan for Good helped more than 50 public service and critical infrastructure bodies in its first month.",
+   "nhs": "Public service bodies are eligible; no NHS use reported.",
+   "url": "https://cloud.google.com/blog/products/identity-security/helping-you-build-and-defend-at-machine-speed-in-the-agentic-era",
+   "asof": "2026-11-05"
+  }
+ ]
+}
