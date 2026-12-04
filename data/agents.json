@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "explainer": [
   {
    "title": "The model is the brain, the agent is the hands",
@@ -181,9 +181,9 @@
   },
   {
    "id": "cursor",
-   "name": "Cursor",
+   "name": "Grok Build (formerly Cursor)",
    "maker": "Cursor (now owned by SpaceX)",
-   "maker_note": "SpaceX completed its $60bn purchase on 14 Aug 2026. SpaceX also owns xAI.",
+   "maker_note": "SpaceX completed its $60bn purchase on 14 Aug 2026. SpaceX also owns xAI. On 2 December 2026 OpenAI dropped its planned cutoff of model access after a new deal with SpaceX, and referred to the product as Grok Build (formerly Cursor).",
    "runs_on": "A choice of models from Anthropic, OpenAI, Google, xAI and Meta, plus Cursor's own Composer",
    "same_developer": "Mixed",
    "type": "Coding agent",
@@ -194,7 +194,7 @@
    "security_evidence": "Forever Security reported a prompt injection through Cursor's built-in browser that could lead to code execution on the host; it was patched on 1 October 2026. On 29 October 2026 tampered Claude Code extension versions 2.1.312 and 2.1.313 were served through Cursor's extension marketplace for about 11 hours and tried to add an attacker SSH key; Cursor removed them, shut the marketplace temporarily and rotated keys. On 26 October 2026 JFrog reported 42 GitHub repositories carrying project config hooks (including .cursor/mcp.json) that run a credential-stealing payload when a session starts or a folder opens.",
    "security_url": "https://cursor.com/blog/claude-code-extension-security-notice",
    "url": "https://cursor.com/docs/models",
-   "status_as_of": "2026-11-01",
+   "status_as_of": "2026-12-04",
    "used_via": [
     "install"
    ]

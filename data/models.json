@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -916,6 +916,23 @@
     "coding",
     "api",
     "cloud",
+    "download"
+   ]
+  },
+  {
+   "id": "qwen-4-35b-a3b",
+   "name": "Qwen4-35B-A3B",
+   "developer": "Alibaba",
+   "jurisdiction": "China",
+   "weights": "Open",
+   "released": "2026-12-03",
+   "access": "Open weights on Hugging Face under Apache 2.0",
+   "tier": "Open-weight mixture-of-experts, 35 billion parameters (3 billion active), 1M-token context",
+   "position": "Fast and low-cost",
+   "cyber_evidence": "No cyber or safety evaluation results published",
+   "evidence_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "updated": "2026-12-04",
+   "used_via": [
     "download"
    ]
   }

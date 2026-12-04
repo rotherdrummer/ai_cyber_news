@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -115,6 +115,11 @@
      "name": "MHRA MedRegs blog: National Commission on AI in healthcare",
      "url": "https://medregs.blog.gov.uk/category/national-commission-into-the-regulation-of-ai-in-healthcare/",
      "added": "2026-12-01"
+    },
+    {
+     "name": "Department for Work and Pensions",
+     "url": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+     "added": "2026-12-04"
     }
    ]
   },
@@ -276,6 +281,11 @@
      "name": "Amazon (AWS security blog, Amazon Threat Intelligence and model announcements)",
      "url": "https://aws.amazon.com/blogs/security/",
      "added": "2026-12-02"
+    },
+    {
+     "name": "DeepSeek (news and transparency)",
+     "url": "https://api-docs.deepseek.com/news/",
+     "added": "2026-12-04"
     }
    ]
   },
@@ -404,6 +414,11 @@
      "name": "Nextgov/FCW",
      "url": "https://www.nextgov.com/cybersecurity/",
      "added": "2026-12-03"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/",
+     "added": "2026-12-04"
     }
    ]
   },
@@ -536,6 +551,16 @@
      "name": "CloudSEK",
      "url": "https://www.cloudsek.com/blog",
      "added": "2026-12-01"
+    },
+    {
+     "name": "NebuSec",
+     "url": "https://nebusec.ai/research/",
+     "added": "2026-12-04"
+    },
+    {
+     "name": "Sophos",
+     "url": "https://www.sophos.com/en-us/blog",
+     "added": "2026-12-04"
     }
    ]
   },
@@ -1251,6 +1276,31 @@
    "date": "2026-12-03",
    "change": "Added Nextgov/FCW to hints",
    "why": "Rule 2: Nextgov/FCW published 2 items in data/items.json in the last 90 days (the ARTEX CIA and ODNI breach report and the NATO agency report on 2 December 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added DeepSeek to core",
+   "why": "Rule 1(ii): DeepSeek is a frontier developer listed in data/models.json and published its first News item, its AI systemic risk policy naming cyber-offense as a red-line area (3 December 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added NebuSec to hints",
+   "why": "Rule 2: NebuSec published 2 items in data/items.json in the last 90 days (the Meta Muse takeover on 20 November and the ARTEX decoy research on 28 November 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added Department for Work and Pensions to hints",
+   "why": "Rule 2: DWP published 2 items in data/items.json in the last 90 days (its AI security standard SS-040 on 10 November and its attack update on 3 December 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added Sophos to hints",
+   "why": "Rule 2: Sophos published 2 items in data/items.json in the last 90 days (GOLD OGRE on 29 October and the ARTEX financial campaign on 2 December 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added The Decoder to hints",
+   "why": "Rule 2: The Decoder published 2 items in data/items.json in the last 90 days (Qwen3.8 routing on 27 October and the BSI post-quantum report on 3 December 2026)."
   }
  ]
 }
