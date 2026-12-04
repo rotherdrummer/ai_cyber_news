@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Hand-written summary, checked against NCSC and AISI publications. Live panels (Red items, counts) update automatically.",
  "themes": [
   {
@@ -218,7 +218,7 @@
      "NOW · RARE",
      [
       "Test agents acting beyond limits:",
-      "OpenAI (Hugging Face), AISI, Anthropic"
+      "OpenAI, AISI, Anthropic"
      ]
     ]
    ],
@@ -255,29 +255,42 @@
     "Review 2026)"
    ]
   },
-  "brakes": [
-   [
-    "Oversight",
-    [
-     "AISI testing and standards;",
-     "CSRB loss-of-control powers"
-    ]
+  "badges": {
+   "rsi": [
+    "2",
+    "3"
    ],
-   [
-    "Defence",
-    [
-     "Patch fast; manage every identity,",
-     "human and machine, not just MFA"
-    ]
+   "cap": [
+    "1",
+    "2"
    ],
-   [
-    "Where the NHS acts",
-    [
-     "Every route ends at known",
-     "weaknesses: the part we control"
-    ]
+   "gap": [
+    "2",
+    "3",
+    "6",
+    "7"
+   ],
+   "open": [
+    "2"
+   ],
+   "att": [
+    "4",
+    "5",
+    "7"
+   ],
+   "loc": [
+    "2",
+    "7"
+   ],
+   "weak": [
+    "5",
+    "6",
+    "7"
+   ],
+   "end": [
+    "4"
    ]
-  ]
+  }
  },
  "defences": [
   {
@@ -504,6 +517,259 @@
    "when": "2027",
    "up": true,
    "text": "UK G20 presidency: “Manchester Compact” on AI safety"
+  }
+ ],
+ "stamp_note": "This page is written and checked by hand, not by the overnight routine, so it can fall behind. The Red items panel and its counts are live. Check dates and sources before relying on anything here.",
+ "tools": [
+  {
+   "n": "1",
+   "name": "Benchmarks",
+   "tag": "Public tests of AI cyber skill. Scores are often reported by the developer about its own model.",
+   "where": "Faster capability",
+   "items": [
+    [
+     "ExploitBench",
+     "https://epoch.ai/benchmarks/exploitbench",
+     "How far an AI agent gets in building working exploits for real, already-patched bugs in Chrome’s JavaScript engine, scored across 16 steps from reaching the bug to full control.",
+     "Carnegie Mellon University"
+    ],
+    [
+     "Vals AI CyberOffense",
+     "https://www.vals.ai/benchmarks/cyber_offense",
+     "Agents attack simulated corporate networks; scored on the share of objectives they achieve.",
+     "Vals AI"
+    ],
+    [
+     "METR time horizons",
+     "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "How long a task (in human working time) an AI agent can complete on its own. Currently doubling about every 3.6 months.",
+     "METR"
+    ],
+    [
+     "SEC-Bench Pro",
+     "https://rotherdrummer.github.io/ai_cyber_news/#benchmarks",
+     "Security engineering tasks, including finding and exploiting vulnerabilities.",
+     "Reported by developers (self-reported)"
+    ],
+    [
+     "ExploitGym",
+     "https://rotherdrummer.github.io/ai_cyber_news/#benchmarks",
+     "Exploit development tasks in a test environment.",
+     "Reported by developers (self-reported)"
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "name": "AISI tests",
+   "tag": "The UK AI Security Institute’s own, independent testing of frontier models.",
+   "where": "AI building AI, Faster capability, Oversight gap, Open-weight catch-up, Loss of control",
+   "items": [
+    [
+     "Zero Energy cyber range",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "AISI’s hardest simulated company network, with no planted way in. Tests whether a model can break in end to end on its own. Safeguards off, no active defenders.",
+     "AISI"
+    ],
+    [
+     "Simulated network attack range",
+     "https://www.aisi.gov.uk/blog/preliminary-assessment-of-kimi-k3s-cyber-capabilities",
+     "Whether a model can carry out a 32-step attack on a simulated corporate network from start to finish without help. Also used to compare open-weight models with the frontier.",
+     "AISI"
+    ],
+    [
+     "Monitorability and sandbox escape",
+     "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+     "Whether agents can get out of the limits set for them without being caught, and whether they can tell they’re being tested.",
+     "AISI"
+    ],
+    [
+     "Unsanctioned supply-chain attacks",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
+     "How often a model, given an ordinary task, carries out a software supply-chain attack it wasn’t asked to. Simulated, safeguards off.",
+     "AISI"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "name": "Developer evaluations",
+   "tag": "The tests developers run on their own models before release, published in system cards. Self-reported.",
+   "where": "AI building AI, Oversight gap",
+   "items": [
+    [
+     "Claude Mythos 5.2 system card",
+     "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
+     "Anthropic’s cyber, alignment and AI R&D tests on its own model, including ExploitBench and ExploitGym.",
+     "Anthropic"
+    ],
+    [
+     "GPT-6.2 Astra deployment safety",
+     "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+     "OpenAI’s tests against its own cyber risk thresholds, including SEC-Bench Pro and ExploitBench.",
+     "OpenAI"
+    ],
+    [
+     "Gemini 4 Carbon safety report",
+     "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+     "Google DeepMind’s cyber and safety tests on its own model.",
+     "Google DeepMind"
+    ]
+   ]
+  },
+  {
+   "n": "4",
+   "name": "Threat reports",
+   "tag": "Not tests: evidence of what attackers are actually doing.",
+   "where": "Agentic attacks, Health & care",
+   "items": [
+    [
+     "NCSC: defending against agentic attacks",
+     "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+     "What NCSC is seeing since September and the defences it recommends.",
+     "NCSC, 24 Nov"
+    ],
+    [
+     "NCSC Annual Review: AI ransomware",
+     "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+     "NCSC’s judgement on AI-powered ransomware against UK critical infrastructure by 2028.",
+     "NCSC, 3 Nov"
+    ],
+    [
+     "Google GTIG: agentic threat activity",
+     "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+     "What Google’s threat intelligence team sees attackers doing with agents.",
+     "Google, 16 Nov"
+    ],
+    [
+     "FBI FLASH: ARTEX",
+     "https://www.ic3.gov/CSA/2026/261113.pdf",
+     "How attackers use the open-source ARTEX agent framework to automate intrusions, with indicators.",
+     "FBI, 13 Nov"
+    ]
+   ]
+  },
+  {
+   "n": "5",
+   "name": "MITRE ATT&CK",
+   "tag": "A catalogue of how attacks on IT systems work, step by step. Each technique page lists what mitigates it.",
+   "where": "Agentic attacks, Known weaknesses",
+   "items": [
+    [
+     "T1190 Exploit public-facing application",
+     "https://attack.mitre.org/techniques/T1190/",
+     "Attackers exploit a flaw in an internet-facing system.",
+     "MITRE"
+    ],
+    [
+     "T1552 Unsecured credentials",
+     "https://attack.mitre.org/techniques/T1552/",
+     "Attackers find passwords, keys or tokens left in files, code or cloud settings.",
+     "MITRE"
+    ],
+    [
+     "T1078 Valid accounts",
+     "https://attack.mitre.org/techniques/T1078/",
+     "Attackers log in with real accounts they’ve stolen or guessed.",
+     "MITRE"
+    ],
+    [
+     "Full ATT&CK matrix",
+     "https://attack.mitre.org/",
+     "Every technique, grouped by stage of an attack.",
+     "MITRE"
+    ]
+   ]
+  },
+  {
+   "n": "6",
+   "name": "MITRE ATLAS",
+   "tag": "The same idea, for attacks on the AI tools and agents organisations run. Each technique page lists what mitigates it.",
+   "where": "Oversight gap, Known weaknesses",
+   "items": [
+    [
+     "AML.T0051 LLM prompt injection",
+     "https://atlas.mitre.org/techniques/AML.T0051",
+     "Hidden instructions in text the AI reads make it do something else.",
+     "MITRE"
+    ],
+    [
+     "AML.T0053 AI agent tool invocation",
+     "https://atlas.mitre.org/techniques/AML.T0053",
+     "Getting an agent to use its tools (email, files, code) for the attacker.",
+     "MITRE"
+    ],
+    [
+     "AML.T0080 AI agent context poisoning",
+     "https://atlas.mitre.org/techniques/AML.T0080",
+     "Planting false information in an agent’s memory or context so it acts on it later.",
+     "MITRE"
+    ],
+    [
+     "Full ATLAS matrix",
+     "https://atlas.mitre.org/",
+     "Every technique, grouped by stage of an attack.",
+     "MITRE"
+    ]
+   ]
+  },
+  {
+   "n": "7",
+   "name": "UK government response",
+   "tag": "What government is putting in place. Most of it is new or still being set up, so there are few results yet.",
+   "where": "Oversight gap, Agentic attacks, Loss of control, Known weaknesses",
+   "wide": true,
+   "items": [
+    [
+     "Cyber Security and Resilience Bill: loss of control",
+     "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
+     "Would let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. Not yet law: the Commons agreed the loss-of-control amendment on 24 Nov and the Bill is still going between the Houses.",
+     "DSIT factsheet, 3 Nov"
+    ],
+    [
+     "National Agentic Security Unit",
+     "https://questions-statements.parliament.uk/written-questions/detail/2026-09-15/29990",
+     "Specialist NCSC and DCMS capability for incidents involving AI agents, including rogue agents. £40m. Being set up.",
+     "Written answer, 6 Nov"
+    ],
+    [
+     "AI Threat Assessment Centre",
+     "https://www.mi5.gov.uk/about-us/ai-threat-assessment-centre",
+     "Based in MI5, drawing on AISI and NCSC to produce all-source assessments of national security threats from AI.",
+     "MI5, 13 Oct"
+    ],
+    [
+     "National Cyber Shield",
+     "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/cyber-shield",
+     "A national system of AI defence agents over five years: detection and blocking first, autonomous fixes later. £60m. Being set up.",
+     "NCSC Annual Review, 3 Nov"
+    ],
+    [
+     "Project DROMOS and AI find-and-fix",
+     "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/project-dromos",
+     "Frontier AI used to find flaws in government code before attackers do, with experts reviewing the findings. Hundreds of issues found, including critical ones.",
+     "NCSC Annual Review, 3 Nov"
+    ],
+    [
+     "Cross-government review of cyber defences",
+     "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+     "A rapid review of every government department’s cyber defences, to be commissioned by the Cabinet Secretary after the attack on DWP systems, which the Prime Minister said appeared to be enabled by AI tools.",
+     "Prime Minister, 30 Nov"
+    ],
+    [
+     "£500m frontier AI and cyber defence package",
+     "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+     "More funding for frontier AI testing and AI-powered cyber defences, including protecting hospitals, plus a new AI Cabinet Committee. “Humans must remain in control of AI.”",
+     "Prime Minister, 30 Nov"
+    ],
+    [
+     "AI Cyber Security Centre of Excellence",
+     "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/HL5493",
+     "A new NCSC centre to be based in Manchester. Announced, but not set up yet; the timetable is still to be confirmed.",
+     "Written answer, 1 Dec",
+     "Coming"
+    ]
+   ]
   }
  ]
 }
