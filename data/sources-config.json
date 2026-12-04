@@ -58,7 +58,8 @@
     "https://claude.dev/blog/",
     "https://www.anthropic.com/news/announcements",
     "https://red.anthropic.com/research/",
-    "https://www.anthropic.com/system-cards"
+    "https://www.anthropic.com/system-cards",
+    "https://www.anthropic.com/responsible-scaling-policy"
    ],
    "feed": "",
    "added": "2026-10-14"
@@ -194,7 +195,8 @@
    ],
    "pages": [
     "https://exploitbench.ai/",
-    "https://epoch.ai/benchmarks/exploitbench"
+    "https://epoch.ai/benchmarks/exploitbench",
+    "https://exploitbench.ai/blog/"
    ],
    "feed": "",
    "added": "2026-10-14",

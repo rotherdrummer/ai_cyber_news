@@ -1301,6 +1301,16 @@
    "date": "2026-12-04",
    "change": "Added The Decoder to hints",
    "why": "Rule 2: The Decoder published 2 items in data/items.json in the last 90 days (Qwen3.8 routing on 27 October and the BSI post-quantum report on 3 December 2026)."
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added https://www.anthropic.com/responsible-scaling-policy to Anthropic",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-04",
+   "change": "Added https://exploitbench.ai/blog/ to Carnegie Mellon (ExploitBench)",
+   "why": "Found while checking the organisation's website"
   }
  ]
 }
