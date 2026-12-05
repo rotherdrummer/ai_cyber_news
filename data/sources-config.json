@@ -1,6 +1,6 @@
 {
  "about": "The organisations the daily routine works from. Core organisations are checked thoroughly on every run: their known pages, plus a search of their whole website for anything on AI and cyber. Hints are places to look each run, without a guaranteed check. Core is strict: only UK government departments and public bodies with an AI or cyber security remit, frontier AI developers, and leading independent AI safety or security research bodies or university groups whose work AISI, NCSC or a frontier developer has cited. Any other organisation with 2 or more News items in 90 days becomes a hint. Core organisations with nothing relevant in 180 days move to hints; hints with nothing in 365 days are removed. AISI, NCSC and the CSR Bill are fixed. Every change is logged in data/sources.json changes.",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "core": [
   {
    "name": "AISI",
@@ -82,7 +82,8 @@
     "https://openai.com/cybersecurity/",
     "https://openai.com/safety-alignment/",
     "https://openai.com/safety-alignment/misalignment-reports/",
-    "https://developers.openai.com/api/docs/changelog"
+    "https://developers.openai.com/api/docs/changelog",
+    "https://openai.com/security/advisories/"
    ],
    "feed": "https://openai.com/news/rss.xml",
    "note": "Also its \"Disrupting malicious uses of AI\" reports.",
@@ -251,7 +252,8 @@
    "pages": [
     "https://www.gov.uk/government/organisations/government-digital-service",
     "https://gds.blog.gov.uk/",
-    "https://gds.blog.gov.uk/category/ai/"
+    "https://gds.blog.gov.uk/category/ai/",
+    "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries"
    ],
    "feed": "https://www.gov.uk/government/organisations/government-digital-service.atom",
    "added": "2026-10-17",
@@ -295,7 +297,8 @@
    ],
    "pages": [
     "https://www.kimi.com/en/blog",
-    "https://www.kimi.com/code/docs/en/kimi-code-cli/changelog.html"
+    "https://www.kimi.com/code/docs/en/kimi-code-cli/changelog.html",
+    "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
    ],
    "feed": "",
    "added": "2026-10-26",
@@ -354,7 +357,8 @@
     "https://aws.amazon.com/blogs/security/",
     "https://www.aboutamazon.com/news/aws",
     "https://aws.amazon.com/about-aws/whats-new/",
-    "https://aws.amazon.com/blogs/aws/"
+    "https://aws.amazon.com/blogs/aws/",
+    "https://aws.amazon.com/security/security-bulletins/"
    ],
    "feed": "https://aws.amazon.com/blogs/security/feed/",
    "added": "2026-12-02",
@@ -367,7 +371,8 @@
    ],
    "pages": [
     "https://api-docs.deepseek.com/news/",
-    "https://www.deepseek.com/en/transparency"
+    "https://www.deepseek.com/en/transparency",
+    "https://api-docs.deepseek.com/updates/"
    ],
    "feed": "",
    "added": "2026-12-04",
@@ -688,6 +693,12 @@
    "name": "The Decoder",
    "url": "https://the-decoder.com/",
    "added": "2026-12-04",
+   "reason": "Rule 2"
+  },
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/",
+   "added": "2026-12-05",
    "reason": "Rule 2"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,54 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-3c9a51e07b",
+   "date": "2026-12-04",
+   "category": "Legal and policy",
+   "title": "Anthropic's Jared Kaplan argues pretraining loss is a weak basis for frontier 'common limits' and backs a pause before new internal models are used for AI R&D",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "summary": "Replying to OpenAI's proposal to use pretraining loss to set limits, Kaplan says loss misses gains from reinforcement learning and can be gamed. He proposes measuring overall capability, ability to evade oversight and AI R&D speed-up, with external evaluators embedded in labs.",
+   "why_not_cyber": "About pacing frontier AI and governance, with no cyber content.",
+   "source_relation": "Original source",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "wf-8d24f6a1c3",
+   "date": "2026-12-04",
+   "category": "Other",
+   "title": "Apollo Research says OpenAI is limiting the scope of its embedded evaluation; OpenAI disputes this",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "Apollo's head of research says OpenAI treats its four-month embedded assessment as covering only one part of one model's training. OpenAI's head of research calls this a mischaracterisation and says Apollo has access to its largest RL run.",
+   "why_not_cyber": "About independent alignment evaluation access, not cyber.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "wf-51be07d9a4",
+   "date": "2026-12-04",
+   "category": "Legal and policy",
+   "title": "US Justice Department says it will not be a general AI regulator, but will judge firms' controls after AI misconduct",
+   "publisher": "The Record",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "summary": "A memo from the DOJ Super Intelligence Task Force says firms need internal controls that check their AI works as intended. It says unplanned AI behaviour alone does not create criminal liability.",
+   "why_not_cyber": "Corporate compliance guidance with no cyber content.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "wf-a04d6b2f85",
+   "date": "2026-12-04",
+   "category": "Legal and policy",
+   "title": "Anthropic declines to give MPs the unredacted METR report on its AI R&D speed-up; committee chair asks for a confidential copy by 11 December",
+   "publisher": "UK Parliament (Business, Innovation, Science and Trade Committee)",
+   "url": "https://committees.parliament.uk/publications/56190/",
+   "summary": "Anthropic's Head of UK and Ireland wrote that the redactions hold commercially sensitive information and the company will not provide the full report. Committee chair Liam Byrne replied asking for the report on a confidential basis by 11 December.",
+   "why_not_cyber": "About AI R&D acceleration and transparency to Parliament, not cyber security.",
+   "source_relation": "Original source",
+   "added": "2026-12-05"
+  },
   {
    "id": "wf-627a9a0509",
    "date": "2026-12-03",
@@ -79,6 +127,18 @@
    "why_not_cyber": "A commercial deal about model access, with no cyber angle.",
    "source_relation": "Third-party report",
    "added": "2026-12-04"
+  },
+  {
+   "id": "wf-e7f2a90c16",
+   "date": "2026-12-02",
+   "category": "Legal and policy",
+   "title": "Senator Bernie Sanders declares AI a national emergency and plans a bill to pause advanced AI",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "summary": "In a Senate floor speech, Sanders said he will work on legislation in the coming weeks to pause advanced AI and ban superintelligence. No bill has been introduced yet.",
+   "why_not_cyber": "General AI safety politics.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-05"
   },
   {
    "id": "wf-c18eaf135f",
