@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,30 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-3577ffab41",
+   "date": "2026-12-04",
+   "category": "Business and leadership",
+   "title": "Nvidia misses its quarterly filing deadline and reports material weaknesses linked to senior management",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "summary": "TechCrunch reports that Nvidia missed its 10-Q deadline and disclosed material weaknesses in its controls, citing senior management's tone at the top, while a board investigation into chief executive Jensen Huang continues.",
+   "why_not_cyber": "Corporate governance at a leading AI chip company, with no cyber angle.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "wf-9029a762ac",
+   "date": "2026-12-04",
+   "category": "Legal and policy",
+   "title": "Ditchley Foundation publishes the voluntary Dumfries House Principles on AI",
+   "publisher": "Ditchley Foundation",
+   "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+   "summary": "The Ditchley Foundation launched the Dumfries House Principles on AI at a Buckingham Palace reception, following a meeting of AI leaders convened by the King in September 2026. The principles are voluntary and cover themes including prudence at the frontier and human accountability.",
+   "why_not_cyber": "General AI governance principles with no cyber content.",
+   "source_relation": "Original source",
+   "added": "2026-12-06"
+  },
   {
    "id": "wf-3c9a51e07b",
    "date": "2026-12-04",

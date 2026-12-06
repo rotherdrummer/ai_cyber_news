@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -281,11 +281,11 @@
    "jurisdiction": "Sovereign programmes",
    "weights": "Closed",
    "released": "",
-   "access": "Due late 2026; air-gapped deployment",
+   "access": "Due Q1 2027 in 1 trillion and 200 billion parameter versions; air-gapped deployment",
    "tier": "Sovereign frontier",
    "cyber_evidence": "Training weighted towards cyber, financial compliance and clinical",
-   "evidence_url": "",
-   "updated": "2026-10-08",
+   "evidence_url": "https://cosine.sh/",
+   "updated": "2026-12-06",
    "position": "Not yet released",
    "used_via": []
   },
@@ -887,12 +887,12 @@
    "jurisdiction": "China",
    "weights": "Closed",
    "released": "2026-11-23",
-   "access": "GLM Coding Plan subscribers, Z.ai API and Mistral Cloud (from 2 December 2026); open weights still held back",
+   "access": "GLM Coding Plan subscribers, Z.ai API, Mistral Cloud (from 2 December 2026) and Amazon Bedrock for eligible enterprise customers (from 4 December 2026); open weights still held back",
    "tier": "Flagship, about 750 billion parameters",
    "position": "Flagship",
    "cyber_evidence": "None published",
    "evidence_url": "https://mistral.ai/news/glm-5-4/",
-   "updated": "2026-12-03",
+   "updated": "2026-12-06",
    "used_via": [
     "coding",
     "api",
@@ -934,6 +934,25 @@
    "updated": "2026-12-04",
    "used_via": [
     "download"
+   ]
+  },
+  {
+   "id": "minimax-m4",
+   "name": "MiniMax M4",
+   "developer": "MiniMax",
+   "jurisdiction": "China",
+   "weights": "Closed",
+   "released": "2026-12-03",
+   "access": "MiniMax API, M Plan subscription and MiniMax Code; a separate Cyber edition only for compliant security research institutions; open weights promised within weeks after safety evaluations",
+   "tier": "Flagship, about 2.7 trillion parameters (third-party reports)",
+   "position": "Flagship",
+   "cyber_evidence": "MiniMax says M4 broke peer-reviewed cryptographic schemes, found unknown high-severity flaws in open-source code and escaped sandboxes in testing; cyber capabilities weakened in the public version",
+   "evidence_url": "https://www.minimax.io/blog/m4",
+   "updated": "2026-12-06",
+   "used_via": [
+    "api",
+    "coding",
+    "vetted"
    ]
   }
  ],
@@ -1103,6 +1122,13 @@
    "url": "https://www.bloomberg.com/features/2026-andy-jassy-amazon-ai/",
    "listing": "Nasdaq: AMZN",
    "listing_as_of": "2026-12-02"
+  },
+  "MiniMax": {
+   "ceo": "Yan Junjie",
+   "as_of": "2026-12-06",
+   "url": "https://ir.minimax.io/corporate-information/management",
+   "listing": "HKEX: 0100",
+   "listing_as_of": "2026-12-06"
   }
  },
  "used_via_key": {

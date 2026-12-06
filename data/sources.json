@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -120,6 +120,11 @@
      "name": "Department for Work and Pensions",
      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions",
      "added": "2026-12-04"
+    },
+    {
+     "name": "Secret Intelligence Service (GOV.UK)",
+     "url": "https://www.gov.uk/government/organisations/secret-intelligence-service",
+     "added": "2026-12-06"
     }
    ]
   },
@@ -286,6 +291,31 @@
      "name": "DeepSeek (news and transparency)",
      "url": "https://api-docs.deepseek.com/news/",
      "added": "2026-12-04"
+    },
+    {
+     "name": "MiniMax (news and blog)",
+     "url": "https://www.minimax.io/news",
+     "added": "2026-12-06"
+    },
+    {
+     "name": "Claude product changelog",
+     "url": "https://claude.com/changelog",
+     "added": "2026-12-06"
+    },
+    {
+     "name": "DeepSeek news",
+     "url": "https://www.deepseek.com/en/news/",
+     "added": "2026-12-06"
+    },
+    {
+     "name": "Microsoft Security Update Guide (MSRC)",
+     "url": "https://msrc.microsoft.com/update-guide",
+     "added": "2026-12-06"
+    },
+    {
+     "name": "AWS What's New feed",
+     "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+     "added": "2026-12-06"
     }
    ]
   },
@@ -566,6 +596,11 @@
      "name": "Sophos",
      "url": "https://www.sophos.com/en-us/blog",
      "added": "2026-12-04"
+    },
+    {
+     "name": "Fireworks AI",
+     "url": "https://fireworks.ai/blog",
+     "added": "2026-12-06"
     }
    ]
   },
@@ -1346,6 +1381,41 @@
    "date": "2026-12-05",
    "change": "Added The Record to hints",
    "why": "Rule 2: The Record published 2 items in data/items.json in the last 90 days, including the American Bar Association outage report on 4 December 2026."
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added https://claude.com/changelog to Anthropic",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added https://www.deepseek.com/en/news/ to DeepSeek",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added https://msrc.microsoft.com/update-guide to Microsoft",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added https://aws.amazon.com/about-aws/whats-new/recent/feed/ to Amazon",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added Secret Intelligence Service to core",
+   "why": "Rule 1(i): a UK public body with a national security and cyber remit; the Chief of SIS's 5 December 2026 speech warning of AI-driven cyber disruption is now a News item."
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added MiniMax to core",
+   "why": "Rule 1(ii): MiniMax is now listed in models.json developers after releasing M4, and has published News items, including the M4 release on its own blog."
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Added Fireworks AI to hints",
+   "why": "Rule 2: Fireworks AI published 2 items in data/items.json in the last 90 days, including its HealthBench Professional leaderboard on 3 December 2026."
   }
  ]
 }

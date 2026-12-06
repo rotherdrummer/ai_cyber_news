@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-03",
  "tests": [
   {
    "name": "ExploitBench",
@@ -708,6 +708,76 @@
      "measured_by": "OpenAI (self-reported)",
      "self_reported": true,
      "weights": "Closed"
+    },
+    {
+     "model": "GPT-6.2 Astra",
+     "value": 0.671,
+     "display": "0.671 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Closed"
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "value": 0.632,
+     "display": "0.632 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Closed"
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "value": 0.603,
+     "display": "0.603 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Closed"
+    },
+    {
+     "model": "Gemini 4 Hydrogen",
+     "value": 0.594,
+     "display": "0.594 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Closed"
+    },
+    {
+     "model": "Gemini 4 Carbon",
+     "value": 0.582,
+     "display": "0.582 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Closed"
+    },
+    {
+     "model": "Kimi K3.1 Pro",
+     "value": 0.576,
+     "display": "0.576 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Open"
+    },
+    {
+     "model": "Muse Spark Open",
+     "value": 0.573,
+     "display": "0.573 (length-adjusted, avg of 8 runs)",
+     "date": "2026-12-03",
+     "url": "https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional",
+     "measured_by": "Fireworks AI",
+     "self_reported": false,
+     "weights": "Open"
     }
    ]
   }

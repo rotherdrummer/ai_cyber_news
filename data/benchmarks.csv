@@ -61,3 +61,10 @@ HealthBench Professional,Clinical,Claude Opus 5,0.598,0.598,2026-09-24,Arcophos 
 HealthBench Professional,Clinical,GPT-6.2 Astra,0.663 (length-adjusted),0.663,2026-11-17,OpenAI (self-reported),Yes,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
 HealthBench Professional,Clinical,GPT-6.2 Sol,0.659 (length-adjusted),0.659,2026-11-17,OpenAI (self-reported),Yes,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
 HealthBench Professional,Clinical,GPT-6.2 (November 23),0.584 (length-adjusted),0.584,2026-11-23,OpenAI (self-reported),Yes,https://deploymentsafety.openai.com/gpt-6-2-chatgpt
+HealthBench Professional,Clinical,GPT-6.2 Astra,"0.671 (length-adjusted, avg of 8 runs)",0.671,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Claude Sonnet 5.5,"0.632 (length-adjusted, avg of 8 runs)",0.632,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Claude Opus 5.5,"0.603 (length-adjusted, avg of 8 runs)",0.603,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Gemini 4 Hydrogen,"0.594 (length-adjusted, avg of 8 runs)",0.594,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Gemini 4 Carbon,"0.582 (length-adjusted, avg of 8 runs)",0.582,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Kimi K3.1 Pro,"0.576 (length-adjusted, avg of 8 runs)",0.576,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional
+HealthBench Professional,Clinical,Muse Spark Open,"0.573 (length-adjusted, avg of 8 runs)",0.573,2026-12-03,Fireworks AI,No,https://fireworks.ai/specialized-intelligence-index/benchmarks/healthcare/healthbench-professional

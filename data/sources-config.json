@@ -1,6 +1,6 @@
 {
  "about": "The organisations the daily routine works from. Core organisations are checked thoroughly on every run: their known pages, plus a search of their whole website for anything on AI and cyber. Hints are places to look each run, without a guaranteed check. Core is strict: only UK government departments and public bodies with an AI or cyber security remit, frontier AI developers, and leading independent AI safety or security research bodies or university groups whose work AISI, NCSC or a frontier developer has cited. Any other organisation with 2 or more News items in 90 days becomes a hint. Core organisations with nothing relevant in 180 days move to hints; hints with nothing in 365 days are removed. AISI, NCSC and the CSR Bill are fixed. Every change is logged in data/sources.json changes.",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "core": [
   {
    "name": "AISI",
@@ -59,7 +59,8 @@
     "https://www.anthropic.com/news/announcements",
     "https://red.anthropic.com/research/",
     "https://www.anthropic.com/system-cards",
-    "https://www.anthropic.com/responsible-scaling-policy"
+    "https://www.anthropic.com/responsible-scaling-policy",
+    "https://claude.com/changelog"
    ],
    "feed": "",
    "added": "2026-10-14"
@@ -237,7 +238,8 @@
     "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
     "https://microsoft.ai/news/",
     "https://www.microsoft.com/en-us/security/blog/threat-intelligence/ai-threats/",
-    "https://devblogs.microsoft.com/agent-framework/"
+    "https://devblogs.microsoft.com/agent-framework/",
+    "https://msrc.microsoft.com/update-guide"
    ],
    "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
    "added": "2026-10-15",
@@ -358,7 +360,8 @@
     "https://www.aboutamazon.com/news/aws",
     "https://aws.amazon.com/about-aws/whats-new/",
     "https://aws.amazon.com/blogs/aws/",
-    "https://aws.amazon.com/security/security-bulletins/"
+    "https://aws.amazon.com/security/security-bulletins/",
+    "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
    ],
    "feed": "https://aws.amazon.com/blogs/security/feed/",
    "added": "2026-12-02",
@@ -372,10 +375,38 @@
    "pages": [
     "https://api-docs.deepseek.com/news/",
     "https://www.deepseek.com/en/transparency",
-    "https://api-docs.deepseek.com/updates/"
+    "https://api-docs.deepseek.com/updates/",
+    "https://www.deepseek.com/en/news/"
    ],
    "feed": "",
    "added": "2026-12-04",
+   "reason": "Rule 1(ii)"
+  },
+  {
+   "name": "Secret Intelligence Service",
+   "domains": [
+    "gov.uk",
+    "sis.gov.uk"
+   ],
+   "pages": [
+    "https://www.gov.uk/government/organisations/secret-intelligence-service",
+    "https://www.gov.uk/api/search.json?filter_organisations=secret-intelligence-service&order=-public_timestamp"
+   ],
+   "feed": "https://www.gov.uk/government/organisations/secret-intelligence-service.atom",
+   "added": "2026-12-06",
+   "reason": "Rule 1(i)"
+  },
+  {
+   "name": "MiniMax",
+   "domains": [
+    "minimax.io"
+   ],
+   "pages": [
+    "https://www.minimax.io/news",
+    "https://www.minimax.io/blog"
+   ],
+   "feed": "",
+   "added": "2026-12-06",
    "reason": "Rule 1(ii)"
   }
  ],
@@ -699,6 +730,12 @@
    "name": "The Record",
    "url": "https://therecord.media/",
    "added": "2026-12-05",
+   "reason": "Rule 2"
+  },
+  {
+   "name": "Fireworks AI",
+   "url": "https://fireworks.ai/blog",
+   "added": "2026-12-06",
    "reason": "Rule 2"
   }
  ]
