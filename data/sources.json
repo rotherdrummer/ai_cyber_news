@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -301,6 +301,11 @@
      "name": "Claude product changelog",
      "url": "https://claude.com/changelog",
      "added": "2026-12-06"
+    },
+    {
+     "name": "Claude blog",
+     "url": "https://claude.com/blog",
+     "added": "2026-12-07"
     },
     {
      "name": "DeepSeek news",
@@ -1416,6 +1421,11 @@
    "date": "2026-12-06",
    "change": "Added Fireworks AI to hints",
    "why": "Rule 2: Fireworks AI published 2 items in data/items.json in the last 90 days, including its HealthBench Professional leaderboard on 3 December 2026."
+  },
+  {
+   "date": "2026-12-07",
+   "change": "Added https://claude.com/blog to Anthropic",
+   "why": "Found while checking the organisation's website"
   }
  ]
 }

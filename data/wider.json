@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -79,6 +79,30 @@
    "why_not_cyber": "About AI R&D acceleration and transparency to Parliament, not cyber security.",
    "source_relation": "Original source",
    "added": "2026-12-05"
+  },
+  {
+   "id": "wf-3c8e1a7d52",
+   "date": "2026-12-04",
+   "category": "Legal and policy",
+   "title": "White House AI task force sets a 31 December deadline for six frontier AI companies to set up safety teams and hire outside auditors",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
+   "summary": "Bloomberg reports that under a non-binding accord, SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic agreed to set up internal safety teams and engage external auditors by 31 December, and independent compliance committees by 31 January.",
+   "why_not_cyber": "General frontier AI safety governance with no specific cyber measure.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "wf-9b41f0e6ad",
+   "date": "2026-12-04",
+   "category": "Model launch",
+   "title": "OpenAI publishes an AI-generated claimed disproof of the smooth 4D Poincare conjecture, not yet independently verified",
+   "publisher": "OpenAI",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "summary": "OpenAI released manuscripts produced by an internal model that claim to disprove the smooth 4D Poincare conjecture, with partial Lean formalisation. Independent experts had not yet assessed the claim.",
+   "why_not_cyber": "A mathematical capability claim with no direct security impact.",
+   "source_relation": "Original source",
+   "added": "2026-12-07"
   },
   {
    "id": "wf-627a9a0509",
