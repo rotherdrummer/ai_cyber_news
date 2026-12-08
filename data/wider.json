@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,30 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-d33d45ff30",
+   "date": "2026-12-07",
+   "category": "Legal and policy",
+   "title": "OpenAI moves to dismiss Tumbler Ridge school shooting lawsuits after a judge refuses to seal the shooter's ChatGPT logs",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "summary": "TechCrunch reports that OpenAI has moved to dismiss lawsuits over the Tumbler Ridge school shooting, after a judge rejected its bid to seal the shooter's ChatGPT conversations.",
+   "why_not_cyber": "A product liability case about chatbot harms, not cyber security.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "wf-ff08363433",
+   "date": "2026-12-07",
+   "category": "Business and leadership",
+   "title": "Tesla and SpaceX, which absorbed xAI, call off merger talks over valuation",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "summary": "TechCrunch reports that Tesla and SpaceX, which now owns xAI, have ended merger talks after disagreeing on valuation.",
+   "why_not_cyber": "A corporate deal with no security angle.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-08"
+  },
   {
    "id": "wf-3577ffab41",
    "date": "2026-12-04",

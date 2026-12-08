@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "frameworks": [
     {
       "ai": "AI systems are in scope as part of essential services",
       "applies": "Essential services (incl. NHS bodies), digital providers, and under the CSRB also MSPs and critical suppliers",
       "changes": [
+        {
+          "date": "2026-12-07",
+          "text": "Lords did not insist on amendments 107 and 108 and agreed amendment 107B in lieu, a statement within 12 months of Royal Assent on which further activities should come under the regime. Lord Birt withdrew his two-year review covering AI services. Ping-pong is over and the Bill awaits Royal Assent.",
+          "url": "https://hansard.parliament.uk/Lords/2026-12-07/debates/DAC1901B-F1C4-4E6D-B8AE-A7692E7DCD60/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill"
+        },
         {
           "date": "2026-12-01",
           "text": "Motion paper for Lords consideration of Commons reasons published (HL Bill 68(b)): Lord Birt will move an amendment in lieu of amendment 107, a review within two years covering obligations on organisations and technology providers including of AI services. Lords consideration is due on 7 December 2026.",
@@ -82,9 +87,9 @@
       "order": 1,
       "owner": "DHSC (delegated to NHS England) + NCSC",
       "risk": "None; scope depends on sector and size thresholds",
-      "status": "Commons agreed most Lords amendments on 24 November 2026 but disagreed with amendments 107 (review covering frontier AI) and 108; Lord Birt has tabled an amendment in lieu of 107, and the Lords consider the Commons reasons on 7 December 2026",
-      "statusDate": "2026-12-01",
-      "statusUrl": "https://bills.parliament.uk/publications/69134/documents/9144",
+      "status": "Both Houses agreed the Bill on 7 December 2026, when the Lords accepted the government's narrower statement on extending the regime in place of the frontier AI review; it now awaits Royal Assent",
+      "statusDate": "2026-12-07",
+      "statusUrl": "https://hansard.parliament.uk/Lords/2026-12-07/debates/DAC1901B-F1C4-4E6D-B8AE-A7692E7DCD60/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill",
       "sub": "Network & Information Systems",
       "teeth": "Fines of up to £17m today, raised under the CSRB",
       "what": "UK cyber resilience law (NIS Regs 2018, being updated by the Cyber Security and Resilience Bill)",
