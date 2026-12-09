@@ -309,7 +309,7 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
   <div id="view-defence" hidden><div class="vhead"><h2>AI for defence</h2><span class="pub" id="defUpdated"></span></div><p class="says" id="defAbout"></p><div id="defGroups"></div></div>
 
   <div id="view-reading" hidden><div class="vhead"><h2>Important reading</h2><span class="pub" id="readCount"></span></div>
-  <div class="rd-scope"><b>Covers:</b> NCSC, AISI, DSIT, DCMS, Cabinet Office, ICO, MHRA, DHSC, NHS England, and parliamentary reports (committee and library publications, not debates or written answers). <b>Not covered:</b> other departments, regulators, devolved governments and anything the dashboard hasn’t picked up.</div>
+  <div class="rd-scope"><b>Covers:</b> NCSC, AISI and DSIT, the three bodies whose AI cyber publications matter most here. <b>Not covered:</b> the rest of government, regulators and Parliament. Anything significant from them still appears on the News tab.</div>
   <div class="seg" id="readSeg" role="group" aria-label="Publisher" style="margin:6px 0 12px"></div><div id="readList"></div></div>
 
 
@@ -856,10 +856,9 @@ function loadDefence(d){defenceData=d;$("defAbout").textContent=d.about||"";if(d
     $("defGroups").appendChild(el("h3",{text:g.name}));$("defGroups").appendChild(el("p",{cls:"about",text:g.about||""}));
     $("defGroups").appendChild(el("div",{cls:"tscroll"},[el("table",null,[el("colgroup",null,[el("col",{cls:"c1"}),el("col",{cls:"c2"}),el("col",{cls:"c3"}),el("col",{cls:"c4"})]),el("thead",null,[el("tr",null,[el("th",{text:"Programme"}),el("th",{text:"What it does"}),el("th",{text:"Status"}),el("th",{text:"For health and care"})])]),tb])]))})}
 /* ---------- Important reading ---------- */
-var READ_PUBS=[["NCSC",/\bNCSC\b|National Cyber Security Centre/],["AISI",/\bAISI\b|AI Security Institute/],["DSIT",/\bDSIT\b|Department for Science, Innovation and Technology/],["DCMS",/\bDCMS\b|Department for Culture, Media and Sport/],["Cabinet Office",/Cabinet Office/],["ICO",/\bICO\b|Information Commissioner/],["MHRA",/\bMHRA\b|Medicines and Healthcare products Regulatory Agency/],["DHSC",/\bDHSC\b|Department of Health and Social Care/],["NHS England",/NHS England/],["Parliament reports",null]],rdf="";
+var READ_PUBS=[["NCSC",/\bNCSC\b|National Cyber Security Centre/],["AISI",/\bAISI\b|AI Security Institute/],["DSIT",/\bDSIT\b|Department for Science, Innovation and Technology/]],rdf="";
 function readGroup(r){var p=r.publisher||"";
-  for(var i=0;i<READ_PUBS.length-1;i++)if(READ_PUBS[i][1].test(p))return READ_PUBS[i][0];
-  if(/Parliament|House of Commons|House of Lords|Commons Library|Lords Library/.test(p)&&(/Library/.test(p)||/committees\.parliament\.uk|commonslibrary\.parliament\.uk|lordslibrary\.parliament\.uk|post\.parliament\.uk|publications\.parliament\.uk/.test(r.url||"")))return "Parliament reports";
+  for(var i=0;i<READ_PUBS.length;i++)if(READ_PUBS[i][1].test(p))return READ_PUBS[i][0];
   return null}
 function readingItems(){return all.filter(function(r){if(r.item_type==="Evaluation result"&&/^AISI [^:]+: /.test(r.title))return false;return readGroup(r)})}
 function renderReading(){var c=$("readList");if(!c)return;c.textContent="";var cur=null;
