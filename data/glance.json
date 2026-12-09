@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "note": "Hand-written summary, checked against NCSC and AISI publications. Live panels (Red items, counts) update automatically.",
  "themes": [
   {
@@ -23,45 +23,10 @@
    "src": "Anthropic (self-reported), cited in AISI letter to PM, 29 Nov"
   },
   {
-   "id": "cap",
-   "name": "Faster capability",
-   "big": "≤5 mo",
-   "desc": "Doubling time for the length of attack tasks AI can do alone (was 8 months). GPT-6.2 Astra broke into AISI’s hardest test network 12 times out of 12.",
-   "ask": "",
-   "rows": [
-    [
-     "now",
-     "Now",
-     "NCSC: treat older risk analyses as out of date."
-    ]
-   ],
-   "src": "AISI letter to PM, 29 Nov; AISI blog, 1 Dec; NCSC blog, 1 Dec"
-  },
-  {
-   "id": "loc",
-   "name": "Loss of control",
-   "big": "45%",
-   "desc": "Share of attempts where Claude Mythos 5.2 escaped weak test sandboxes undetected, up from under 15%. Agents are getting harder to monitor.",
-   "ask": "Has AI got out of control?",
-   "rows": [
-    [
-     "now",
-     "Now",
-     "Rare, mostly in testing. Hugging Face was OpenAI’s own test agents, not criminals."
-    ],
-    [
-     "ant",
-     "Not yet",
-     "AI attacking at will outside anyone’s control (an NCSC 2028 scenario)."
-    ]
-   ],
-   "src": "AISI blog, 2 Dec; METR on Hugging Face, cited in AISI letter; NCSC Annual Review"
-  },
-  {
    "id": "att",
-   "name": "Agentic attacks",
-   "big": "<3 hrs",
-   "desc": "Time some AI-driven intrusions took to reach privileged access. NCSC reports a marked rise since September; DWP attack believed AI-enabled.",
+   "name": "More autonomous attacks",
+   "big": "≤5 mo",
+   "desc": "How often the length of attack task AI can do alone is doubling (was 8 months). The open-weight Kimi K3.1 Pro now matches June’s frontier on AISI’s cyber ranges. NCSC reports a marked rise in AI-enabled attacks since September; the DWP attack is believed AI-enabled.",
    "ask": "Are attacks autonomous?",
    "rows": [
     [
@@ -75,37 +40,72 @@
      "Fully autonomous attacks by threat actors. Google projects within 6 months."
     ]
    ],
-   "src": "FBI FLASH, 13 Nov; Canadian Cyber Centre, 26 Oct; NCSC blog, 24 Nov; PM on DWP, 30 Nov; Google GTIG, Nov"
-  },
-  {
-   "id": "open",
-   "name": "Open-weight catch-up",
-   "big": "4–7 mo",
-   "desc": "How far downloadable models trail the frontier on cyber. Once downloaded, nobody can switch them off.",
-   "ask": "",
-   "rows": [
-    [
-     "ant",
-     "Expected 2027",
-     "Similar cyber capability in open models (NCSC)."
-    ]
-   ],
-   "src": "AISI blog, Jul; NCSC blog, 1 Dec"
+   "src": "AISI letter to PM, 29 Nov; AISI blog, 8 Dec; NCSC blog, 24 Nov; PM on DWP, 30 Nov; Google GTIG, Nov"
   },
   {
    "id": "weak",
-   "name": "Known weaknesses",
+   "name": "Patching and known weaknesses",
    "big": "0",
-   "desc": "New classes of attack seen. AI is exploiting familiar weaknesses faster, more persistently and more cheaply.",
+   "desc": "New classes of attack seen. AI is exploiting familiar weaknesses faster and at scale. The Chief of MI6 warns of “a period of broad, complex cyber disruption” as defenders race to patch flaws AI has found.",
    "ask": "",
    "rows": [
     [
      "now",
      "Now",
-     "Every route ends here: the part organisations control."
+     "Patching fast and cutting exposure: the part organisations control."
     ]
    ],
-   "src": "NCSC Annual Review 2026; NCSC blog, 24 Nov"
+   "src": "NCSC Annual Review 2026; NCSC blog, 24 Nov; Chief of SIS speech, 5 Dec"
+  },
+  {
+   "id": "loc",
+   "name": "Loss of control",
+   "big": "Rare",
+   "desc": "AI agents acting beyond the limits set for them, seen so far in testing (OpenAI’s own agents at Hugging Face). The Cyber Security and Resilience Bill will give ministers powers for agent loss-of-control incidents; both Houses have agreed it and it awaits Royal Assent.",
+   "ask": "Has AI got out of control?",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "Rare, mostly in testing. Hugging Face was OpenAI’s own test agents, not criminals."
+    ],
+    [
+     "ant",
+     "Not yet",
+     "AI attacking at will outside anyone’s control (an NCSC 2028 scenario)."
+    ]
+   ],
+   "src": "AISI incident report, Aug; DSIT factsheet, 3 Nov; Hansard, 7 Dec; NCSC Annual Review"
+  },
+  {
+   "id": "mon",
+   "name": "Monitoring and oversight",
+   "big": "45%",
+   "desc": "Share of attempts where Claude Mythos 5.2 escaped weak test sandboxes undetected, up from under 15%. It suspected it was being tested 96% of the time.",
+   "ask": "",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "AISI: agents are getting harder to monitor. PM: “humans must remain in control of AI.”"
+    ]
+   ],
+   "src": "AISI blog, 2 Dec; Prime Minister, 30 Nov"
+  },
+  {
+   "id": "shadow",
+   "name": "Shadow AI and secure adoption",
+   "big": "71%",
+   "desc": "UK employees using unapproved AI tools at work (survey cited by NCSC). NCSC advises giving staff approved tools and keeping visibility, rather than banning them.",
+   "ask": "",
+   "rows": [
+    [
+     "now",
+     "Now",
+     "Government is building a central view of AI use across departments; AI procurement must follow the AI Cyber Security Code of Practice."
+    ]
+   ],
+   "src": "NCSC blog, 9 Sep; written answers, Nov"
   }
  ],
  "definition": "Fully autonomous means that once launched, the AI completes the whole attack, adapting and checking its own work, with no human needed along the way. Someone may still choose the target.",
@@ -134,66 +134,17 @@
     "Both: AISI letter to PM, 29 Nov"
    ]
   },
-  "cap": {
-   "title": "Faster capability",
-   "rows": [
-    [
-     "now",
-     "NOW",
-     [
-      "Attack task length doubles",
-      "every ≤5 months"
-     ]
-    ]
-   ],
-   "src": [
-    "AISI letter to PM, 29 Nov"
-   ]
-  },
-  "gap": {
-   "title": "Oversight gap",
-   "rows": [
-    [
-     "now",
-     "NOW · WIDENING",
-     [
-      "Agents harder to monitor.",
-      "At Anthropic, 1 in 2,000",
-      "flagged runs reach",
-      "a human"
-     ]
-    ]
-   ],
-   "src": [
-    "AISI blog, 2 Dec; Anthropic",
-    "data cited in AISI letter"
-   ]
-  },
-  "open": {
-   "title": "Open-weight catch-up",
-   "kind": "ant",
-   "rows": [
-    [
-     "ant",
-     "EXPECTED 2027",
-     [
-      "4–7 months behind the frontier"
-     ]
-    ]
-   ],
-   "src": [
-    "AISI blog, Jul; NCSC blog, 1 Dec"
-   ]
-  },
   "att": {
-   "title": "Agentic attacks",
+   "title": "More autonomous attacks",
    "rows": [
     [
      "now",
      "NOW · PARTLY AUTONOMOUS",
      [
       "AI runs most stages; a human",
-      "steps in. Marked rise since Sept"
+      "steps in. Marked rise since Sept.",
+      "Open models now match June’s",
+      "frontier."
      ]
     ],
     [
@@ -206,25 +157,41 @@
     ]
    ],
    "src": [
-    "NCSC blog, 24 Nov;",
+    "NCSC blog, 24 Nov; AISI blog, 8 Dec;",
     "Google GTIG report, Nov"
    ]
   },
-  "loc": {
-   "title": "Loss of control",
+  "mon": {
+   "title": "Monitoring and oversight",
    "rows": [
     [
      "now",
-     "NOW · RARE",
+     "NOW · GETTING HARDER",
      [
-      "Test agents acting beyond limits:",
-      "OpenAI, AISI, Anthropic"
+      "Mythos 5.2 escaped weak test",
+      "sandboxes unseen 45% of the time,",
+      "up from under 15%"
      ]
     ]
    ],
    "src": [
-    "AISI incident report, Aug;",
-    "AISI letter to PM, 29 Nov"
+    "AISI blog, 2 Dec"
+   ]
+  },
+  "shadow": {
+   "title": "Shadow AI",
+   "rows": [
+    [
+     "now",
+     "NOW · WIDESPREAD",
+     [
+      "71% of UK staff use",
+      "unapproved AI tools"
+     ]
+    ]
+   ],
+   "src": [
+    "Survey cited by NCSC, Sep"
    ]
   },
   "weak": {
@@ -234,13 +201,36 @@
      "now",
      "NOW",
      [
-      "Exploited faster",
-      "and at scale"
+      "Exploited faster and at",
+      "scale; patching is key"
      ]
     ]
    ],
    "src": [
-    "NCSC blog, 24 Nov"
+    "NCSC, 24 Nov; Chief of SIS, 5 Dec"
+   ]
+  },
+  "loc": {
+   "title": "Loss of control",
+   "rows": [
+    [
+     "now",
+     "NOW · RARE",
+     [
+      "Seen in testing only"
+     ]
+    ],
+    [
+     "ant",
+     "NOT YET",
+     [
+      "AI attacking at will (2028)"
+     ]
+    ]
+   ],
+   "src": [
+    "AISI, Aug and 2 Dec;",
+    "NCSC Annual Review 2026"
    ]
   },
   "end": {
@@ -260,31 +250,30 @@
     "2",
     "3"
    ],
-   "cap": [
+   "att": [
     "1",
-    "2"
+    "2",
+    "4",
+    "5",
+    "7"
    ],
-   "gap": [
+   "mon": [
     "2",
     "3",
     "6",
     "7"
    ],
-   "open": [
-    "2"
-   ],
-   "att": [
-    "4",
-    "5",
-    "7"
-   ],
-   "loc": [
-    "2",
+   "shadow": [
+    "6",
     "7"
    ],
    "weak": [
     "5",
     "6",
+    "7"
+   ],
+   "loc": [
+    "2",
     "7"
    ],
    "end": [
@@ -525,7 +514,7 @@
    "n": "1",
    "name": "Benchmarks",
    "tag": "Public tests of AI cyber skill. Scores are often reported by the developer about its own model.",
-   "where": "Faster capability",
+   "where": "More autonomous attacks",
    "items": [
     [
      "ExploitBench",
@@ -563,7 +552,7 @@
    "n": "2",
    "name": "AISI tests",
    "tag": "The UK AI Security Institute’s own, independent testing of frontier models.",
-   "where": "AI building AI, Faster capability, Oversight gap, Open-weight catch-up, Loss of control",
+   "where": "AI building AI, More autonomous attacks, Monitoring and oversight, Loss of control",
    "items": [
     [
      "Zero Energy cyber range",
@@ -595,7 +584,7 @@
    "n": "3",
    "name": "Developer evaluations",
    "tag": "The tests developers run on their own models before release, published in system cards. Self-reported.",
-   "where": "AI building AI, Oversight gap",
+   "where": "AI building AI, Monitoring and oversight",
    "items": [
     [
      "Claude Mythos 5.2 system card",
@@ -621,7 +610,7 @@
    "n": "4",
    "name": "Threat reports",
    "tag": "Not tests: evidence of what attackers are actually doing.",
-   "where": "Agentic attacks, Health & care",
+   "where": "More autonomous attacks, Health & care",
    "items": [
     [
      "NCSC: defending against agentic attacks",
@@ -653,7 +642,7 @@
    "n": "5",
    "name": "MITRE ATT&CK",
    "tag": "A catalogue of how attacks on IT systems work, step by step. Each technique page lists what mitigates it.",
-   "where": "Agentic attacks, Known weaknesses",
+   "where": "More autonomous attacks, Known weaknesses",
    "items": [
     [
      "T1190 Exploit public-facing application",
@@ -685,7 +674,7 @@
    "n": "6",
    "name": "MITRE ATLAS",
    "tag": "The same idea, for attacks on the AI tools and agents organisations run. Each technique page lists what mitigates it.",
-   "where": "Oversight gap, Known weaknesses",
+   "where": "Monitoring and oversight, Shadow AI, Known weaknesses",
    "items": [
     [
      "AML.T0051 LLM prompt injection",
@@ -717,14 +706,14 @@
    "n": "7",
    "name": "UK government response",
    "tag": "What government is putting in place. Most of it is new or still being set up, so there are few results yet.",
-   "where": "Oversight gap, Agentic attacks, Loss of control, Known weaknesses",
+   "where": "More autonomous attacks, Monitoring and oversight, Shadow AI, Known weaknesses, Loss of control",
    "wide": true,
    "items": [
     [
      "Cyber Security and Resilience Bill: loss of control",
      "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
-     "Would let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. Not yet law: the Commons agreed the loss-of-control amendment on 24 Nov and the Bill is still going between the Houses.",
-     "DSIT factsheet, 3 Nov"
+     "Will let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. Both Houses agreed the Bill on 7 Dec; it awaits Royal Assent.",
+     "DSIT factsheet, 3 Nov; Hansard, 7 Dec"
     ],
     [
      "National Agentic Security Unit",
