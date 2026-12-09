@@ -2,7 +2,7 @@
  "meta": {
   "name": "AI Cyber News public dataset",
   "updated": "2026-12-09",
-  "item_count": 791,
+  "item_count": 792,
   "fields": {
    "source fields": [
     "id",
@@ -37,7 +37,7 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-12-09T16:39"
+  "updated_at": "2026-12-09T17:00"
  },
  "items": [
   {
@@ -59,6 +59,26 @@
    "tag_rating": "Red",
    "tag_rating_reason": "Red (6): major change to AI cyber regulation, law or official guidance that UK health and care must follow or is likely to follow",
    "related_ids": ""
+  },
+  {
+   "id": "wf-d816c11c93",
+   "published": "2026-12-09",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Threat finding",
+   "title": "NCSC warns of active exploitation of the .NET Framework ASP.NET code injection flaw that OpenAI says Codex helped find",
+   "publisher": "NCSC",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "source_relation": "Original source",
+   "source_category": "UK government",
+   "source_says": "NCSC says it is aware of active exploitation of CVE-2026-142748, a code injection flaw in Microsoft .NET Framework affecting ASP.NET, which may let an unauthenticated attacker run code remotely. Affected systems include IIS servers with ASP.NET enabled. NCSC advises installing Microsoft's updates, and isolating or replacing affected systems where possible.",
+   "key_findings": "Actor: Not stated; Technique: exploitation of CVE-2026-142748, an ASP.NET code injection flaw giving unauthenticated remote code execution; Targets: IIS servers running vulnerable .NET Framework versions",
+   "evidence_links": "https://openai.com/index/vulnerability-response-with-ai/ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "health_named": "No",
+   "tag_themes": "vulnerability-research",
+   "tag_rating": "Amber",
+   "tag_rating_reason": "Significant change to watch",
+   "related_ids": "wf-0f25859807"
   },
   {
    "id": "wf-733b75ed4a",
