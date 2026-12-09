@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "explainer": [
   {
    "title": "The model is the brain, the agent is the hands",
@@ -171,10 +171,10 @@
    "open_source": "Yes (MIT)",
    "can_act_on": "Terminal and shell, files, code execution, web browsing, WhatsApp, Telegram, Slack, Teams, Signal and other messaging apps; add-on 'skills' from a public registry",
    "access": "Free; self-hosted on your own machine or server",
-   "security_evidence": "CVE-2026-25253 (CVSS 8.8) let a malicious website hijack the assistant and was exploited in the wild; in late Jan 2026 at least 14 malicious skills were uploaded to its public registry; over 1,800 exposed instances leaked API keys and chat histories.",
+   "security_evidence": "CVE-2026-25253 (CVSS 8.8) let a malicious website hijack the assistant and was exploited in the wild; in late Jan 2026 at least 14 malicious skills were uploaded to its public registry; over 1,800 exposed instances leaked API keys and chat histories. OpenClaw 2026.12.5 (8 December 2026) ties tool permissions to the session and keeps sandbox-required sessions off paired devices.",
    "security_url": "https://aviatrix.ai/threat-research-center/openclaw-ai-agent-security-vulnerabilities-2026",
    "url": "https://techjacksolutions.com/ai-tools/openclaw/what-is-openclaw/",
-   "status_as_of": "2026-10-14",
+   "status_as_of": "2026-12-09",
    "used_via": [
     "install"
    ]
@@ -332,10 +332,10 @@
    "open_source": "Yes",
    "can_act_on": "Terminal and shell, files and code; connects to MCP servers",
    "access": "Free to install; OpenCode Console hosted workspaces",
-   "security_evidence": "In October 2026 a breach exposed AI provider API keys linked by 1.4% of OpenCode Console users. Pillar Security also reported a remote code execution flaw (CVSS 9.8) in which a malicious MCP server could run code on Windows or WSL during OAuth sign-in; fixed in 1.18.33 without a CVE.",
-   "security_url": "https://www.pillar.security/blog/open-and-shut-remote-code-execution-in-opencode-via-mcp-oauth",
+   "security_evidence": "In October 2026 a breach exposed AI provider API keys linked by 1.4% of OpenCode Console users. Pillar Security also reported a remote code execution flaw (CVSS 9.8) in which a malicious MCP server could run code on Windows or WSL during OAuth sign-in; fixed in 1.18.33 without a CVE. On 8 December 2026 Microsoft reported a ClickFix campaign that installs OpenCode on victims' machines and runs it with automatic approval on attacker-supplied prompts to steal browser cookies from cryptocurrency users.",
+   "security_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
    "url": "https://www.cyera.com/research/opencode-breach-what-happened-and-how-to-rotate-exposed-ai-api-keys",
-   "status_as_of": "2026-10-21",
+   "status_as_of": "2026-12-09",
    "used_via": [
     "web",
     "install"

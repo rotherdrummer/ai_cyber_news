@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -632,6 +632,11 @@
      "name": "Cursor",
      "url": "https://cursor.com/blog",
      "added": "2026-11-15"
+    },
+    {
+     "name": "OpenClaw security advisories and releases",
+     "url": "https://github.com/openclaw/openclaw/security/advisories",
+     "added": "2026-12-09"
     }
    ]
   }
@@ -1436,6 +1441,11 @@
    "date": "2026-12-08",
    "change": "Added Cyber Security Agency of Singapore to hints",
    "why": "Rule 2: the Cyber Security Agency of Singapore published 2 items in data/items.json in the last 90 days, including its 4 December 2026 advisory on AI-assisted cryptanalysis."
+  },
+  {
+   "date": "2026-12-09",
+   "change": "Added OpenClaw to hints",
+   "why": "Rule 2: OpenClaw published 2 items in data/items.json in the last 90 days, its 19 November 2026 advisory on restricted agents skipping approval and its 8 December 2026 release 2026.12.5."
   }
  ]
 }

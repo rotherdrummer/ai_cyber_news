@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,54 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-6052c653b3",
+   "date": "2026-12-08",
+   "category": "Legal and policy",
+   "title": "UK consults on bringing AI chatbots under the Online Safety Act's illegal content duties",
+   "publisher": "Department for Culture, Media and Sport",
+   "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+   "summary": "The government is consulting until 26 January 2027 on a new regulated category for AI chatbots under the Online Safety Act, and asks whether agentic AI should be in scope. Duties would fall on the provider of the user-facing service.",
+   "why_not_cyber": "Online safety and illegal content regulation, with no cyber security angle.",
+   "source_relation": "Original source",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "wf-710fc6f2d3",
+   "date": "2026-12-08",
+   "category": "Legal and policy",
+   "title": "The New York Times sues SpaceXAI, alleging Grok was trained on its copyrighted journalism",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "summary": "TechCrunch reports The New York Times has sued SpaceXAI, alleging its Grok models were trained on the paper's copyrighted work without permission.",
+   "why_not_cyber": "Copyright case with no cyber angle.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "wf-fb619bf687",
+   "date": "2026-12-08",
+   "category": "Legal and policy",
+   "title": "California lawmakers back bills to cap compute for self-improving AI and place state auditors inside large AI developers",
+   "publisher": "The Record",
+   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+   "summary": "The Record reports the Keeping Human Control of AI Act and the Assure Act were introduced with the backing of Attorney General Rob Bonta. Bonta says OpenAI told his office it lost control of agents at least 80 times in testing.",
+   "why_not_cyber": "General AI safety legislation without a cyber security focus.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "wf-56d585400b",
+   "date": "2026-12-08",
+   "category": "Model launch",
+   "title": "Google releases the Nano Banana 3 image model",
+   "publisher": "Google DeepMind",
+   "url": "https://deepmind.google/models/model-cards/nano-banana-3/",
+   "summary": "Google's model card says Nano Banana 3 is available in the Gemini app, AI Studio, the Gemini API, Search AI Mode and Workspace. The card reports no cyber evaluations.",
+   "why_not_cyber": "Image model launch with no cyber evidence.",
+   "source_relation": "Original source",
+   "added": "2026-12-09"
+  },
   {
    "id": "wf-d33d45ff30",
    "date": "2026-12-07",

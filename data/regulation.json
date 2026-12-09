@@ -6,6 +6,11 @@
       "applies": "Essential services (incl. NHS bodies), digital providers, and under the CSRB also MSPs and critical suppliers",
       "changes": [
         {
+          "date": "2026-12-08",
+          "text": "Bill 201 printed for the Commons with the Lords non-insistence and amendment in lieu 107B. The Commons must consider 107B before Royal Assent; no date set yet.",
+          "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0201/260201.pdf"
+        },
+        {
           "date": "2026-12-07",
           "text": "Lords did not insist on amendments 107 and 108 and agreed amendment 107B in lieu, a statement within 12 months of Royal Assent on which further activities should come under the regime. Lord Birt withdrew his two-year review covering AI services. Ping-pong is over and the Bill awaits Royal Assent.",
           "url": "https://hansard.parliament.uk/Lords/2026-12-07/debates/DAC1901B-F1C4-4E6D-B8AE-A7692E7DCD60/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill"
@@ -87,9 +92,9 @@
       "order": 1,
       "owner": "DHSC (delegated to NHS England) + NCSC",
       "risk": "None; scope depends on sector and size thresholds",
-      "status": "Both Houses agreed the Bill on 7 December 2026, when the Lords accepted the government's narrower statement on extending the regime in place of the frontier AI review; it now awaits Royal Assent",
-      "statusDate": "2026-12-07",
-      "statusUrl": "https://hansard.parliament.uk/Lords/2026-12-07/debates/DAC1901B-F1C4-4E6D-B8AE-A7692E7DCD60/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill",
+      "status": "Lords agreed the government's amendment in lieu (107B) on 7 December 2026 in place of the frontier AI review; the Bill returns to the Commons to consider it, then goes for Royal Assent",
+      "statusDate": "2026-12-08",
+      "statusUrl": "https://bills.parliament.uk/bills/4035/stages",
       "sub": "Network & Information Systems",
       "teeth": "Fines of up to £17m today, raised under the CSRB",
       "what": "UK cyber resilience law (NIS Regs 2018, being updated by the Cyber Security and Resilience Bill)",
