@@ -87,6 +87,8 @@
    "updated": "2026-11-13",
    "position": "Previous generation",
    "used_via": [
+    "web",
+    "mobile",
     "coding",
     "api",
     "cloud",
