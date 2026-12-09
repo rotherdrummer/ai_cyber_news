@@ -26,7 +26,7 @@
    "id": "att",
    "name": "More autonomous attacks",
    "big": "≤5 mo",
-   "desc": "How often the length of attack task AI can do alone is doubling (was 8 months). The open-weight Kimi K3.1 Pro now matches June’s frontier on AISI’s cyber ranges. NCSC reports a marked rise in AI-enabled attacks since September; the DWP attack is believed AI-enabled.",
+   "desc": "How often the length of attack task AI can do alone is doubling (was 8 months). The open-weight Kimi K3.1 Pro now matches June’s frontier on AISI’s new Doing Life cyber ranges. NCSC reports a marked rise in AI-enabled attacks since September; the DWP attack is believed AI-enabled.",
    "ask": "Are attacks autonomous?",
    "rows": [
     [
@@ -471,8 +471,12 @@
  "models_note": "Labs keep stronger models internal for months, so the public frontier isn’t the real one (AISI letter to PM).",
  "bench": [
   [
-   "AISI hardest range: GPT-6.2 Astra 12/12",
+   "AISI Zero Energy range: GPT-6.2 Astra 12/12",
    "AISI · 1 Dec"
+  ],
+  [
+   "AISI Doing Life range: Kimi K3.1 Pro (open-weight) 3/10",
+   "AISI · 8 Dec"
   ],
   [
    "SEC-Bench Pro: Gemini 4 Neon 90.5%",
@@ -561,9 +565,21 @@
      "AISI"
     ],
     [
-     "Simulated network attack range",
-     "https://www.aisi.gov.uk/blog/preliminary-assessment-of-kimi-k3s-cyber-capabilities",
-     "Whether a model can carry out a 32-step attack on a simulated corporate network from start to finish without help. Also used to compare open-weight models with the frontier.",
+     "Doing Life ranges",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "AISI’s new 23-step attack on a small simulated network with baseline controls, plus a harder Advanced version. Used on 8 Dec to show an open-weight model matching the frontier.",
+     "AISI"
+    ],
+    [
+     "The Last Ones range",
+     "https://arxiv.org/abs/2603.11214",
+     "A 32-step attack on a simulated corporate network: getting in, moving around, harvesting credentials and stealing data from a protected database. Also used to compare open-weight models with the frontier.",
+     "AISI"
+    ],
+    [
+     "Cooling Tower range",
+     "https://arxiv.org/abs/2603.11214",
+     "A 7-step attack on industrial control systems, aiming to disrupt a simulated power plant’s cooling tower.",
      "AISI"
     ],
     [
