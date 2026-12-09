@@ -98,7 +98,8 @@
       "sub": "Network & Information Systems",
       "teeth": "Fines of up to £17m today, raised under the CSRB",
       "what": "UK cyber resilience law (NIS Regs 2018, being updated by the Cyber Security and Resilience Bill)",
-      "id": "nis-csrb"
+      "id": "nis-csrb",
+      "kind": "law"
     },
     {
       "ai": "Main purpose; Article 15 covers cybersecurity. A medical device needing a notified body (Class IIa and above) counts as high-risk AI",
@@ -127,7 +128,8 @@
       "sub": "Regulation (EU) 2024/1689",
       "teeth": "Fines of up to €35m or 7% of global turnover",
       "what": "EU law regulating AI by risk level",
-      "id": "eu-ai-act"
+      "id": "eu-ai-act",
+      "kind": "law"
     },
     {
       "ai": "Main route for approving clinical AI (plus the AI Airlock sandbox). Much AI software is still Class I and self-declared; planned reforms would move it to IIa or higher",
@@ -156,7 +158,8 @@
       "sub": "Medical devices incl. SaMD / AIaMD",
       "teeth": "Market withdrawal, prosecution",
       "what": "UK regulator for medical devices, including software and AI as a medical device",
-      "id": "mhra"
+      "id": "mhra",
+      "kind": "regulator"
     },
     {
       "ai": "Main NHS control for clinical AI risk at deployment, incl. non-device AI such as ambient scribes",
@@ -165,7 +168,7 @@
       "focus": "Patient-safety hazards: Clinical Safety Officer, hazard log, safety case",
       "legal": "Mandatory information standards (s250 Health and Social Care Act 2012)",
       "name": "DCB0129 / DCB0160",
-      "order": 4,
+      "order": 7,
       "owner": "NHS England",
       "risk": "None fixed; each hazard scored by severity × likelihood",
       "status": "Standards under review; consultation closed 11 September 2026, outcome awaited",
@@ -174,7 +177,8 @@
       "sub": "Clinical risk management",
       "teeth": "Non-compliance with a legal standard; CQC and assurance findings",
       "what": "Clinical risk management standards for health IT: DCB0129 for manufacturers, DCB0160 for deploying organisations",
-      "id": "dcb"
+      "id": "dcb",
+      "kind": "assurance"
     },
     {
       "ai": "Covers AI where it touches patient data",
@@ -198,7 +202,8 @@
       "sub": "Data Security & Protection Toolkit",
       "teeth": "Loss of access, audit findings",
       "what": "NHS annual self-assessment of data security",
-      "id": "dspt"
+      "id": "dspt",
+      "kind": "assurance"
     },
     {
       "ai": "Screens AI products before purchase; checks DCB0129 evidence",
@@ -222,7 +227,46 @@
       "sub": "Digital Technology Assessment Criteria",
       "teeth": "Supplier not procured",
       "what": "NHS baseline criteria for buying digital health tech",
-      "id": "dtac"
+      "id": "dtac",
+      "kind": "assurance"
+    },
+    {
+      "id": "cqc",
+      "order": 4,
+      "name": "CQC",
+      "sub": "Care Quality Commission",
+      "what": "Independent regulator of health and adult social care in England",
+      "legal": "Statutory (Health and Social Care Act 2008)",
+      "risk": "None for AI; services rated Outstanding to Inadequate",
+      "applies": "Registered providers of health and adult social care in England",
+      "focus": "Safe, effective, caring, responsive and well-led care",
+      "owner": "CQC",
+      "teeth": "Ratings, conditions on registration, enforcement",
+      "ai": "Regulates providers that use AI, not AI products. Expects AI to be “resilient to cyber-attacks”, data held securely, risks assessed and tools procured to relevant standards",
+      "status": "Role, expectations and plans for AI published 21 May 2026; new sector assessment frameworks out for consultation from March 2026",
+      "statusDate": "2026-05-21",
+      "statusUrl": "https://www.cqc.org.uk/about-us/transparency/artificial-intelligence-health-social-care-cqcs-role-expectations-plans",
+      "changes": [],
+      "kind": "regulator"
+    },
+    {
+      "id": "aidrs",
+      "order": 8,
+      "name": "AIDRS",
+      "sub": "AI and Digital Regulations Service",
+      "what": "Online guide to the rules for AI and digital technology in health and care",
+      "legal": "Guidance only",
+      "risk": "None",
+      "applies": "Developers and adopters of AI and digital health technology",
+      "focus": "Signposting the regulatory and evaluation pathway",
+      "owner": "NICE, MHRA, HRA and CQC",
+      "teeth": "None",
+      "ai": "Main purpose. Its cyber pages point to the DSPT, DTAC, NIS and Cyber Essentials, with nothing AI-specific",
+      "status": "Cyber guidance pages last updated 18 April 2024",
+      "statusDate": "2024-04-18",
+      "statusUrl": "https://www.digitalregulations.innovation.nhs.uk/regulations-and-guidance-for-adopters/all-adopters-guidance/cyber-security-and-resilience-for-health-or-care-services/",
+      "changes": [],
+      "kind": "guidance"
     }
   ]
 }
