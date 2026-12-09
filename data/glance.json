@@ -512,7 +512,7 @@
    "text": "UK G20 presidency: “Manchester Compact” on AI safety"
   }
  ],
- "stamp_note": "This page is written and checked by hand, not by the overnight routine, so it can fall behind. The Red items panel and its counts are live. Check dates and sources before relying on anything here.",
+ "stamp_note": "Benchmarks, the UK response tracker and statuses are updated overnight. The themes, headline numbers and Now / Not yet calls change only after a human review. Check dates and sources before relying on anything here.",
  "tools": [
   {
    "n": "1",
@@ -776,5 +776,6 @@
     ]
    ]
   }
- ]
+ ],
+ "reviewed": "2026-12-09"
 }
