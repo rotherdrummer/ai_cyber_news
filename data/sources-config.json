@@ -110,7 +110,8 @@
     "https://blog.google/security/",
     "https://blog.google/security/rss/",
     "https://projectzero.google/feed.xml",
-    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+    "https://bughunters.google.com/blog"
    ],
    "feed": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
    "added": "2026-10-14",
@@ -748,6 +749,12 @@
   {
    "name": "OpenClaw",
    "url": "https://github.com/openclaw/openclaw/security/advisories",
+   "added": "2026-12-09",
+   "reason": "Rule 2"
+  },
+  {
+   "name": "Ministry of Defence",
+   "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
    "added": "2026-12-09",
    "reason": "Rule 2"
   }

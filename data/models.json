@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -669,17 +669,17 @@
   },
   {
    "id": "muse-ember",
-   "name": "Muse Ember",
+   "name": "Muse Ember 1.1",
    "developer": "Meta",
    "jurisdiction": "United States",
    "weights": "Closed",
-   "released": "2026-11-09",
-   "access": "Public via Meta Model API, Muse Code, Google Cloud and Oracle Cloud",
+   "released": "2026-12-08",
+   "access": "Public via Meta Model API, Muse Code, Google Cloud, Oracle and other providers",
    "tier": "Smallest, low-cost",
    "position": "Fast and low-cost",
-   "cyber_evidence": "Meta says it stayed below its framework's high-risk thresholds for cybersecurity; no cyber benchmark scores published.",
-   "evidence_url": "https://research.meta.ai/blog/muse-ember",
-   "updated": "2026-11-10",
+   "cyber_evidence": "Meta says Muse Ember 1.1 stayed below its framework's high-risk thresholds for cybersecurity after mitigation; no cyber benchmark scores published.",
+   "evidence_url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "updated": "2026-12-09",
    "used_via": [
     "coding",
     "api",

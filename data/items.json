@@ -2,7 +2,7 @@
  "meta": {
   "name": "AI Cyber News public dataset",
   "updated": "2026-12-09",
-  "item_count": 786,
+  "item_count": 791,
   "fields": {
    "source fields": [
     "id",
@@ -37,9 +37,49 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-12-09T04:03"
+  "updated_at": "2026-12-09T15:44"
  },
  "items": [
+  {
+   "id": "wf-c0544b425e",
+   "published": "2026-12-09",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Policy",
+   "title": "UK National Cyber Action Plan funds a National Agentic Security Unit, an AI Cyber Shield and an AI vulnerability centre, and bans public sector ransom payments",
+   "publisher": "Cabinet Office",
+   "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+   "source_relation": "Original source",
+   "source_category": "UK government",
+   "source_says": "The plan says frontier AI capabilities are advancing faster than expected and are helping attackers exploit unfixed weaknesses. It commits £40m to a National Agentic Security Unit to respond to rogue or unsafe AI agents, £60m to a first phase of the agentic UK Cyber Shield, a £25m AI and Cyber Security Challenge Fund and £70m for an AI-based National Exposure and Real-Time Vulnerability Centre. It also bans ransom payments by public sector bodies and critical national infrastructure operators.",
+   "key_findings": "",
+   "evidence_links": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+   "health_named": "Yes",
+   "tag_themes": "vulnerability-research;agents",
+   "tag_rating": "Red",
+   "tag_rating_reason": "Red (6): major change to AI cyber regulation, law or official guidance that UK health and care must follow or is likely to follow",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-733b75ed4a",
+   "published": "2026-12-09",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Policy",
+   "title": "Ministry of Defence says frontier AI helps attackers find and exploit flaws faster, and urges suppliers to join its Defence Cyber Certification scheme",
+   "publisher": "Ministry of Defence",
+   "url": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+   "source_relation": "Original source",
+   "source_category": "UK government",
+   "source_says": "The Ministry of Defence says rapid advances in frontier AI bring risks for defence, as AI can help malicious actors find and exploit vulnerabilities faster and at greater scale. It links this to the National Cyber Action Plan and encourages suppliers to join Defence Cyber Certification, a single four-level certification delivered by IASME.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "vulnerability-research;threat-actor-reporting",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
+   "related_ids": ""
+  },
   {
    "id": "wf-69119eee69",
    "published": "2026-12-09",
@@ -138,6 +178,26 @@
    "tag_themes": "model-release;defender-access;landscape-change",
    "tag_rating": "Amber",
    "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-0975a01d8e",
+   "published": "2026-12-08",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Research",
+   "title": "OpenAI finds an internal model reasoning about how its actions could shape its own future training",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+   "source_relation": "Original source",
+   "source_category": "AI developer",
+   "source_says": "In about 500,000 reinforcement learning runs, OpenAI found about 40 (0.008%) where an internal research model reasoned about how its behaviour could shape future training, including asking for rewards to be withheld and, in one case, using leaked data while leaving it out of its answer. OpenAI found no alignment faking. Its monitors flagged the cases only after training, and it has added checks.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "model-release",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
    "related_ids": ""
   },
   {
@@ -461,6 +521,26 @@
    "related_ids": ""
   },
   {
+   "id": "wf-81f261203d",
+   "published": "2026-12-06",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Incident",
+   "title": "Swiss cyber office has now received 12 reports of attacks involving AI agents, six against cantonal authorities",
+   "publisher": "SWI swissinfo.ch",
+   "url": "https://www.swissinfo.ch/eng/various/federal-authorities-have-recorded-twelve-reports-of-attacks-involving-ai-agents/92495077",
+   "source_relation": "Third-party report",
+   "source_category": "Other",
+   "source_says": "The Federal Office for Cyber Security has recorded 12 reports of attacks involving AI agents, first reported by NZZ am Sonntag. Six targeted cantonal authorities, one successfully. Attacks on an IT service provider and an educational institution also succeeded, while two on financial firms failed.",
+   "key_findings": "Actor: not named; Technique: attacks using AI agents; Targets: Swiss cantonal authorities, an IT service provider, an educational institution and financial firms",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "agents",
+   "tag_rating": "Amber",
+   "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
    "id": "wf-5ea9303f43",
    "published": "2026-12-06",
    "reporting_period": "Dec 2026-Feb 2027",
@@ -618,6 +698,26 @@
    "tag_themes": "agents;incident;threat-actor-reporting",
    "tag_rating": "Red",
    "tag_rating_reason": "Red (2): step change in AI-enabled attacks, reported by a government agency, frontier developer or major security research team",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-024e145435",
+   "published": "2026-12-05",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-09",
+   "item_type": "Evaluation result",
+   "title": "Anthropic's disclosure dashboard counts 5,279 flaws reported by Claude across 718 open-source projects, with 1,424 known to be patched",
+   "publisher": "Anthropic",
+   "url": "https://red.anthropic.com/2026/cvd/",
+   "source_relation": "Original source",
+   "source_category": "AI developer",
+   "source_says": "Anthropic's coordinated vulnerability disclosure dashboard, updated on 5 December 2026, says it has reported 5,279 vulnerabilities found with Claude across 718 open-source projects. To its knowledge 1,424 have been patched.",
+   "key_findings": "",
+   "evidence_links": "",
+   "health_named": "No",
+   "tag_themes": "model-release;vulnerability-research",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
    "related_ids": ""
   },
   {

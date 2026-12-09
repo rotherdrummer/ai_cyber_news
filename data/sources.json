@@ -125,6 +125,11 @@
      "name": "Secret Intelligence Service (GOV.UK)",
      "url": "https://www.gov.uk/government/organisations/secret-intelligence-service",
      "added": "2026-12-06"
+    },
+    {
+     "name": "Ministry of Defence",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "added": "2026-12-09"
     }
    ]
   },
@@ -321,6 +326,11 @@
      "name": "AWS What's New feed",
      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
      "added": "2026-12-06"
+    },
+    {
+     "name": "Google Bug Hunters blog",
+     "url": "https://bughunters.google.com/blog",
+     "added": "2026-12-09"
     }
    ]
   },
@@ -1446,6 +1456,16 @@
    "date": "2026-12-09",
    "change": "Added OpenClaw to hints",
    "why": "Rule 2: OpenClaw published 2 items in data/items.json in the last 90 days, its 19 November 2026 advisory on restricted agents skipping approval and its 8 December 2026 release 2026.12.5."
+  },
+  {
+   "date": "2026-12-09",
+   "change": "Added https://bughunters.google.com/blog to Google GTIG",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-09",
+   "change": "Added Ministry of Defence to hints",
+   "why": "Rule 2: the Ministry of Defence published 2 items in data/items.json in the last 90 days, including its 9 December 2026 statement on frontier AI cyber risk to the defence supply chain."
   }
  ]
 }
