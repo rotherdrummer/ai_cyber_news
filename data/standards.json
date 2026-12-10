@@ -64,6 +64,28 @@
    ]
   },
   {
+   "id": "fair-air",
+   "group": "governance",
+   "order": 3,
+   "name": "FAIR-AIR (FAIR AI Risk approach)",
+   "owner": "FAIR Institute",
+   "ai": true,
+   "what": "A method, not a standard: applies FAIR (Factor Analysis of Information Risk) to AI so risks can be expressed as likely financial loss rather than red, amber or green. Five steps: context, risk scenarios, quantify, prioritise and treat, decide",
+   "version": "Playbook, first edition",
+   "versionDate": "2024-02-28",
+   "url": "https://www.fairinstitute.org/blog/fair-artificial-intelligence-ai-cyber-risk-playbook",
+   "status": "Current. Also used by the FAIR Institute to triage the OWASP Top 10 for LLM Applications and to assess third-party AI risk",
+   "statusDate": "2026-12-10",
+   "statusUrl": "https://www.fairinstitute.org/blog/navigating-the-new-frontier-a-deep-dive-into-fair-air-for-third-party-risk",
+   "changes": [
+    {
+     "date": "2024-02-28",
+     "text": "FAIR-AIR Approach Playbook published",
+     "url": "https://www.fairinstitute.org/blog/fair-artificial-intelligence-ai-cyber-risk-playbook"
+    }
+   ]
+  },
+  {
    "id": "mitre-atlas",
    "group": "threat",
    "order": 1,
