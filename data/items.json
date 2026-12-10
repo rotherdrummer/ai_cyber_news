@@ -37,7 +37,7 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-12-10T09:30"
+  "updated_at": "2026-12-10T09:34"
  },
  "items": [
   {
@@ -871,7 +871,7 @@
    "url": "https://hansard.parliament.uk/Lords/2026-12-07/debates/DAC1901B-F1C4-4E6D-B8AE-A7692E7DCD60/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill",
    "source_relation": "Original source",
    "source_category": "UK government",
-   "source_says": "On 7 December the Lords agreed not to insist on amendment 107, a review covering frontier AI, and accepted amendment 107B in its place: a statement on which further activities should come under the regime. Lord Birt withdrew his two-year review covering AI services and the motion on the AI Security Institute's powers was not moved. The Lords also dropped amendment 108, so both Houses have now agreed the Bill, which awaits Royal Assent.",
+   "source_says": "On 7 December the Lords agreed not to insist on amendment 107, a review covering frontier AI, and accepted amendment 107B in its place: a statement on which further activities should come under the regime. Lord Birt withdrew his two-year review covering AI services and the motion on the AI Security Institute's powers was not moved. The Lords also dropped amendment 108. The Bill now returns to the Commons to consider amendment 107B before Royal Assent.",
    "key_findings": "",
    "evidence_links": "",
    "health_named": "No",

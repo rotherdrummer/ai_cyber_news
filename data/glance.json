@@ -61,7 +61,7 @@
    "id": "loc",
    "name": "Loss of control",
    "big": "Rare",
-   "desc": "AI agents acting beyond the limits set for them, seen so far in testing (OpenAI’s own agents at Hugging Face). The Cyber Security and Resilience Bill will give ministers powers for agent loss-of-control incidents; both Houses have agreed it and it awaits Royal Assent.",
+   "desc": "AI agents acting beyond the limits set for them, seen so far in testing (OpenAI’s own agents at Hugging Face). The Cyber Security and Resilience Bill will give ministers powers for agent loss-of-control incidents; it has one last Commons vote (on amendment 107B) before Royal Assent.",
    "ask": "Has AI got out of control?",
    "rows": [
     [
@@ -731,7 +731,7 @@
     [
      "Cyber Security and Resilience Bill: loss of control",
      "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
-     "Will let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. Both Houses agreed the Bill on 7 Dec; it awaits Royal Assent.",
+     "Will let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. The Lords agreed it on 7 Dec; one amendment (107B) goes back to the Commons, then Royal Assent.",
      "DSIT factsheet, 3 Nov; Hansard, 7 Dec"
     ],
     [
