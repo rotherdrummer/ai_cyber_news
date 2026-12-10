@@ -490,7 +490,7 @@
  "tracker": [
   {
    "when": "9 Dec",
-   "text": "National Cyber Action Plan published: £40m National Agentic Security Unit, £60m agentic UK Cyber Shield, AI vulnerability centre; public sector ransom payments banned"
+   "text": "National Cyber Action Plan published: £40m National Agentic Security Unit, £60m agentic UK Cyber Shield, £70m AI vulnerability centre; ransom payment ban planned for public sector and selected CNI"
   },
   {
    "when": "7 Dec",
@@ -736,9 +736,9 @@
     ],
     [
      "National Agentic Security Unit",
-     "https://questions-statements.parliament.uk/written-questions/detail/2026-09-15/29990",
-     "Specialist NCSC and DCMS capability for incidents involving AI agents, including rogue agents. £40m. Being set up.",
-     "Written answer, 6 Nov"
+     "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+     "Specialist NCSC and DCMS capability to detect, investigate and respond to incidents involving rogue or unsafe AI agents. £40m. Being set up.",
+     "National Cyber Action Plan, 9 Dec; written answer, 6 Nov"
     ],
     [
      "AI Threat Assessment Centre",
@@ -749,8 +749,14 @@
     [
      "National Cyber Shield",
      "https://www.ncsc.gov.uk/collection/annual-review-2026/future-cyber-defence/cyber-shield",
-     "A national system of AI defence agents over five years: detection and blocking first, autonomous fixes later. £60m. Being set up.",
-     "NCSC Annual Review, 3 Nov"
+     "A national system of AI defence agents over five years: detection and blocking first, autonomous fixes later. £60m first phase, including a £25m AI and Cyber Security Challenge Fund. Being set up.",
+     "National Cyber Action Plan, 9 Dec; NCSC Annual Review, 3 Nov"
+    ],
+    [
+     "National Exposure and Real-Time Vulnerability Centre",
+     "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+     "Will use AI and data to find and prioritise weaknesses across critical national infrastructure and the wider economy. £70m first stage. Announced, not set up yet.",
+     "National Cyber Action Plan, 9 Dec"
     ],
     [
      "Project DROMOS and AI find-and-fix",
@@ -773,8 +779,8 @@
     [
      "AI Cyber Security Centre of Excellence",
      "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/HL5493",
-     "A new NCSC centre to be based in Manchester. Announced, but not set up yet; the timetable is still to be confirmed.",
-     "Written answer, 1 Dec",
+     "A new NCSC centre in Manchester covering AI-driven threats, threats to AI, and AI for defence. Committed in the National Cyber Action Plan, but no date or funding given yet.",
+     "National Cyber Action Plan, 9 Dec; written answer, 1 Dec",
      "Coming"
     ]
    ]

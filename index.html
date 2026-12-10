@@ -156,13 +156,16 @@ tr.grp td{background:var(--surface-2);font-family:var(--f-mono);font-size:10.5px
 #list.compact .item.open .says,#list.compact .item.open .tags,#list.compact .item.open .related{display:block}
 #list .item{padding-top:9px;padding-bottom:9px}
 .more-btn{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px solid var(--rule);background:var(--surface);color:var(--accent);border-radius:3px;cursor:pointer;margin-left:auto}
+.mc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:9px 14px;margin:0 0 14px;font-size:13px}
+.mc-k{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.mc-m{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--rule)}.mc-m:hover{color:var(--accent);border-color:var(--accent)}
 .rv{background:var(--amber-bg);border:1px solid var(--amber);border-left:5px solid var(--amber);border-radius:6px;padding:12px 16px;margin:0 0 14px}
 .rv h3{margin:0 0 4px;font-size:16px;color:var(--amber)}.rv p{margin:0 0 6px;font-size:13.5px;color:var(--ink)}
 .rv ul{list-style:none;margin:0;padding:0}.rv li{font-size:13px;padding:5px 0;border-top:1px solid var(--rule-soft);display:grid;grid-template-columns:52px 1fr;column-gap:8px}
 .rv li .d{font-family:var(--f-mono);font-size:10.5px;color:var(--ink-3)}.rv li a{color:var(--ink)}.rv li .why{grid-column:2;font-size:12px;color:var(--ink-3)}
 .wc{background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:0 0 14px}
 .wc h2{font-size:18px;margin:0 0 2px}.wc .sub{font-size:12.5px;color:var(--ink-3);margin:0 0 10px}
-.wc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}@media(max-width:860px){.wc-grid{grid-template-columns:1fr}}
+.wc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}@media(max-width:860px){.wc-grid{grid-template-columns:1fr}}
 .wc h4{margin:0 0 6px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
 .wc h4 b{color:var(--ink);font-size:13px;margin-left:4px}
 .wc ul{list-style:none;margin:0;padding:0}.wc li{font-size:13px;padding:5px 0;border-top:1px solid var(--rule-soft)}.wc li .d{font-family:var(--f-mono);font-size:10.5px;color:var(--ink-3);margin-right:6px}
@@ -838,7 +841,7 @@ function gChain(c){var s='<svg viewBox="0 0 960 482" xmlns="http://www.w3.org/20
   Object.keys(c.badges||{}).forEach(function(k){var g=G[k];if(!g)return;c.badges[k].slice().sort().reverse().forEach(function(n,i){var x=g[0]+g[2]-14-i*24,y=g[1];s+='<a href="#gtool-'+esc(n)+'"><circle cx="'+x+'" cy="'+y+'" r="10" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">'+esc(n)+'</text></a>'})});
   return s+'</svg>'}
 function loadGlance(d){glanceData=d;var h='';
-  h+='<div class="wc" id="gChanged"><h2>What changed this week</h2><p class="sub">The last 7 days, worked out from the data each time the page loads.</p><div class="wc-grid"></div></div><div class="rv" id="gReview" hidden></div><div class="g-lede vhead"><h2>Six major themes</h2></div><div class="g-stamp"><b>This section does not change automatically.</b> <span>It is updated upon instruction by the author (last reviewed '+esc(ukd(d.reviewed||d.updated))+').</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
+  h+='<div class="wc" id="gChanged"><h2>Past 7 days and what\u2019s on the horizon</h2><p class="sub">What changed in the last 7 days, worked out from the data each time the page loads, and what\u2019s coming up.</p><div class="wc-grid"></div></div><div class="mc" id="gModels"></div><div class="rv" id="gReview" hidden></div><div class="g-lede vhead"><h2>Six major themes</h2></div><div class="g-stamp"><b>This section does not change automatically.</b> <span>It is updated upon instruction by the author (last reviewed '+esc(ukd(d.reviewed||d.updated))+').</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
   d.themes.forEach(function(t){h+='<div class="g-theme'+(t.ask?' asked':'')+'" data-key="'+esc(t.id)+'"><div class="g-tname">'+esc(t.name)+'</div><div class="g-big">'+esc(t.big)+'</div><div class="g-desc">'+esc(t.desc)+'</div>'+(t.ask?'<div class="g-ask">Often asked: “'+esc(t.ask)+'”</div>':'')+'<div class="g-rows">';
     t.rows.forEach(function(r){h+='<div class="g-row '+esc(r[0])+'"><b>'+esc(r[1])+'</b>'+esc(r[2])+'</div>'});h+='</div><div class="g-src">'+esc(t.src)+'</div></div>'});
   h+='</div><p class="g-def"><b>Fully autonomous</b> '+esc(d.definition.replace(/^Fully autonomous /,""))+'</p>';
@@ -855,14 +858,8 @@ function loadGlance(d){glanceData=d;var h='';
   h+='<section><h2>What’s anticipated</h2><p class="g-sub">Official judgements and forecasts, with the source’s own wording.</p><div class="g-tl">';
   d.anticipated.forEach(function(c){h+='<div'+(c.now?' class="now"':'')+'><h3>'+esc(c.when)+'</h3>';c.items.forEach(function(i){h+='<p>'+esc(i[0])+(i[1]?'<span class="g-prob">'+esc(i[1])+'</span>':'')+'<span class="s">'+esc(i[2])+'</span></p>'});h+='</div>'});
   h+='</div><div class="g-callout"><b>'+esc(d.callout.title)+'</b>'+esc(d.callout.text)+'</div></section>';
-  h+='<section class="g-two g-two-solo"><div><div class="g-card"><h3>Most capable models</h3><table class="g-mini">';
-  d.models.forEach(function(m){h+='<tr><td><b>'+esc(m.name)+'</b> · '+esc(m.dev)+(m.tag?' <span class="g-tag '+esc(m.tagk)+'">'+esc(m.tag)+'</span>':'')+'</td><td>'+esc(m.right)+'</td></tr>'});
-  h+='</table><div class="g-fine">'+esc(d.models_note)+'</div></div><div class="g-card" style="margin-top:10px"><h3>Latest benchmark headlines</h3><table class="g-mini">';
-  d.bench.forEach(function(b){h+='<tr><td>'+esc(b[0])+'</td><td>'+esc(b[1])+'</td></tr>'});
-  h+='</table></div></div></section><section><div class="g-card"><h3>UK response tracker</h3><ul class="g-trk">';
-  d.tracker.forEach(function(t){h+='<li><span class="when'+(t.up?' up':'')+'">'+esc(t.when)+'</span><span>'+esc(t.text)+'</span></li>'});
-  h+='</ul></div></section><p class="g-fine" style="margin-top:18px">'+esc(d.note)+' See the AI for defence and Important reading tabs for more.</p>';
-  GL=d;$("glanceBody").innerHTML=h;renderGlanceLive();gFold();gChanged();gReview()}
+  h+='<p class="g-fine" style="margin-top:18px">'+esc(d.note)+' See the AI for defence and Important reading tabs for more.</p>';
+  GL=d;$("glanceBody").innerHTML=h;gModels();renderGlanceLive();gFold();gChanged();gReview()}
 
 function gFold(){var keep={"Six major themes":1,"How the six themes connect":1};var notes={"Tests, tools and the UK response":"what each test measures, and the UK government response","Key defences against rising capability":"the six defences that matter most","How agentic attacks get in, and what stops them":"the four routes in","What’s anticipated":"what NCSC and others expect next"};
   [].slice.call(document.querySelectorAll("#glanceBody > section")).forEach(function(s){var h=s.querySelector("h2");if(!h)return;var n=h.textContent.trim();if(keep[n]||!notes[n])return;
@@ -880,6 +877,10 @@ function gReview(){var box=document.getElementById("gReview");if(!box||!GL)retur
   box.appendChild(el("p",{text:(rows.length?rows.length+(rows.length===1?" item":" items")+" since the last review ("+ukd(rv)+") may affect the six themes. ":"")+(age>30?"The themes haven’t been reviewed for "+age+" days. ":"")+"Nothing changes until the author agrees an update."}));
   if(rows.length){var ul=el("ul");rows.sort(function(a,b){return a.d<b.d?1:-1}).slice(0,8).forEach(function(r){var a;if(r.id){a=el("a",{href:"#"+r.id,text:r.title});a.addEventListener("click",function(e){e.preventDefault();jump(r.id)})}else{var u=safe(r.url);a=u?el("a",{href:u,target:"_blank",rel:"noopener noreferrer",text:r.title}):el("span",{text:r.title})}
     ul.appendChild(el("li",null,[el("span",{cls:"d",text:sd(r.d||rv)}),a,el("span",{cls:"why",text:(r.theme?r.theme+(/[?.!]$/.test(r.theme)?" ":": "):"")+r.why})]))});box.appendChild(ul)}}
+function gModels(){var b=document.getElementById("gModels");if(!b||!GL)return;b.textContent="";
+  b.appendChild(el("span",{cls:"mc-k",text:"Most capable models"}));
+  var names=(GL.models||[]).map(function(m){return m.name});var links=names.map(function(n){var a=el("a",{href:"#models",cls:"mc-m",text:n});b.appendChild(a);return a});
+  fetch("data/models.json").then(function(r){return r.json()}).then(function(md){var ms=md.models||[];links.forEach(function(a,i){var m=ms.filter(function(x){return x.name===names[i]})[0];a.addEventListener("click",function(e){e.preventDefault();if(m)goTo("models",m.id);else{history.replaceState(null,"","#models");showView()}})})}).catch(function(){})}
 function gChanged(){var box=document.getElementById("gChanged");if(!box||!all.length)return;
   var last=(META.updated||all[0].published),t=new Date(last+"T12:00:00Z");t.setUTCDate(t.getUTCDate()-7);var wk=t.toISOString().slice(0,10);
   function li(d,txt,fn,href){var a=el("a",{href:href||"#",text:txt});if(fn)a.addEventListener("click",function(e){e.preventDefault();fn()});else{a.target="_blank";a.rel="noopener noreferrer"}return el("li",null,[el("span",{cls:"d",text:d}),a])}
@@ -890,7 +891,9 @@ function gChanged(){var box=document.getElementById("gChanged");if(!box||!all.le
   if(!reds.length)u1.appendChild(el("li",{cls:"none",text:"None this week."}));c1.appendChild(u1);
   var c2=el("div",null,[el("h4",null,["Rules and UK response",el("b",{id:"gcN",text:"…"})])]),u2=el("ul");c2.appendChild(u2);
   var c3=el("div",null,[el("h4",null,["New models",el("b",{id:"gmN",text:"…"})])]),u3=el("ul");c3.appendChild(u3);
-  box.querySelector(".wc-grid").replaceWith(el("div",{cls:"wc-grid"},[c1,c2,c3]));
+  var up=((GL&&GL.tracker)||[]).filter(function(x){return x.up});var c4=el("div",null,[el("h4",null,["Coming up",el("b",{text:String(up.length)})])]),u4=el("ul");
+  up.forEach(function(x){u4.appendChild(el("li",null,[el("span",{cls:"d",text:x.when}),document.createTextNode(x.text)]))});if(!up.length)u4.appendChild(el("li",{cls:"none",text:"Nothing scheduled."}));c4.appendChild(u4);
+  box.querySelector(".wc-grid").replaceWith(el("div",{cls:"wc-grid"},[c1,c2,c3,c4]));
   Promise.all([fetch("data/regulation.json").then(function(r){return r.json()}),fetch("data/models.json").then(function(r){return r.json()})]).then(function(x){
     var rows=[];(x[0].frameworks||[]).forEach(function(f){(f.changes||[]).forEach(function(c){if((c.date||"")>=wk)rows.push([c.date,f.name+": "+c.text,c.url])})});
     rows.sort(function(a,b){return a[0]<b[0]?1:-1});document.getElementById("gcN").textContent=String(rows.length);

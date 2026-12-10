@@ -37,7 +37,7 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-12-10T09:34"
+  "updated_at": "2026-12-10T11:14"
  },
  "items": [
   {
@@ -86,12 +86,12 @@
    "reporting_period": "Dec 2026-Feb 2027",
    "collected": "2026-12-09",
    "item_type": "Policy",
-   "title": "UK National Cyber Action Plan funds a National Agentic Security Unit, an AI Cyber Shield and an AI vulnerability centre, and bans public sector ransom payments",
+   "title": "UK National Cyber Action Plan funds a National Agentic Security Unit, an agentic UK Cyber Shield and an AI vulnerability centre, and plans a ransom payment ban for the public sector",
    "publisher": "Cabinet Office",
    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
    "source_relation": "Original source",
    "source_category": "UK government",
-   "source_says": "The plan says frontier AI capabilities are advancing faster than expected and are helping attackers exploit unfixed weaknesses. It commits £40m to a National Agentic Security Unit to respond to rogue or unsafe AI agents, £60m to a first phase of the agentic UK Cyber Shield, a £25m AI and Cyber Security Challenge Fund and £70m for an AI-based National Exposure and Real-Time Vulnerability Centre. It also bans ransom payments by public sector bodies and critical national infrastructure operators.",
+   "source_says": "The plan says frontier AI capabilities are advancing faster than expected and are helping attackers exploit unfixed weaknesses. It commits £40m to a National Agentic Security Unit to detect, investigate and respond to incidents involving rogue or unsafe AI agents; £60m to a first phase of the agentic UK Cyber Shield, including a £25m AI and Cyber Security Challenge Fund; £70m for the first stage of an AI-based National Exposure and Real-Time Vulnerability Centre; and an extra £24m for the public sector AI defence programme. It confirms the NCSC AI Cyber Security Centre of Excellence in Manchester, with no date. New legislation will ban ransom payments by the public sector and selected critical national infrastructure organisations, and require medium and large organisations to report ransomware incidents. The NHS is not named.",
    "key_findings": "",
    "evidence_links": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
    "health_named": "Yes",
