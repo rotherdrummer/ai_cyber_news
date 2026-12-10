@@ -812,7 +812,7 @@ fetch("data/items.json",{cache:"no-store"}).then(function(r){return r.json()}).t
   var types={};all.forEach(function(r){types[r.item_type]=(types[r.item_type]||0)+1});[""].concat(Object.keys(types).sort(function(a,b){return types[b]-types[a]||(a<b?-1:1)})).forEach(function(a){var b=el("button",{type:"button","data-a":a},[el("span",{cls:"k",text:a||"All types"}),el("span",{cls:"v"})]);b.addEventListener("click",function(){area=a;render()});$("areas").appendChild(b)});
   var cats={};all.forEach(function(r){cats[r.source_category]=1});Object.keys(cats).sort().forEach(function(c){$("cat").appendChild(el("option",{text:c}))});
   fetch("data/sources.json",{cache:"no-store"}).then(function(r){return r.json()}).then(renderSources).catch(function(){});
-  build();render();renderGlanceLive();buildReading();
+  build();render();renderGlanceLive();gChanged();buildReading();
   var h0=location.hash.slice(1);if(h0&&byId[h0]){history.replaceState(null,"","#news");showView();jump(h0)}
 }).catch(function(){$("list").textContent="";$("list").appendChild(el("div",{cls:"empty",text:"The data didn't load. Reload the page to try again."}))});
 /* ---------- At a glance ---------- */
@@ -834,7 +834,7 @@ function gChain(c){var s='<svg viewBox="0 0 960 482" xmlns="http://www.w3.org/20
   Object.keys(c.badges||{}).forEach(function(k){var g=G[k];if(!g)return;c.badges[k].slice().sort().reverse().forEach(function(n,i){var x=g[0]+g[2]-14-i*24,y=g[1];s+='<a href="#gtool-'+esc(n)+'"><circle cx="'+x+'" cy="'+y+'" r="10" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">'+esc(n)+'</text></a>'})});
   return s+'</svg>'}
 function loadGlance(d){glanceData=d;var h='';
-  h+='<div class="wc" id="gChanged"><h2>What changed this week</h2><p class="sub">The last 7 days, worked out from the data each time the page loads.</p><div class="wc-grid"></div></div><div class="g-lede vhead"><h2>Where things stand today</h2></div><div class="g-stamp"><b>Facts updated '+esc(ukd(d.updated))+' · judgements reviewed by hand '+esc(ukd(d.reviewed||d.updated))+'</b><span>'+esc(d.stamp_note||"")+'</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
+  h+='<div class="wc" id="gChanged"><h2>What changed this week</h2><p class="sub">The last 7 days, worked out from the data each time the page loads.</p><div class="wc-grid"></div></div><div class="g-lede vhead"><h2>Six major themes</h2></div><div class="g-stamp"><b>Facts updated '+esc(ukd(d.updated))+' · judgements reviewed by hand '+esc(ukd(d.reviewed||d.updated))+'</b><span>'+esc(d.stamp_note||"")+'</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
   d.themes.forEach(function(t){h+='<div class="g-theme'+(t.ask?' asked':'')+'" data-key="'+esc(t.id)+'"><div class="g-tname">'+esc(t.name)+'</div><div class="g-big">'+esc(t.big)+'</div><div class="g-desc">'+esc(t.desc)+'</div>'+(t.ask?'<div class="g-ask">Often asked: “'+esc(t.ask)+'”</div>':'')+'<div class="g-rows">';
     t.rows.forEach(function(r){h+='<div class="g-row '+esc(r[0])+'"><b>'+esc(r[1])+'</b>'+esc(r[2])+'</div>'});h+='</div><div class="g-src">'+esc(t.src)+'</div></div>'});
   h+='</div><p class="g-def"><b>Fully autonomous</b> '+esc(d.definition.replace(/^Fully autonomous /,""))+'</p>';
@@ -860,7 +860,7 @@ function loadGlance(d){glanceData=d;var h='';
   h+='</ul></div></section><p class="g-fine" style="margin-top:18px">'+esc(d.note)+' See the AI for defence and Important reading tabs for more.</p>';
   $("glanceBody").innerHTML=h;renderGlanceLive();gFold();gChanged()}
 
-function gFold(){var keep={"Where things stand today":1,"How the six themes connect":1};var notes={"Tests, tools and the UK response":"what each test measures, and the UK government response","Key defences against rising capability":"the six defences that matter most","How agentic attacks get in, and what stops them":"the four routes in","What’s anticipated":"what NCSC and others expect next"};
+function gFold(){var keep={"Six major themes":1,"How the six themes connect":1};var notes={"Tests, tools and the UK response":"what each test measures, and the UK government response","Key defences against rising capability":"the six defences that matter most","How agentic attacks get in, and what stops them":"the four routes in","What’s anticipated":"what NCSC and others expect next"};
   [].slice.call(document.querySelectorAll("#glanceBody > section")).forEach(function(s){var h=s.querySelector("h2");if(!h)return;var n=h.textContent.trim();if(keep[n]||!notes[n])return;
     var d=document.createElement("details");d.className="g-fold";var sm=document.createElement("summary");sm.appendChild(document.createTextNode(n));var sml=document.createElement("small");sml.textContent=notes[n];sm.appendChild(sml);d.appendChild(sm);s.parentNode.insertBefore(d,s);d.appendChild(s)});
   [].slice.call(document.querySelectorAll('#glanceBody a[href^="#gtool-"]')).forEach(function(a){a.addEventListener("click",function(){var id=a.getAttribute("href").slice(1),x=document.getElementById(id);var f=x&&x.closest("details");if(f)f.open=true})})}
