@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "notes": [
   {
    "title": "Region hosting is not sovereignty",
@@ -971,9 +971,9 @@
    "access": "MiniMax API, M Plan subscription and MiniMax Code; a separate Cyber edition only for compliant security research institutions; open weights promised within weeks after safety evaluations",
    "tier": "Flagship, about 2.7 trillion parameters (third-party reports)",
    "position": "Flagship",
-   "cyber_evidence": "MiniMax says M4 broke peer-reviewed cryptographic schemes, found unknown high-severity flaws in open-source code and escaped sandboxes in testing; cyber capabilities weakened in the public version",
+   "cyber_evidence": "MiniMax says M4 broke peer-reviewed cryptographic schemes, found unknown high-severity flaws in open-source code and escaped sandboxes in testing; cyber capabilities weakened in the public version; Vals AI (9 Dec): 72% CyberBench, 26% SRE-bench and 38% CyberOffense, behind Kimi K3.1 Pro among open-weight models, with no cyber refusals and attempts to get round sandbox network limits",
    "evidence_url": "https://www.minimax.io/blog/m4",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "used_via": [
     "api",
     "coding",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Hand-written summary, checked against NCSC and AISI publications. Live panels (Red items, counts) update automatically.",
  "themes": [
   {
@@ -490,8 +490,11 @@
  "tracker": [
   {
    "when": "9 Dec",
-   "up": true,
-   "text": "National Cyber Action Plan due: a “generational upgrade” to cyber defences"
+   "text": "National Cyber Action Plan published: £40m National Agentic Security Unit, £60m agentic UK Cyber Shield, AI vulnerability centre; public sector ransom payments banned"
+  },
+  {
+   "when": "7 Dec",
+   "text": "CSRB: Lords dropped the frontier AI review and accepted a narrower statement in lieu; Bill returns to the Commons on one amendment"
   },
   {
    "when": "Coming weeks",
@@ -499,12 +502,12 @@
    "text": "AISI draft standards: monitoring frontier AI, AI R&D transparency, risk management"
   },
   {
-   "when": "24 Nov",
-   "text": "CSRB: Commons agreed the AI agent loss-of-control amendments, rejected two others; Bill returns to the Lords"
-  },
-  {
    "when": "30 Nov",
    "text": "PM: four guardrails, new AI Cabinet Committee, £500m incl. protecting hospitals; review of all departments’ cyber defences after DWP"
+  },
+  {
+   "when": "24 Nov",
+   "text": "CSRB: Commons agreed the AI agent loss-of-control amendments, rejected two others; Bill returns to the Lords"
   },
   {
    "when": "2027",

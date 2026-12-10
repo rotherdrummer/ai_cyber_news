@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,18 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-9c0e6e2c91",
+   "date": "2026-12-09",
+   "category": "Legal and policy",
+   "title": "CIA is reported to be sharing top-secret intelligence on China's AI research with leading US AI companies for the first time",
+   "publisher": "The Decoder",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "summary": "Citing a Washington Post report, The Decoder says the CIA has set up a unit and is sharing top-secret intelligence on Chinese AI research with leading US AI developers. The companies are not named and neither they nor the CIA commented.",
+   "why_not_cyber": "About intelligence sharing and AI competition, with no cyber attack or security incident.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-10"
+  },
   {
    "id": "wf-6052c653b3",
    "date": "2026-12-08",
