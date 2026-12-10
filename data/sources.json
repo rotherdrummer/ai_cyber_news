@@ -130,6 +130,11 @@
      "name": "Ministry of Defence",
      "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
      "added": "2026-12-09"
+    },
+    {
+     "name": "DCMS",
+     "url": "https://www.gov.uk/government/organisations/department-for-culture-media-and-sport",
+     "added": "2026-12-10"
     }
    ]
   },
@@ -1496,6 +1501,11 @@
    "date": "2026-12-10",
    "change": "Added Vals AI to hints",
    "why": "Rule 2: Vals AI published 2 items in data/items.json in the last 90 days, its 23 October 2026 CyberOffense results and its 9 December 2026 assessment of MiniMax M4."
+  },
+  {
+   "date": "2026-12-10",
+   "change": "Added DCMS to core sources (fixed) and fixed Cabinet Office in core",
+   "why": "Rule 1(i): DSIT was broken up in July 2026; AI policy and AISI moved to the Cabinet Office and cyber policy is reported to have moved to DCMS (GOV.UK machinery of government fact sheet). John's decision to keep both checked every night."
   }
  ]
 }

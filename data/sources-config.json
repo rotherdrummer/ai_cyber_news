@@ -173,7 +173,8 @@
    "feed": "https://www.gov.uk/government/organisations/cabinet-office.atom",
    "added": "2026-10-14",
    "reason": "Rule 1(i)",
-   "note": "AI and cyber announcements only, including the Minister for AI and the PM's AI Taskforce."
+   "note": "AI policy, public sector AI adoption and the AI Security Institute (moved from DSIT, July 2026), including the PM’s AI Taskforce. AI and cyber announcements only.",
+   "fixed": true
   },
   {
    "name": "MHRA",
@@ -410,6 +411,21 @@
    "feed": "",
    "added": "2026-12-06",
    "reason": "Rule 1(ii)"
+  },
+  {
+   "name": "DCMS",
+   "domains": [
+    "gov.uk"
+   ],
+   "pages": [
+    "https://www.gov.uk/government/organisations/department-for-culture-media-and-sport",
+    "https://www.gov.uk/api/search.json?filter_organisations=department-for-culture-media-and-sport&order=-public_timestamp"
+   ],
+   "feed": "https://www.gov.uk/government/organisations/department-for-culture-media-and-sport.atom",
+   "added": "2026-12-10",
+   "reason": "Rule 1(i)",
+   "fixed": true,
+   "note": "Cyber policy (reported), GDS and online safety, moved from DSIT in July 2026. AI and cyber announcements only."
   }
  ],
  "hints": [
