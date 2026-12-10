@@ -1,0 +1,16 @@
+{
+ "note": "Core documents. Changed only on the author's instruction; the overnight routine does not edit this file.",
+ "groups": [
+  {"name": "The threat picture", "docs": [
+   {"title": "NCSC Annual Review 2026", "pub": "NCSC", "date": "2026-11-03", "url": "https://www.ncsc.gov.uk/collection/annual-review-2026", "why": "The UK's yearly state of the cyber nation, including AI-powered ransomware against critical infrastructure by 2028."},
+   {"title": "AI and cyber intrusion: scenarios to 2028", "pub": "NCSC", "date": "2026-11-03", "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion", "why": "NCSC's assessment of how AI could change cyber intrusion against the UK, in three scenarios."},
+   {"title": "AISI letter to the Prime Minister", "pub": "AISI", "date": "2026-11-29", "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026", "why": "AISI's own summary of where frontier AI capability is heading, including AI building AI."},
+   {"title": "A step change in AI's offensive cyber capability", "pub": "NCSC", "date": "2026-12-01", "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response", "why": "Why organisations should revisit older risk assessments now."}
+  ]},
+  {"name": "The UK response", "docs": [
+   {"title": "National Cyber Action Plan", "pub": "Cabinet Office", "date": "2026-12-09", "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html", "why": "The government's plan to 2028: the National Agentic Security Unit, Cyber Shield, a ransom payment ban and more."},
+   {"title": "Cyber Security and Resilience Bill: AI agent measures", "pub": "DSIT", "date": "2026-11-03", "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures", "why": "New powers for ministers to act on AI agent loss-of-control incidents, including in health."},
+   {"title": "AI Cyber Security Code of Practice", "pub": "DSIT", "date": "2025-01-31", "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice", "why": "The UK baseline for securing AI systems, now a European Standard (ETSI EN 304 223)."}
+  ]}
+ ]
+}
