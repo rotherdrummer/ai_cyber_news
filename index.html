@@ -152,6 +152,22 @@ tr.grp td{background:var(--surface-2);font-family:var(--f-mono);font-size:10.5px
 .poskey button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .poskey button[aria-pressed="true"]{background:var(--surface);border-color:var(--ink);color:var(--ink);font-weight:600}
 .poskey .clear{font-family:var(--f-mono);font-size:11px;text-decoration:underline;color:var(--ink-3)}
+#list.compact .item .says,#list.compact .item .tags,#list.compact .item .related{display:none}
+#list.compact .item.open .says,#list.compact .item.open .tags,#list.compact .item.open .related{display:block}
+#list .item{padding-top:9px;padding-bottom:9px}
+.more-btn{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px solid var(--rule);background:var(--surface);color:var(--accent);border-radius:3px;cursor:pointer;margin-left:auto}
+.wc{background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:0 0 14px}
+.wc h2{font-size:18px;margin:0 0 2px}.wc .sub{font-size:12.5px;color:var(--ink-3);margin:0 0 10px}
+.wc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}@media(max-width:860px){.wc-grid{grid-template-columns:1fr}}
+.wc h4{margin:0 0 6px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.wc h4 b{color:var(--ink);font-size:13px;margin-left:4px}
+.wc ul{list-style:none;margin:0;padding:0}.wc li{font-size:13px;padding:5px 0;border-top:1px solid var(--rule-soft)}.wc li .d{font-family:var(--f-mono);font-size:10.5px;color:var(--ink-3);margin-right:6px}
+.wc li a{color:var(--ink)}.wc .none{color:var(--ink-3);font-size:13px}
+details.g-fold{background:var(--surface);border:1px solid var(--rule);border-radius:6px;margin:10px 0;padding:0 14px}
+details.g-fold>summary{cursor:pointer;padding:12px 0;font-family:var(--f-serif);font-size:18px;font-weight:700;list-style:none}
+details.g-fold>summary::before{content:"\25B8  ";color:var(--accent)}details.g-fold[open]>summary::before{content:"\25BE  "}
+details.g-fold>summary small{font-family:var(--f-sans);font-size:12.5px;font-weight:400;color:var(--ink-3);margin-left:8px}
+details.g-fold>section{padding-bottom:12px}details.g-fold>section>h2:first-child{display:none}
 .reg tr.kband th{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-bottom:0}
 .reg tr.kband th.k-law{background:var(--a3-bg);color:var(--a3)}.reg tr.kband th.k-regulator{background:var(--a1-bg);color:var(--a1)}.reg tr.kband th.k-assurance{background:var(--a2-bg);color:var(--a2)}.reg tr.kband th.k-guidance{background:var(--a4-bg);color:var(--a4)}
 .reg td,.reg th{min-width:128px}
@@ -255,7 +271,7 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
 .g-prob{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;background:var(--a1-bg);color:var(--a1);padding:1px 5px;border-radius:3px;margin-left:4px;white-space:nowrap}
 .g-callout{margin-top:14px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px;font-size:14px;line-height:1.5}
 .g-callout b{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
-.g-two{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
+.g-two{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}.g-two.g-two-solo{grid-template-columns:1fr}.g-two-solo>div{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}@media(max-width:760px){.g-two-solo>div{grid-template-columns:1fr}}
 .g-reds{list-style:none;margin:0;padding:0}
 .g-reds li{display:grid;grid-template-columns:52px 1fr;column-gap:8px;padding:7px 0;border-top:1px solid var(--rule-soft);font-size:13px;line-height:1.35}
 .g-reds li:first-child{border-top:0}
@@ -329,7 +345,7 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
     <select id="src" aria-label="Original or third-party"><option value="">Original and third-party</option><option>Original source</option><option>Third-party report</option></select>
     <select id="cat" aria-label="Source category"><option value="">All source categories</option></select>
     <details class="custom"><summary>Custom dates</summary><label class="chk">From <input id="from" type="date"></label> <label class="chk">To <input id="to" type="date"></label></details>
-    <span class="count" id="count"></span>
+    <span class="count" id="count"></span><button type="button" id="cmpBtn" class="more-btn" style="margin-left:8px">Show all details</button>
   </div>
   <div class="listen" id="listenBar" hidden>
     <button type="button" class="btn" id="lsPlay">&#9654; Listen to these items</button>
@@ -455,7 +471,7 @@ footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-fam
 "use strict";
 var RAGS=["Red","Amber","Green"];
 var MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
-var all=[],byId={},area="",period="all",rag="",META={};
+var all=[],byId={},area="",period="month",rag="",META={},compact=true;
 function $(i){return document.getElementById(i)}
 function el(t,a,k){var e=document.createElement(t);if(a)for(var x in a){if(x==="text")e.textContent=a[x];else if(x==="cls")e.className=a[x];else e.setAttribute(x,a[x]);}(k||[]).forEach(function(c){if(c!=null)e.appendChild(typeof c==="string"?document.createTextNode(c):c)});return e}
 function safe(u){return /^https:\/\//i.test(u||"")?u:null}
@@ -501,7 +517,7 @@ function counts(){
 function render(){
   counts();
   var rows=base("");shown=rows;if(window.speechSynthesis&&speaking)stopListen();
-  var list=$("list");list.textContent="";
+  var list=$("list");list.textContent="";list.classList.toggle("compact",compact);
   $("count").textContent=rows.length+" of "+all.length+" items";
   if(!rows.length){list.appendChild(el("div",{cls:"empty",text:period==="today"?"Nothing published today matches these filters.":"No items match these filters."}));return}
   var cur="";
@@ -520,9 +536,11 @@ function render(){
     ]);
     var rel=(r.related_ids||"").split(";").filter(function(x){return byId[x]});
     if(rel.length){var p=el("div",{cls:"related"},["Related: "]);rel.forEach(function(id,i){var a=el("a",{href:"#"+id,text:byId[id].title});a.addEventListener("click",function(e){e.preventDefault();jump(id)});if(i)p.appendChild(document.createTextNode("; "));p.appendChild(a)});body.appendChild(p)}
+    var tg=el("button",{type:"button",cls:"more-btn",text:"Details"});tg.addEventListener("click",function(){var s=$(r.id);s.classList.toggle("open");tg.textContent=s.classList.contains("open")?"Hide":"Details"});body.firstChild.appendChild(tg);
     list.appendChild(el("section",{cls:"item "+r.tag_rating,id:r.id},[el("div",{cls:"when",text:ukd(r.published)}),body]));
   });
 }
+document.addEventListener("click",function(e){if(e.target&&e.target.id==="cmpBtn"){compact=!compact;e.target.textContent=compact?"Show all details":"Titles only";render()}});
 var shown=[],speaking=false,paused=false,lsIdx=0,lsQ=[],lsPos=0,lsGen=0,lsVoice=null;
 function pickVoice(){try{var v=speechSynthesis.getVoices();lsVoice=v.filter(function(x){return /en-GB/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}catch(e){}}
 function sentences(t){return (t||"").replace(/\s+/g," ").match(/[^.!?]+[.!?]*/g)||[]}
@@ -816,7 +834,7 @@ function gChain(c){var s='<svg viewBox="0 0 960 482" xmlns="http://www.w3.org/20
   Object.keys(c.badges||{}).forEach(function(k){var g=G[k];if(!g)return;c.badges[k].slice().sort().reverse().forEach(function(n,i){var x=g[0]+g[2]-14-i*24,y=g[1];s+='<a href="#gtool-'+esc(n)+'"><circle cx="'+x+'" cy="'+y+'" r="10" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">'+esc(n)+'</text></a>'})});
   return s+'</svg>'}
 function loadGlance(d){glanceData=d;var h='';
-  h+='<div class="g-lede vhead"><h2>Where things stand today</h2></div><div class="g-stamp"><b>Facts updated '+esc(ukd(d.updated))+' · judgements reviewed by hand '+esc(ukd(d.reviewed||d.updated))+'</b><span>'+esc(d.stamp_note||"")+'</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
+  h+='<div class="wc" id="gChanged"><h2>What changed this week</h2><p class="sub">The last 7 days, worked out from the data each time the page loads.</p><div class="wc-grid"></div></div><div class="g-lede vhead"><h2>Where things stand today</h2></div><div class="g-stamp"><b>Facts updated '+esc(ukd(d.updated))+' · judgements reviewed by hand '+esc(ukd(d.reviewed||d.updated))+'</b><span>'+esc(d.stamp_note||"")+'</span></div><p class="g-sub">The six themes NCSC, AISI and UK government keep returning to. The three I get asked about most are marked.</p><div class="g-themes">';
   d.themes.forEach(function(t){h+='<div class="g-theme'+(t.ask?' asked':'')+'" data-key="'+esc(t.id)+'"><div class="g-tname">'+esc(t.name)+'</div><div class="g-big">'+esc(t.big)+'</div><div class="g-desc">'+esc(t.desc)+'</div>'+(t.ask?'<div class="g-ask">Often asked: “'+esc(t.ask)+'”</div>':'')+'<div class="g-rows">';
     t.rows.forEach(function(r){h+='<div class="g-row '+esc(r[0])+'"><b>'+esc(r[1])+'</b>'+esc(r[2])+'</div>'});h+='</div><div class="g-src">'+esc(t.src)+'</div></div>'});
   h+='</div><p class="g-def"><b>Fully autonomous</b> '+esc(d.definition.replace(/^Fully autonomous /,""))+'</p>';
@@ -833,14 +851,39 @@ function loadGlance(d){glanceData=d;var h='';
   h+='<section><h2>What’s anticipated</h2><p class="g-sub">Official judgements and forecasts, with the source’s own wording.</p><div class="g-tl">';
   d.anticipated.forEach(function(c){h+='<div'+(c.now?' class="now"':'')+'><h3>'+esc(c.when)+'</h3>';c.items.forEach(function(i){h+='<p>'+esc(i[0])+(i[1]?'<span class="g-prob">'+esc(i[1])+'</span>':'')+'<span class="s">'+esc(i[2])+'</span></p>'});h+='</div>'});
   h+='</div><div class="g-callout"><b>'+esc(d.callout.title)+'</b>'+esc(d.callout.text)+'</div></section>';
-  h+='<section class="g-two"><div class="g-card"><h3>This week’s Red items</h3><ul class="g-reds" id="gReds"><li>Loading…</li></ul><div class="g-fine" id="gRedNote"></div></div><div><div class="g-card"><h3>Most capable models</h3><table class="g-mini">';
+  h+='<section class="g-two g-two-solo"><div><div class="g-card"><h3>Most capable models</h3><table class="g-mini">';
   d.models.forEach(function(m){h+='<tr><td><b>'+esc(m.name)+'</b> · '+esc(m.dev)+(m.tag?' <span class="g-tag '+esc(m.tagk)+'">'+esc(m.tag)+'</span>':'')+'</td><td>'+esc(m.right)+'</td></tr>'});
   h+='</table><div class="g-fine">'+esc(d.models_note)+'</div></div><div class="g-card" style="margin-top:10px"><h3>Latest benchmark headlines</h3><table class="g-mini">';
   d.bench.forEach(function(b){h+='<tr><td>'+esc(b[0])+'</td><td>'+esc(b[1])+'</td></tr>'});
   h+='</table></div></div></section><section><div class="g-card"><h3>UK response tracker</h3><ul class="g-trk">';
   d.tracker.forEach(function(t){h+='<li><span class="when'+(t.up?' up':'')+'">'+esc(t.when)+'</span><span>'+esc(t.text)+'</span></li>'});
   h+='</ul></div></section><p class="g-fine" style="margin-top:18px">'+esc(d.note)+' See the AI for defence and Important reading tabs for more.</p>';
-  $("glanceBody").innerHTML=h;renderGlanceLive()}
+  $("glanceBody").innerHTML=h;renderGlanceLive();gFold();gChanged()}
+
+function gFold(){var keep={"Where things stand today":1,"How the six themes connect":1};var notes={"Tests, tools and the UK response":"what each test measures, and the UK government response","Key defences against rising capability":"the six defences that matter most","How agentic attacks get in, and what stops them":"the four routes in","What’s anticipated":"what NCSC and others expect next"};
+  [].slice.call(document.querySelectorAll("#glanceBody > section")).forEach(function(s){var h=s.querySelector("h2");if(!h)return;var n=h.textContent.trim();if(keep[n]||!notes[n])return;
+    var d=document.createElement("details");d.className="g-fold";var sm=document.createElement("summary");sm.appendChild(document.createTextNode(n));var sml=document.createElement("small");sml.textContent=notes[n];sm.appendChild(sml);d.appendChild(sm);s.parentNode.insertBefore(d,s);d.appendChild(s)});
+  [].slice.call(document.querySelectorAll('#glanceBody a[href^="#gtool-"]')).forEach(function(a){a.addEventListener("click",function(){var id=a.getAttribute("href").slice(1),x=document.getElementById(id);var f=x&&x.closest("details");if(f)f.open=true})})}
+function gChanged(){var box=document.getElementById("gChanged");if(!box||!all.length)return;
+  var last=(META.updated||all[0].published),t=new Date(last+"T12:00:00Z");t.setUTCDate(t.getUTCDate()-7);var wk=t.toISOString().slice(0,10);
+  function li(d,txt,fn,href){var a=el("a",{href:href||"#",text:txt});if(fn)a.addEventListener("click",function(e){e.preventDefault();fn()});else{a.target="_blank";a.rel="noopener noreferrer"}return el("li",null,[el("span",{cls:"d",text:d}),a])}
+  var reds=all.filter(function(r){return r.tag_rating==="Red"&&r.published>=wk});
+  var c1=el("div",null,[el("h4",null,["New Red items",el("b",{text:String(reds.length)})])]),u1=el("ul");
+  reds.slice(0,4).forEach(function(r){u1.appendChild(li(sd(r.published),r.title.length>95?r.title.slice(0,93).replace(/\s+\S*$/,"")+"…":r.title,function(){jump(r.id)}))});
+  if(reds.length>4){var m=el("a",{href:"#news",text:"All "+reds.length+" on the News tab"});m.addEventListener("click",function(e){e.preventDefault();rag="Red";period="week";history.replaceState(null,"","#news");showView();render()});u1.appendChild(el("li",null,[m]))}
+  if(!reds.length)u1.appendChild(el("li",{cls:"none",text:"None this week."}));c1.appendChild(u1);
+  var c2=el("div",null,[el("h4",null,["Rules and UK response",el("b",{id:"gcN",text:"…"})])]),u2=el("ul");c2.appendChild(u2);
+  var c3=el("div",null,[el("h4",null,["New models",el("b",{id:"gmN",text:"…"})])]),u3=el("ul");c3.appendChild(u3);
+  box.querySelector(".wc-grid").replaceWith(el("div",{cls:"wc-grid"},[c1,c2,c3]));
+  Promise.all([fetch("data/regulation.json").then(function(r){return r.json()}),fetch("data/models.json").then(function(r){return r.json()})]).then(function(x){
+    var rows=[];(x[0].frameworks||[]).forEach(function(f){(f.changes||[]).forEach(function(c){if((c.date||"")>=wk)rows.push([c.date,f.name+": "+c.text,c.url])})});
+    rows.sort(function(a,b){return a[0]<b[0]?1:-1});document.getElementById("gcN").textContent=String(rows.length);
+    rows.slice(0,4).forEach(function(r){var s=r[1];u2.appendChild(li(sd(r[0]),s.length>110?s.slice(0,108).replace(/\s+\S*$/,"")+"…":s,null,safe(r[2])||"#"))});
+    if(!rows.length)u2.appendChild(el("li",{cls:"none",text:"No changes this week."}));
+    var ms=(x[1].models||[]).filter(function(m){return (m.released||"")>=wk}).sort(function(a,b){return a.released<b.released?1:-1});document.getElementById("gmN").textContent=String(ms.length);
+    ms.slice(0,4).forEach(function(m){u3.appendChild(li(sd(m.released),m.name+" ("+m.developer+")",null,safe(m.evidence_url)||"#"))});
+    if(!ms.length)u3.appendChild(el("li",{cls:"none",text:"No new models this week."}));
+  }).catch(function(){})}
 function sd(d){var x=new Date(d+"T12:00:00Z");return x.getUTCDate()+" "+x.toLocaleString("en-GB",{month:"short",timeZone:"UTC"})}
 function renderGlanceLive(){var ul=$("gReds");if(!ul||!all.length)return;
   var last=(META.updated||all[0].published),t=new Date(last+"T12:00:00Z");t.setUTCDate(t.getUTCDate()-7);var wk=t.toISOString().slice(0,10);

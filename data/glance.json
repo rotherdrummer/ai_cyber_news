@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-10",
- "note": "Hand-written summary, checked against NCSC and AISI publications. Live panels (Red items, counts) update automatically.",
+ "note": "Benchmarks, the UK response tracker and statuses update overnight; the themes and judgements are reviewed by hand. The \"What changed this week\" box is worked out from the data each time the page loads.",
  "themes": [
   {
    "id": "rsi",
