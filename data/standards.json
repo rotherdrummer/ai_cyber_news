@@ -64,9 +64,31 @@
    ]
   },
   {
-   "id": "fair-air",
+   "id": "iso-23894",
    "group": "governance",
    "order": 3,
+   "name": "ISO/IEC 23894",
+   "owner": "ISO/IEC",
+   "ai": true,
+   "what": "Guidance on managing AI risk, built on the general ISO 31000 risk management standard. Shows how to fit AI risks into an organisation's existing risk process rather than starting a new one",
+   "version": "ISO/IEC 23894:2023 (first edition)",
+   "versionDate": "2023-02-06",
+   "url": "https://www.iso.org/standard/77304.html",
+   "status": "Current. Guidance only, not certifiable; often used alongside ISO/IEC 42001",
+   "statusDate": "2026-12-10",
+   "statusUrl": "https://www.iso.org/standard/77304.html",
+   "changes": [
+    {
+     "date": "2023-02-06",
+     "text": "ISO/IEC 23894:2023 published",
+     "url": "https://www.iso.org/standard/77304.html"
+    }
+   ]
+  },
+  {
+   "id": "fair-air",
+   "group": "governance",
+   "order": 4,
    "name": "FAIR-AIR (FAIR AI Risk approach)",
    "owner": "FAIR Institute",
    "ai": true,
@@ -167,9 +189,31 @@
    ]
   },
   {
-   "id": "ncsc-secure-ai",
+   "id": "maestro",
    "group": "threat",
    "order": 4,
+   "name": "MAESTRO (agentic AI threat modelling)",
+   "owner": "Cloud Security Alliance",
+   "ai": true,
+   "what": "A threat modelling process for AI agent systems (Multi-Agent Environment, Security, Threat, Risk and Outcome). Splits a system into seven layers, from the foundation model up to the wider agent ecosystem, then works through threats at each layer and between layers",
+   "version": "First published Feb 2025",
+   "versionDate": "2025-02-06",
+   "url": "https://cloudsecurityalliance.org/articles/agentic-ai-threat-modeling-framework-maestro",
+   "status": "Actively developed by CSA, with 2026 guidance on using it in CI/CD pipelines and worked analyses of real agent hacking incidents",
+   "statusDate": "2026-08-13",
+   "statusUrl": "https://cloudsecurityalliance.org/blog/2026/08/13/maestro-analysis-of-openai-and-anthropic-agent-hacking-incidents",
+   "changes": [
+    {
+     "date": "2025-02-06",
+     "text": "MAESTRO framework published",
+     "url": "https://cloudsecurityalliance.org/articles/agentic-ai-threat-modeling-framework-maestro"
+    }
+   ]
+  },
+  {
+   "id": "ncsc-secure-ai",
+   "group": "threat",
+   "order": 5,
    "name": "Guidelines for secure AI system development",
    "owner": "NCSC and CISA, with international partners",
    "ai": true,
@@ -185,7 +229,7 @@
   {
    "id": "dsit-ai-code",
    "group": "threat",
-   "order": 5,
+   "order": 6,
    "name": "AI Cyber Security Code of Practice",
    "owner": "DSIT",
    "ai": true,
