@@ -123,9 +123,31 @@
    ]
   },
   {
-   "id": "ncsc-secure-ai",
+   "id": "owasp-agentic",
    "group": "threat",
    "order": 3,
+   "name": "OWASP Top 10 for Agentic Applications",
+   "owner": "OWASP GenAI Security Project",
+   "ai": true,
+   "what": "The ten most critical security risks for AI agents that use tools, memory and other agents",
+   "version": "2026 edition",
+   "versionDate": "2025-12-09",
+   "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+   "status": "First edition. Pairs with the Top 10 for LLM Applications",
+   "statusDate": "2025-12-09",
+   "statusUrl": "https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/",
+   "changes": [
+    {
+     "date": "2025-12-09",
+     "text": "First Top 10 for Agentic Applications published",
+     "url": "https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/"
+    }
+   ]
+  },
+  {
+   "id": "ncsc-secure-ai",
+   "group": "threat",
+   "order": 4,
    "name": "Guidelines for secure AI system development",
    "owner": "NCSC and CISA, with international partners",
    "ai": true,
@@ -141,7 +163,7 @@
   {
    "id": "dsit-ai-code",
    "group": "threat",
-   "order": 4,
+   "order": 5,
    "name": "AI Cyber Security Code of Practice",
    "owner": "DSIT",
    "ai": true,

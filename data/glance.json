@@ -261,20 +261,24 @@
     "2",
     "3",
     "6",
-    "7"
+    "7",
+    "8"
    ],
    "shadow": [
     "6",
-    "7"
+    "7",
+    "8"
    ],
    "weak": [
     "5",
     "6",
-    "7"
+    "7",
+    "8"
    ],
    "loc": [
     "2",
-    "7"
+    "7",
+    "8"
    ],
    "end": [
     "4"
@@ -782,6 +786,26 @@
      "A new NCSC centre in Manchester covering AI-driven threats, threats to AI, and AI for defence. Committed in the National Cyber Action Plan, but no date or funding given yet.",
      "National Cyber Action Plan, 9 Dec; written answer, 1 Dec",
      "Coming"
+    ]
+   ]
+  },
+  {
+   "n": "8",
+   "name": "OWASP checklists",
+   "tag": "Industry checklists of what can go wrong in AI apps and AI agents that an organisation builds or buys. Detail on the Standards tab.",
+   "where": "Shadow AI, Patching and known weaknesses, Monitoring and oversight, Loss of control",
+   "items": [
+    [
+     "OWASP Top 10 for LLM Applications (2026)",
+     "https://genai.owasp.org/",
+     "Prompt injection, data leaks, excessive agency, supply chain and six more risks in apps built on large language models.",
+     "OWASP"
+    ],
+    [
+     "OWASP Top 10 for Agentic Applications (2026)",
+     "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+     "Goal hijack, tool misuse, memory poisoning, rogue agents and six more risks once AI can act.",
+     "OWASP"
     ]
    ]
   }

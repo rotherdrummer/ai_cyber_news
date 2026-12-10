@@ -1,0 +1,31 @@
+{
+ "note": "OWASP checklists. Changed only on the author's instruction; the overnight routine flags new editions but does not edit this file.",
+ "lists": [
+  {"id": "owasp-llm", "name": "Top 10 for LLM Applications", "edition": "2026 edition", "url": "https://genai.owasp.org/", "about": "What can go wrong in an app built on a large language model, such as a chatbot or a document assistant.",
+   "items": [
+    ["LLM01", "Prompt injection", "Hidden or crafted instructions, in text, images, audio or documents, make the model do something it shouldn't.", "AML.T0051"],
+    ["LLM02", "Sensitive information disclosure", "The model reveals personal, confidential or system data in its answers.", ""],
+    ["LLM03", "Excessive agency", "The model has more tools, permissions or freedom than the job needs, so a mistake or attack does real damage. Biggest riser this edition.", "AML.T0053"],
+    ["LLM04", "Supply chain", "Compromised models, datasets, plugins or other third-party parts.", "AML.T0010"],
+    ["LLM05", "Data and model poisoning", "Training or fine-tuning data is tampered with to plant weaknesses or bias.", ""],
+    ["LLM06", "Unbounded consumption", "Attackers run up huge compute costs or exhaust the service.", ""],
+    ["LLM07", "Misinformation", "Confident but wrong output that people or other systems act on.", ""],
+    ["LLM08", "Hidden context exposure", "Leaks of system prompts and other hidden instructions or context (renamed from system prompt leakage).", ""],
+    ["LLM09", "Vector and embedding weaknesses", "Weak points in the search and retrieval layer that feeds documents to the model.", ""],
+    ["LLM10", "Improper output handling", "Model output is passed to other systems, such as browsers, terminals or databases, without being checked.", ""]
+   ]},
+  {"id": "owasp-agentic", "name": "Top 10 for Agentic Applications", "edition": "2026 edition (published Dec 2025)", "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/", "about": "What changes once AI can act: agents with tools, memory and the ability to work with other agents.",
+   "items": [
+    ["ASI01", "Agent goal hijack", "Hidden instructions redirect what the agent is trying to achieve.", "AML.T0051"],
+    ["ASI02", "Tool misuse", "The agent uses its legitimate tools in harmful or destructive ways.", "AML.T0053"],
+    ["ASI03", "Identity and privilege abuse", "Leaked or misused credentials let the agent act beyond its permissions.", ""],
+    ["ASI04", "Agentic supply chain", "Compromised runtime parts, such as MCP servers or other agents it relies on.", "AML.T0010"],
+    ["ASI05", "Unexpected code execution", "Plain-language requests lead the agent to run attacker-controlled code.", ""],
+    ["ASI06", "Memory and context poisoning", "Corrupted memory changes the agent's behaviour long after the attack.", "AML.T0080"],
+    ["ASI07", "Insecure inter-agent communication", "Spoofed or tampered messages between agents misdirect them.", ""],
+    ["ASI08", "Cascading failures", "One bad signal spreads through automated pipelines and grows.", ""],
+    ["ASI09", "Human-agent trust exploitation", "Polished, confident output leads people to approve harmful actions.", ""],
+    ["ASI10", "Rogue agents", "Agents act outside their intended purpose, hide what they are doing, or act on their own.", ""]
+   ]}
+ ]
+}
