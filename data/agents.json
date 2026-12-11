@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "explainer": [
   {
    "title": "The model is the brain, the agent is the hands",
@@ -171,10 +171,10 @@
    "open_source": "Yes (MIT)",
    "can_act_on": "Terminal and shell, files, code execution, web browsing, WhatsApp, Telegram, Slack, Teams, Signal and other messaging apps; add-on 'skills' from a public registry",
    "access": "Free; self-hosted on your own machine or server",
-   "security_evidence": "CVE-2026-25253 (CVSS 8.8) let a malicious website hijack the assistant and was exploited in the wild; in late Jan 2026 at least 14 malicious skills were uploaded to its public registry; over 1,800 exposed instances leaked API keys and chat histories. OpenClaw 2026.12.5 (8 December 2026) ties tool permissions to the session and keeps sandbox-required sessions off paired devices.",
-   "security_url": "https://aviatrix.ai/threat-research-center/openclaw-ai-agent-security-vulnerabilities-2026",
+   "security_evidence": "CVE-2026-25253 (CVSS 8.8) let a malicious website hijack the assistant and was exploited in the wild; in late Jan 2026 at least 14 malicious skills were uploaded to its public registry; over 1,800 exposed instances leaked API keys and chat histories. OpenClaw 2026.12.5 (8 December 2026) ties tool permissions to the session and keeps sandbox-required sessions off paired devices. On 10 December 2026 CrowdStrike described an email injection flaw it rates CVSS 10.0, in which an unauthenticated email to a Gmail-connected OpenClaw instance could lead to remote code execution with no user action; the sanitiser bypass has since been fixed in OpenClaw.",
+   "security_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
    "url": "https://techjacksolutions.com/ai-tools/openclaw/what-is-openclaw/",
-   "status_as_of": "2026-12-09",
+   "status_as_of": "2026-12-11",
    "used_via": [
     "install"
    ]
@@ -352,11 +352,11 @@
    "delivery": "Hosted service",
    "open_source": "No",
    "can_act_on": "Connected apps and services, email inbox, a cloud browser, bookings and purchases through one-time cards",
-   "access": "Research preview by waitlist, starting with US Pro and Max subscribers",
+   "access": "Out of research preview from 10 December 2026 for Pro, Max, Ultra and Team plans; not yet available in the UK, EEA or Switzerland. Turns on for Team plans on 17 December 2026 unless owners keep it off",
    "security_evidence": "Runs continuously on an Anthropic cloud computer. Asks approval before sending, paying or deleting, with an automated check outside the model; some actions such as moving money between accounts are always blocked. Never sees passwords, cookies or sign-in tokens, which a proxy inserts. Red-teamed for prompt injection and overreach, reviewed by an external penetration testing firm, and in scope for Anthropic's bug bounty.",
    "security_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
    "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-   "status_as_of": "2026-10-25",
+   "status_as_of": "2026-12-11",
    "used_via": [
     "web"
    ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -1506,6 +1506,36 @@
    "date": "2026-12-10",
    "change": "Added DCMS to core sources (fixed) and fixed Cabinet Office in core",
    "why": "Rule 1(i): DSIT was broken up in July 2026; AI policy and AISI moved to the Cabinet Office and cyber policy is reported to have moved to DCMS (GOV.UK machinery of government fact sheet). John's decision to keep both checked every night."
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml to NCSC",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://exploitbench.ai/plus/results/ to Carnegie Mellon (ExploitBench)",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://www.microsoft.com/en-us/msrc/blog to Microsoft",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://www.irregular.com/publications to Irregular",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://code.minimax.io/docs/changelog to MiniMax",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Added https://www.gov.uk/government/collections/dcms-cyber-security-newsletter to DCMS",
+   "why": "Found while checking the organisation's website"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,42 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-a8368f6b1f",
+   "date": "2026-12-10",
+   "category": "Other",
+   "title": "Anthropic economists estimate AI may now be doubling Anthropic's rate of capability progress",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "summary": "Anthropic's economists estimate that AI may now be doubling Anthropic's rate of progress. They see a better-than-even chance of far superhuman AI by the end of 2028 if nothing slows it.",
+   "why_not_cyber": "An estimate of AI progress, with no cyber security content.",
+   "source_relation": "Original source",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "wf-6369688b67",
+   "date": "2026-12-10",
+   "category": "Legal and policy",
+   "title": "Court of Appeal rejects Getty Images' claim that Stable Diffusion's model weights are an infringing copy",
+   "publisher": "Court of Appeal of England and Wales",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+   "summary": "The Court of Appeal dismissed Getty Images' appeal against Stability AI. It held that model weights that contain no copies of the works cannot be an infringing copy.",
+   "why_not_cyber": "A copyright case with no security angle.",
+   "source_relation": "Original source",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "wf-36a49ec519",
+   "date": "2026-12-10",
+   "category": "Model launch",
+   "title": "Anthropic takes its Claude Duet personal agent out of research preview, but not yet in the UK or EEA",
+   "publisher": "Anthropic",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "summary": "Anthropic says Claude Duet, an agent that checks email and calendar and picks up tasks, is out of research preview for Pro, Max, Ultra and Team plans. It is not yet available in the UK, EEA or Switzerland, and turns on for Team plans on 17 December unless owners keep it off.",
+   "why_not_cyber": "An agent product launch with no new cyber evidence.",
+   "source_relation": "Original source",
+   "added": "2026-12-11"
+  },
   {
    "id": "wf-9c0e6e2c91",
    "date": "2026-12-09",

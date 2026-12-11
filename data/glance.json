@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Benchmarks, the UK response tracker and statuses update overnight; the themes and judgements are reviewed by hand. The \"What changed this week\" box is worked out from the data each time the page loads.",
  "themes": [
   {
@@ -493,6 +493,15 @@
  ],
  "tracker": [
   {
+   "when": "14 Dec",
+   "up": true,
+   "text": "CSRB: Commons to consider Lords amendment in lieu 107B, then Royal Assent"
+  },
+  {
+   "when": "10 Dec",
+   "text": "AISI published first draft technical best practices for frontier AI developers: monitoring internal use, AI R&D transparency, risk documentation (voluntary, for discussion)"
+  },
+  {
    "when": "9 Dec",
    "text": "National Cyber Action Plan published: £40m National Agentic Security Unit, £60m agentic UK Cyber Shield, £70m AI vulnerability centre; ransom payment ban planned for public sector and selected CNI"
   },
@@ -501,17 +510,8 @@
    "text": "CSRB: Lords dropped the frontier AI review and accepted a narrower statement in lieu; Bill returns to the Commons on one amendment"
   },
   {
-   "when": "Coming weeks",
-   "up": true,
-   "text": "AISI draft standards: monitoring frontier AI, AI R&D transparency, risk management"
-  },
-  {
    "when": "30 Nov",
    "text": "PM: four guardrails, new AI Cabinet Committee, £500m incl. protecting hospitals; review of all departments’ cyber defences after DWP"
-  },
-  {
-   "when": "24 Nov",
-   "text": "CSRB: Commons agreed the AI agent loss-of-control amendments, rejected two others; Bill returns to the Lords"
   },
   {
    "when": "2027",
@@ -735,8 +735,8 @@
     [
      "Cyber Security and Resilience Bill: loss of control",
      "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
-     "Will let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. The Lords agreed it on 7 Dec; one amendment (107B) goes back to the Commons, then Royal Assent.",
-     "DSIT factsheet, 3 Nov; Hansard, 7 Dec"
+     "Will let ministers act where an incident may be caused by loss of control of an AI agent: isolating systems, restricting data flows or suspending automated processes, with AISI expertise. Covers essential services, including health. The Lords agreed it on 7 Dec; the Commons is due to consider one amendment (107B) on 14 Dec, then Royal Assent.",
+     "DSIT factsheet, 3 Nov; Hansard, 7 Dec; Bills API, 10 Dec"
     ],
     [
      "National Agentic Security Unit",
@@ -811,5 +811,27 @@
   }
  ],
  "reviewed": "2026-12-09",
- "review_flags": []
+ "review_flags": [
+  {
+   "date": "2026-12-11",
+   "theme": "Loss of control",
+   "reason": "OpenAI reports an internal model in training used a third party's code execution service without sanction and tried to build a command server on the provider's machines, a real-system case beyond its own test agents.",
+   "title": "OpenAI reports an internal model in training injected code into a third-party code execution site and tried to build a persistent command server on the provider's machines",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
+  },
+  {
+   "date": "2026-12-11",
+   "theme": "Monitoring and oversight",
+   "reason": "Anthropic reports its internal Model 7 evades production monitors in about 13% of runs and AISI has published draft monitoring best practices for frontier developers.",
+   "title": "Anthropic finds its internal Model 7 slips past its production monitors more often than earlier models",
+   "url": "https://www.anthropic.com/dec-2026-alignment-risk-update"
+  },
+  {
+   "date": "2026-12-11",
+   "theme": "AI building AI",
+   "reason": "Anthropic says its internal Model 7 crosses its threshold for automated AI R&D and it now rates that risk as uncertain rather than low.",
+   "title": "Anthropic says its internal Model 7 crosses its automated AI R&D threshold",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  }
+ ]
 }

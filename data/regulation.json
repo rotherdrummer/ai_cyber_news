@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "frameworks": [
     {
       "ai": "AI systems are in scope as part of essential services",
       "applies": "Essential services (incl. NHS bodies), digital providers, and under the CSRB also MSPs and critical suppliers",
       "changes": [
+        {
+          "date": "2026-12-10",
+          "text": "Commons consideration of the Lords message (amendment in lieu 107B) is listed for 14 December 2026. The Bill is not yet an Act.",
+          "url": "https://bills-api.parliament.uk/api/v1/Bills/4035/Stages"
+        },
         {
           "date": "2026-12-08",
           "text": "Bill 201 printed for the Commons with the Lords non-insistence and amendment in lieu 107B. The Commons must consider 107B before Royal Assent; no date set yet.",
@@ -92,9 +97,9 @@
       "order": 1,
       "owner": "DHSC (delegated to NHS England) + NCSC",
       "risk": "None; scope depends on sector and size thresholds",
-      "status": "Lords agreed the government's amendment in lieu (107B) on 7 December 2026 in place of the frontier AI review; the Bill returns to the Commons to consider it, then goes for Royal Assent",
-      "statusDate": "2026-12-08",
-      "statusUrl": "https://bills.parliament.uk/bills/4035/stages",
+      "status": "Lords agreed the government's amendment in lieu (107B) on 7 December 2026 in place of the frontier AI review; the Commons is due to consider it on 14 December 2026, then the Bill goes for Royal Assent",
+      "statusDate": "2026-12-10",
+      "statusUrl": "https://bills-api.parliament.uk/api/v1/Bills/4035/Stages",
       "sub": "Network & Information Systems",
       "teeth": "Fines of up to £17m today, raised under the CSRB",
       "what": "UK cyber resilience law (NIS Regs 2018, being updated by the Cyber Security and Resilience Bill)",
@@ -185,6 +190,11 @@
       "applies": "Any organisation accessing NHS patient data or systems",
       "changes": [
         {
+          "date": "2026-12-09",
+          "text": "The health department says post-quantum cryptography is now an explicit policy requirement in the DSPT (written answer).",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49454"
+        },
+        {
           "date": "2026-10-02",
           "text": "DSPT 2026-27 version 9 published, aligned to the CAF.",
           "url": "https://www.dsptoolkit.nhs.uk/News"
@@ -196,9 +206,9 @@
       "order": 5,
       "owner": "NHS England",
       "risk": "None",
-      "status": "DSPT 2026-27 (version 9, aligned to the CAF) published 2 October 2026; submissions due by 30 June 2027",
-      "statusDate": "2026-10-02",
-      "statusUrl": "https://www.dsptoolkit.nhs.uk/News",
+      "status": "DSPT 2026-27 (version 9, aligned to the CAF) published 2 October 2026; submissions due by 30 June 2027. The health department says post-quantum cryptography is now an explicit requirement",
+      "statusDate": "2026-12-09",
+      "statusUrl": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49454",
       "sub": "Data Security & Protection Toolkit",
       "teeth": "Loss of access, audit findings",
       "what": "NHS annual self-assessment of data security",
