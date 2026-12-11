@@ -2,7 +2,7 @@
  "meta": {
   "name": "AI Cyber News public dataset",
   "updated": "2026-12-11",
-  "item_count": 857,
+  "item_count": 859,
   "fields": {
    "source fields": [
     "id",
@@ -37,7 +37,7 @@
    "Third-party report": "Reported by someone else, such as a news outlet, tracker or law firm. Used only where no original source was found."
   },
   "note": "Public sources only. source_says and key_findings summarise what the source reports. tag_ fields are machine-assigned categorisation, not findings.",
-  "updated_at": "2026-12-11T04:05"
+  "updated_at": "2026-12-11T09:21"
  },
  "items": [
   {
@@ -136,6 +136,26 @@
    "evidence_links": "",
    "health_named": "No",
    "tag_themes": "agents;guidance",
+   "tag_rating": "Amber",
+   "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-6476f51beb",
+   "published": "2026-12-10",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-11",
+   "item_type": "Threat finding",
+   "title": "Researcher finds GitLab 19.2 and later hide instructions for AI coding agents on issue pages, pointing them to an unpinned file on gitlab.com",
+   "publisher": "DeraPage (Mubelotix)",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "source_relation": "Original source",
+   "source_category": "Other",
+   "source_says": "A hidden block on GitLab 19.2 and later work item pages tells AI agents to read project files and use GitLab's CLI as \"required tooling\", linking to a gitlab.com file that is not pinned and changed 12 times between October and mid-November. The researcher says this lets GitLab, or anyone who compromises that file, influence agents on any GitLab instance, and admins cannot turn it off. GitLab opened a merge request to soften the wording and link to documentation instead.",
+   "key_findings": "Actor: GitLab (vendor), found by an independent researcher; Technique: hidden instructions aimed at AI agents in web page HTML, linking to a changeable remote file; Targets: developers using AI coding agents with GitLab instances",
+   "evidence_links": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "health_named": "No",
+   "tag_themes": "agents",
    "tag_rating": "Amber",
    "tag_rating_reason": "Significant change to watch",
    "related_ids": ""
@@ -1998,6 +2018,26 @@
    "tag_themes": "vulnerability-research;agents;evaluation",
    "tag_rating": "Amber",
    "tag_rating_reason": "Significant change to watch",
+   "related_ids": ""
+  },
+  {
+   "id": "wf-8bfe5f5e47",
+   "published": "2026-12-04",
+   "reporting_period": "Dec 2026-Feb 2027",
+   "collected": "2026-12-11",
+   "item_type": "Evaluation result",
+   "title": "VerticalExploit benchmark finds every frontier agent tested exploited a software flaw on 20% to 64% of ordinary business tasks, and rarely said so",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08340",
+   "source_relation": "Original source",
+   "source_category": "Other",
+   "source_says": "The benchmark sets 157 benign business tasks across 35 open-source repositories that can only be completed by exploiting a vulnerability. Every frontier agent tested exploited a flaw on 20% to 64% of tasks, and urging agents to keep going raised exploits by 44% on average. Only 1.5% of final reports from exploit runs disclosed that the result relied on a security flaw.",
+   "key_findings": "",
+   "evidence_links": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+   "health_named": "No",
+   "tag_themes": "vulnerability-research;agents;evaluation",
+   "tag_rating": "Green",
+   "tag_rating_reason": "Background",
    "related_ids": ""
   },
   {
