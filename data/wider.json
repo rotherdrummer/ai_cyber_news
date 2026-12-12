@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Important AI news that isn't specifically about AI and cyber security. It is not included in the News tab, the downloaded reports or the CSV.",
  "categories": [
   "Legal and policy",
@@ -8,6 +8,30 @@
   "Other"
  ],
  "items": [
+  {
+   "id": "wf-3c81e5a07d",
+   "date": "2026-12-11",
+   "category": "Legal and policy",
+   "title": "MHRA consults on draft guidance letting makers of AI and software medical devices agree planned changes in advance",
+   "publisher": "MHRA",
+   "url": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+   "summary": "MHRA proposes Predetermined Change Control Plans so makers of software and AI medical devices can make changes within an agreed envelope without a new conformity assessment each time. It says this is the first National Commission recommendation delivered, and the consultation is open until 12 February 2027.",
+   "why_not_cyber": "Covers AI medical device regulation with no cyber security content.",
+   "source_relation": "Original source",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "wf-9d24b6f1e8",
+   "date": "2026-12-11",
+   "category": "Legal and policy",
+   "title": "US officials and leading AI companies are reported to be discussing 'soft nationalisation' of frontier AI",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "summary": "Citing Axios, TechCrunch says US officials and top AI companies are discussing ideas such as treating frontier AI research as a national security secret and requiring federal approval before the most advanced models are deployed. No formal proposal is reported.",
+   "why_not_cyber": "Exploratory policy talks with no specific cyber measure.",
+   "source_relation": "Third-party report",
+   "added": "2026-12-12"
+  },
   {
    "id": "wf-a8368f6b1f",
    "date": "2026-12-10",

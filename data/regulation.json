@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "frameworks": [
     {
       "ai": "AI systems are in scope as part of essential services",
@@ -141,6 +141,11 @@
       "applies": "Makers of medical devices, incl. software and AI",
       "changes": [
         {
+          "date": "2026-12-11",
+          "text": "MHRA publishes draft guidance on predetermined change control plans for software and AI medical devices for consultation until 12 February 2027, the first National Commission recommendation delivered.",
+          "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+        },
+        {
           "date": "2026-09-10",
           "text": "National Commission into the Regulation of AI in Healthcare publishes recommendations; government response to follow",
           "url": "https://www.gov.uk/government/publications/national-commission-into-the-regulation-of-ai-in-healthcare-recommendations-for-a-future-regulatory-framework"
@@ -157,9 +162,9 @@
       "order": 3,
       "owner": "MHRA",
       "risk": "Class I (self-declared), IIa, IIb, III (Approved Body review)",
-      "status": "Government accepted all 44 National Commission recommendations on 6 Oct. MHRA draft guidance on changes to AI-enabled devices due by December 2026; consultation on AI device qualification and classification in 2027. Medical Devices (Amendment) Regulations 2026 adoption still anticipated December 2026",
-      "statusDate": "2026-10-06",
-      "statusUrl": "https://www.gov.uk/government/publications/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare",
+      "status": "Government accepted all 44 National Commission recommendations on 6 Oct. MHRA draft guidance on predetermined change control plans for software and AI devices published 11 Dec 2026 for consultation until 12 Feb 2027. The amending medical devices regulations are not yet laid before Parliament",
+      "statusDate": "2026-12-11",
+      "statusUrl": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
       "sub": "Medical devices incl. SaMD / AIaMD",
       "teeth": "Market withdrawal, prosecution",
       "what": "UK regulator for medical devices, including software and AI as a medical device",

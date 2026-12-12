@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "notes": [
   {
    "title": "Where the open-weight frontier sits",
@@ -781,10 +781,10 @@
    "released": "2026-11-17",
    "access": "ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu, and the API; more permissive cyber access needs extra vetting through Daybreak",
    "tier": "Flagship",
-   "position": "Flagship",
+   "position": "Previous generation",
    "cyber_evidence": "Critical cyber threshold (OpenAI), supported by AISI: solved AISI's Zero Energy hardened range in 12 of 12 runs with safeguards off; self-reported 86.75% on SEC-Bench Pro, 100% on ExploitBench V8",
    "evidence_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-   "updated": "2026-12-02",
+   "updated": "2026-12-12",
    "used_via": [
     "web",
     "coding",
@@ -970,6 +970,26 @@
     "api",
     "coding",
     "vetted"
+   ]
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "developer": "OpenAI",
+   "jurisdiction": "United States",
+   "weights": "Closed",
+   "released": "2026-12-11",
+   "access": "ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise, the API, Amazon Bedrock and Google Vertex AI; reduced cyber refusals planned only for organisations approved for Daybreak Red",
+   "tier": "Flagship",
+   "position": "Flagship",
+   "cyber_evidence": "Critical cyber threshold (OpenAI); code execution in the Chrome renderer in 90% of attempts on recent flaws (GPT-6.2 Astra 60%); self-reported 89.89% on SEC-Bench Pro and 100% on ExploitBench V8; Vals AI (11 Dec): 82.1% on SRE Bench with no refusals",
+   "evidence_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "updated": "2026-12-12",
+   "used_via": [
+    "web",
+    "coding",
+    "api",
+    "cloud"
    ]
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Benchmarks, the UK response tracker and statuses update overnight; the themes and judgements are reviewed by hand. The \"What changed this week\" box is worked out from the data each time the page loads.",
  "themes": [
   {
@@ -832,6 +832,13 @@
    "reason": "Anthropic says its internal Model 7 crosses its threshold for automated AI R&D and it now rates that risk as uncertain rather than low.",
    "title": "Anthropic says its internal Model 7 crosses its automated AI R&D threshold",
    "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "date": "2026-12-12",
+   "theme": "Patching and known weaknesses",
+   "reason": "GPT-6.3 Astra, released publicly on 11 Dec at OpenAI's Critical cyber level, now replaces GPT-6.2 Astra as the newest public Critical cyber model and reaches 90% on Chrome renderer exploitation.",
+   "title": "OpenAI releases GPT-6.3 Astra at its Critical cyber level, gaining code execution in Chrome's renderer in 90% of tests on recent flaws",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
   }
  ]
 }

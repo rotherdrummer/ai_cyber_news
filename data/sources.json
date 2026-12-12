@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "principles": [
   "Public sources only. Nothing confidential, internal or personal is collected.",
   "Original sources are preferred: the organisation that did the work or holds the evidence. A third-party report is used only when no original can be found, and is labelled as such.",
@@ -1535,6 +1535,16 @@
   {
    "date": "2026-12-11",
    "change": "Added https://www.gov.uk/government/collections/dcms-cyber-security-newsletter to DCMS",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-12",
+   "change": "Added https://openai.com/business/customer-stories/ to OpenAI",
+   "why": "Found while checking the organisation's website"
+  },
+  {
+   "date": "2026-12-12",
+   "change": "Added https://www.amazon.science/index.rss to Amazon",
    "why": "Found while checking the organisation's website"
   }
  ]
